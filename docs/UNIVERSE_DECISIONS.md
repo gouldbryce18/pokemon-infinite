@@ -545,3 +545,13 @@ documentation, not its code (no license is stated). Decided:
 - **Post-game content waits until Sinnoh is fully in** (2026-12-05, owner): Legacy's post-game wild
   Pokémon, Juan's stronger post-game teams and Wallace's Champion challenge.
 - **Next phase: the trade-evolution NPC and Legacy's abilities together** (2026-12-05, owner).
+
+## 2026-12-05: Kanto's second pass (owner)
+The 226 build-time FRLG/Emerald choices (`docs/plans/kanto-second-pass.md`): each place follows
+"the map is in Kanto", "the player began in Kanto", or stays Emerald's, as recommended there.
+- **Each region has its own Pokédex** while the player is there (Kanto's numbers and counts in
+  Kanto, and so on). Its own job, after the bugs.
+- **No credits mid-game**: a region's Hall of Fame goes back to the game; only the last region's
+  shows credits (the game's own, decided with the title screen later).
+- **FireRed's map name pictures in Kanto** (entering Mt. Moon, Rock Tunnel, ...); Hoenn and Johto
+  keep the plain name popup.

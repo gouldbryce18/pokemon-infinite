@@ -38,7 +38,7 @@ what a player would notice, each with a recommendation. Nothing here is built ye
 | The Pokémon Center's healing monitor and the Hall of Fame machine are Emerald's sprites, placed for Emerald's tiles | `field_effect.c` 1190-1247, 1392 | K |
 | The region map's title (from the Pokénav/Town Map) says HOENN | `field_region_map.c` 235; `string_util.c` 523 | K: the region's own name, from `gRegionInfo` (every region) |
 | FRLG's things to look at (food, impressive machines, the TV) say nothing in Kanto | `field_control_avatar.c` 484, 527 | Always (they exist only on FRLG's tiles) |
-| No map name pictures when entering a dungeon (FRLG's map previews) | `include/config/map_preview_screen.h` | Owner's choice; on for Kanto's maps would be FRLG's look |
+| No map name pictures when entering a dungeon (FRLG's map previews) | `include/config/map_preview_screen.h` | **Owner: on in Kanto** (K) |
 
 ## 3. The player (began in Kanto)
 
@@ -55,7 +55,7 @@ what a player would notice, each with a recommendation. Nothing here is built ye
 | **The Route 5 Day-Care does nothing** (its code is left out: FRLG keeps its Pokémon in SaveBlock1) | `daycare.c` 1096-1560; `include/global.h` 1215 | Its Pokémon in Kanto's own save space (`include/region_save.h`), then build it in. Like FIXES J1 (Johto's Day-Care) |
 | The Trainer Tower (Seven Island) is left out | `trainer_tower.c`; `include/global.h` 1211 | With the post-game (after Sinnoh, owner) |
 
-## 5. Owner decisions
+## 5. Owner decisions (answered 2026-12-05: each region's own Pokédex; no credits mid-game; map pictures on in Kanto)
 
 | What | Where | Options |
 |---|---|---|
