@@ -6,11 +6,14 @@ gText_PkmnTransferredSomeonesPC::
 
 gText_PkmnTransferredLanettesPC::
 	.string "{STR_VAR_2} was transferred to\n"
-#if IS_FRLG
-	.string "BILL'S PC.\p"
-#else
 	.string "LANETTE'S PC.\p"
-#endif
+	.string "It was placed in \n"
+	.string "BOX “{STR_VAR_1}.”$"
+
+@ Pokémon Universe: Bill's in Kanto (GetPCTransferText, src/regions.c; was #if IS_FRLG)
+gText_PkmnTransferredBillsPC::
+	.string "{STR_VAR_2} was transferred to\n"
+	.string "BILL'S PC.\p"
 	.string "It was placed in \n"
 	.string "BOX “{STR_VAR_1}.”$"
 
@@ -22,11 +25,13 @@ gText_PkmnTransferredSomeonesPCBoxFull::
 
 gText_PkmnTransferredLanettesPCBoxFull::
 	.string "BOX “{STR_VAR_3}” on\n"
-#if IS_FRLG
-	.string "BILL'S PC was full.\p"
-#else
 	.string "LANETTE'S PC was full.\p"
-#endif
+	.string "{STR_VAR_2} was transferred to\n"
+	.string "BOX “{STR_VAR_1}.”$"
+
+gText_PkmnTransferredBillsPCBoxFull::
+	.string "BOX “{STR_VAR_3}” on\n"
+	.string "BILL'S PC was full.\p"
 	.string "{STR_VAR_2} was transferred to\n"
 	.string "BOX “{STR_VAR_1}.”$"
 

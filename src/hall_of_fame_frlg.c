@@ -1,4 +1,5 @@
 #include "global.h"
+#include "region_info.h"
 #include "bg.h"
 #include "credits_frlg.h"
 #include "data.h"
@@ -693,7 +694,9 @@ static void Task_Hof_HandleExit(u8 taskId)
         DestroyTask(taskId);
         FreeAllHoFMem();
 
-        SetWarpsToRollCredits();
+        // Pokémon Universe: credits only after the journey's last region (src/regions.c)
+        if (!ReturnToGameAfterHallOfFame())
+            SetWarpsToRollCredits();
     }
 }
 

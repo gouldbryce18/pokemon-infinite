@@ -3,10 +3,11 @@ Common_EventScript_PkmnCenterNurse::
 	faceplayer
 	setvar VAR_0x8004, 0
 	goto_if_set FLAG_NURSE_FAST_HEAL, EventScript_PkmnCenterNurse_FastHeal @ Pokémon Universe
-.if !IS_FRLG
+	specialvar VAR_RESULT, IsCurrentMapKanto @ Pokémon Universe: no gold-card greeting in Kanto (was .if !IS_FRLG)
+	goto_if_eq VAR_RESULT, TRUE, EventScript_PkmnCenterNurse_NoGoldCard
 	specialvar VAR_RESULT, CountPlayerTrainerStars
 	goto_if_eq VAR_RESULT, 4, EventScript_PkmnCenterNurse_GoldCard
-.endif
+EventScript_PkmnCenterNurse_NoGoldCard:
 	msgbox gText_WouldYouLikeToRestYourPkmn, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, EventScript_PkmnCenterNurse_HealPkmn
 	goto_if_eq VAR_RESULT, NO, EventScript_PkmnCenterNurse_Goodbye

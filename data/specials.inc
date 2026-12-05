@@ -445,6 +445,7 @@ gSpecials::
 	def_special BufferTMHMMoveName
 	def_special ItemWasSentToPC
 	def_special IsCurrentRegionCleared
+	def_special IsCurrentMapKanto @ Pokémon Universe: FRLG's choices in Gen 1 Kanto
 	def_special TradeEvolutionNpc_Check
 	def_special IsWirelessAdapterConnected
 	def_special TryBecomeLinkLeader, waitstate=1

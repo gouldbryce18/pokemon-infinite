@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "main.h"
 #include "credits.h"
 #include "event_data.h"
@@ -36,7 +37,11 @@ int GameClear(void)
 
     SetContinueGameWarpStatus();
 
-    if (gSaveBlock2Ptr->playerGender == MALE)
+    // Pokémon Universe: another region's Hall of Fame (Johto's) continues at its own home, the
+    // place its script set with setrespawn, not Littleroot
+    if (GetCurrentRegion() != REGION_HOENN)
+        gSaveBlock1Ptr->continueGameWarp = gSaveBlock1Ptr->lastHealLocation;
+    else if (gSaveBlock2Ptr->playerGender == MALE)
         SetContinueGameWarpToHealLocation(HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F);
     else
         SetContinueGameWarpToHealLocation(HEAL_LOCATION_LITTLEROOT_TOWN_MAYS_HOUSE_2F);

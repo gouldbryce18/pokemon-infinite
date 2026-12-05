@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "hall_of_fame.h"
 #include "hall_of_fame_frlg.h"
 #include "main.h"
@@ -14,7 +15,7 @@ static void Task_WaitForPaletteFade(u8);
 
 void AccessHallOfFamePC(void)
 {
-    if (IS_FRLG)
+    if (IsKantoMap())
         SetMainCallback2(CB2_InitHofPC);
     else
         SetMainCallback2(CB2_DoHallOfFamePC);

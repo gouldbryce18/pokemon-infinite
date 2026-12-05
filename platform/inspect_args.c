@@ -55,6 +55,7 @@ static const struct inspect_arg_spec specs[INSPECT_ARG_FACT_COUNT] = {
     [INSPECT_ARG_BAG_ITEM_COUNT] = {"bag_item_count", 1, {LIMITS(0, ITEMS_COUNT - 1), NO_LIMITS}},
     [INSPECT_ARG_PC_BOX_COUNT] = {"pc_box_count", 1, {LIMITS(0, TOTAL_BOXES_COUNT - 1), NO_LIMITS}},
     [INSPECT_ARG_PC_BOX_SPECIES] = {"pc_box_species", 1, {LIMITS(0, TOTAL_BOXES_COUNT - 1), NO_LIMITS}},
+    [INSPECT_ARG_ENEMY_SPECIES] = {"enemy_species", 1, {LIMITS(0, PARTY_SIZE - 1), NO_LIMITS}},
     [INSPECT_ARG_FLAG] = {"flag",
                           1,
                           {{0, LAST_SAVED_FLAG, true, SPECIAL_FLAGS_START, SPECIAL_FLAGS_END, FIRST_REGION_FLAG,

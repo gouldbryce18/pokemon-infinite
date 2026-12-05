@@ -1,4 +1,6 @@
 #include "global.h"
+#include "regions.h"
+#include "region_info.h"
 #include "bg.h"
 #include "event_data.h"
 #include "field_effect.h"
@@ -232,10 +234,8 @@ static void PrintTitleWindowText(void)
 {
     static const u8 FlyPromptText[] = _("{R_BUTTON} FLY");
     const u8 *region;
-    if (IS_FRLG)
-        region = gText_Kanto;
-    else
-        region = gText_Hoenn;
+    // Pokémon Universe: the region the player is in (was KANTO in FRLG's build, else HOENN)
+    region = IS_FRLG ? gText_Kanto : gRegionInfo[GetCurrentRegion()].name;
     u32 hoennOffset = GetStringCenterAlignXOffset(FONT_NORMAL, region, 0x38);
     u32 flyOffset = GetStringCenterAlignXOffset(FONT_NORMAL, FlyPromptText, 0x38);
 

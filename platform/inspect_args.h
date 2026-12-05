@@ -30,6 +30,7 @@ enum inspect_arg_fact {
     INSPECT_ARG_REGION_FLAG, /* Pokémon Universe */
     INSPECT_ARG_REGION_VAR,
     INSPECT_ARG_IO,
+    INSPECT_ARG_ENEMY_SPECIES, /* Pokémon Universe */
     INSPECT_ARG_FACT_COUNT
 };
 

@@ -1,4 +1,6 @@
 #include "global.h"
+#include "regions.h"
+#include "region_info.h"
 #include "universe.h"
 #include "johto.h"
 #include "string_util.h"
@@ -520,10 +522,8 @@ static const u8 *ExpandPlaceholder_Groudon(void)
 
 static const u8 *ExpandPlaceholder_Region(void)
 {
-    if (IS_FRLG)
-        return gText_Kanto;
-    else
-        return gText_Hoenn;
+    // Pokémon Universe: the region the player is in (was KANTO in FRLG's build, else HOENN)
+    return IS_FRLG ? gText_Kanto : gRegionInfo[GetCurrentRegion()].name;
 }
 
 const u8 *GetExpandedPlaceholder(u32 id)

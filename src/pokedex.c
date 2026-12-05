@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "battle_main.h"
 #include "battle_script_commands.h"
 #include "bg.h"
@@ -4537,7 +4538,7 @@ u16 GetNationalPokedexCount(u8 caseID)
 
 u32 GetRegionalPokedexCount(u8 caseID)
 {
-    if (IS_FRLG)
+    if (IsKantoMap())
         return GetKantoPokedexCount(caseID);
     return GetHoennPokedexCount(caseID);
 }
@@ -4588,7 +4589,7 @@ u16 GetKantoPokedexCount(u8 caseID)
 
 bool16 HasAllRegionalMons(void)
 {
-    if (IS_FRLG)
+    if (IsKantoMap())
         return HasAllKantoMons();
     return HasAllHoennMons();
 }

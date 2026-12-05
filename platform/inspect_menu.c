@@ -164,6 +164,14 @@ static void arg_party_species(const uint32_t arguments[INSPECT_MAX_ARGUMENTS], c
     (void)snprintf(out, size, "%u", party_species_at(slot));
 }
 
+/* Pokémon Universe: the opponent's party, slot N's species (0 when empty): which Pokémon a battle
+ * sends out (docs/plans/kanto-second-pass.md: the Kanto rival's first battle). */
+static void arg_enemy_species(const uint32_t arguments[INSPECT_MAX_ARGUMENTS], char *out, size_t size)
+{
+    const uint32_t slot = arguments[0];
+    (void)snprintf(out, size, "%u", (unsigned)GetMonData(&gParties[B_TRAINER_OPPONENT_A][slot], MON_DATA_SPECIES));
+}
+
 static void arg_party_name(const uint32_t arguments[INSPECT_MAX_ARGUMENTS], char *out, size_t size)
 {
     const uint32_t slot = arguments[0];
@@ -246,6 +254,7 @@ const struct inspect_arg_reader inspect_menu_arg_readers[] = {
     {INSPECT_ARG_PARTY_LEVEL, arg_party_level},     {INSPECT_ARG_PARTY_EXTRAS, arg_party_extras},
     {INSPECT_ARG_PARTY_MOVE, arg_party_move},       {INSPECT_ARG_BAG_ITEM_COUNT, arg_bag_item_count},
     {INSPECT_ARG_PC_BOX_COUNT, arg_pc_box_count},   {INSPECT_ARG_PC_BOX_SPECIES, arg_pc_box_species},
+    {INSPECT_ARG_ENEMY_SPECIES, arg_enemy_species},
 };
 const size_t inspect_menu_arg_reader_count = sizeof inspect_menu_arg_readers / sizeof inspect_menu_arg_readers[0];
 

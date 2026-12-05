@@ -31,6 +31,9 @@ extern const struct RegionInfo gRegionInfo[MAX_REGIONS + 1];
 u32 GetDataRegion(void);
 bool32 IsRegionCleared(enum Region region);
 bool8 IsCurrentRegionCleared(void);
+bool8 IsCurrentMapKanto(void);
+bool32 ReturnToGameAfterHallOfFame(void);
+const u8 *GetPCTransferText(const u8 *text);
 // Names the region for what follows (REGION_NONE: none named, the map's again). Returns the one
 // named before, to put back.
 u32 SetDataRegion(u32 region);

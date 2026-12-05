@@ -1,4 +1,5 @@
 #include "global.h"
+#include "region_save.h"
 #include "universe_learnsets.h"
 #include "pokemon.h"
 #include "battle.h"
@@ -30,6 +31,15 @@
 #include "constants/moves.h"
 #include "constants/party_menu.h"
 #include "constants/region_map_sections.h"
+
+// The Route 5 Day-Care (FRLG): its Pokémon is in Kanto's own save space in our game
+// (include/region_save.h), in SaveBlock1 in FRLG's build. Pokémon Universe: it was left out of an
+// Emerald build (#if IS_FRLG).
+#if IS_FRLG
+#define sRoute5DayCareMon (gSaveBlock1Ptr->route5DayCareMon)
+#else
+#define sRoute5DayCareMon (gKantoSave.route5DayCareMon)
+#endif
 
 #define IS_DITTO(species) (gSpeciesInfo[species].eggGroups[0] == EGG_GROUP_DITTO || gSpeciesInfo[species].eggGroups[1] == EGG_GROUP_DITTO)
 
@@ -1093,10 +1103,9 @@ static void _IncrementDaycareSteps(struct DayCare *daycare)
 
 void IncrementDaycareSteps(void)
 {
-#if IS_FRLG
-    if (GetBoxMonData(&gSaveBlock1Ptr->route5DayCareMon.mon, MON_DATA_SANITY_HAS_SPECIES))
-        gSaveBlock1Ptr->route5DayCareMon.steps++;
-#endif
+    // Pokémon Universe: the Route 5 Day-Care's Pokémon (below; was #if IS_FRLG)
+    if (GetBoxMonData(&sRoute5DayCareMon.mon, MON_DATA_SANITY_HAS_SPECIES))
+        sRoute5DayCareMon.steps++;
 
     _IncrementDaycareSteps(&gSaveBlock1Ptr->daycare);
 }
@@ -1515,46 +1524,30 @@ static u8 ModifyBreedingScoreForOvalCharm(u8 score)
 
 void PutMonInRoute5Daycare(void)
 {
-#if IS_FRLG
     u8 monIdx = GetCursorSelectionMonId();
-    StorePokemonInDaycare(&gParties[B_TRAINER_PLAYER][monIdx], &gSaveBlock1Ptr->route5DayCareMon);
-#endif
+    StorePokemonInDaycare(&gParties[B_TRAINER_PLAYER][monIdx], &sRoute5DayCareMon);
 }
 
 void GetCostToWithdrawRoute5DaycareMon(void)
 {
-#if IS_FRLG
-    u16 cost = PrepareDaycareCostStringForSelectedMon(&gSaveBlock1Ptr->route5DayCareMon);
-#else
-    u16 cost = 100;
-#endif
+    u16 cost = PrepareDaycareCostStringForSelectedMon(&sRoute5DayCareMon);
     gSpecialVar_0x8005 = cost;
 }
 
 bool8 IsThereMonInRoute5Daycare(void)
 {
-#if IS_FRLG
-    if (GetBoxMonData(&gSaveBlock1Ptr->route5DayCareMon.mon, MON_DATA_SPECIES) != SPECIES_NONE)
+    if (GetBoxMonData(&sRoute5DayCareMon.mon, MON_DATA_SPECIES) != SPECIES_NONE)
         return TRUE;
-#endif
 
     return FALSE;
 }
 
 u8 GetNumLevelsGainedForRoute5DaycareMon(void)
 {
-#if IS_FRLG
-    return GetNumLevelsGainedForDaycareMon(&gSaveBlock1Ptr->route5DayCareMon);
-#else
-    return 0;
-#endif
+    return GetNumLevelsGainedForDaycareMon(&sRoute5DayCareMon);
 }
 
 u16 TakePokemonFromRoute5Daycare(void)
 {
-#if IS_FRLG
-    return TakeSelectedPokemonFromDaycare(&gSaveBlock1Ptr->route5DayCareMon);
-#else
-    return SPECIES_NONE;
-#endif
+    return TakeSelectedPokemonFromDaycare(&sRoute5DayCareMon);
 }
