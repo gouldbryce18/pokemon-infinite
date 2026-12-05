@@ -43,6 +43,12 @@ Journey: Kanto → Johto → Hoenn, by Mom, once the region's Champion is beaten
   keeps a flag of its own (stays cleared); learnsets and TMs by unlocked region (HMs exempt).
   Not yet played by hand: the save, a smashed rock after leaving the map, a starter's Gen 3
   moves, a TM refused in a Kanto-only game.
+- Merged 2026-12-05 (merge test 82/82): GitHub's build had failed since the learnsets merge (a
+  clean build's `teachable_learnsets.h` had an unmatched `#endif`); fixed, and the Makefile now
+  remakes that file when `species_info.h` changes. `gh` reads `gouldbryce18/pokemon-infinite`.
+- **Kanto's second pass** (`feature/kanto-second-pass`): every `IS_FRLG` choice listed with a
+  recommendation (`docs/plans/kanto-second-pass.md`); owner decisions in UNIVERSE_DECISIONS.
+  Next: its section 1 bugs (FIXES K3: the rival's first battle sends out Zigzagoon).
 
 ## Next (in order)
 
