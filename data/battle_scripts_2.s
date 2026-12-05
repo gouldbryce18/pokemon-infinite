@@ -248,9 +248,9 @@ BattleScript_RunByUsingItem::
 BattleScript_ActionWatchesCarefully:
 	printfromtable gSafariReactionStringIds
 	waitmessage B_WAIT_TIME_LONG
-#if IS_FRLG
+	jumpifnotkantomap BattleScript_ActionWatchesCarefullyEnd @ Pokémon Universe: FRLG's in Kanto (was #if IS_FRLG)
 	playanimation BS_OPPONENT1, B_ANIM_SAFARI_REACTION
-#endif
+BattleScript_ActionWatchesCarefullyEnd:
 	end
 
 BattleScript_ActionGetNear:

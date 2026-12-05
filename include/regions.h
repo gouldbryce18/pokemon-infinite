@@ -29,6 +29,19 @@ static inline enum Region GetCurrentRegion(void)
     return GetRegionForSectionId(gMapHeader.regionMapSectionId);
 }
 
+// Pokémon Universe: the map is in Gen 1 Kanto (FireRed/LeafGreen's maps; Johto's Gen 2 Kanto is
+// REGION_JOHTO). expansion chooses between Emerald and FRLG when it is built (IS_FRLG); our game
+// has both, so there it chooses FRLG's in Gen 1 Kanto and Emerald's everywhere else
+// (docs/plans/kanto-second-pass.md).
+static inline bool32 IsKantoMap(void)
+{
+    return IS_FRLG || GetCurrentRegion() == REGION_KANTO;
+}
+
+// Pokémon Universe: the journey's last region, the only one whose Hall of Fame shows the credits
+// (owner, 2026-12-05); every other region's goes back to the game.
+#define UNIVERSE_LAST_REGION REGION_HOENN
+
 // Pokémon Universe: a hidden item's flag (asm/macros/map.inc, bg_hidden_item_event): with bit
 // 12 set, its place in the region's block (the same numbers in every region); else Emerald's.
 static inline u16 GetHiddenItemFlag(u32 hiddenItemId)

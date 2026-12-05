@@ -1,4 +1,5 @@
 #include "global.h"
+#include "region_info.h"
 #include "hall_of_fame.h"
 #include "task.h"
 #include "palette.h"
@@ -775,6 +776,9 @@ static void Task_Hof_HandleExit(u8 taskId)
 
 static void StartCredits(void)
 {
+    // Pokémon Universe: credits only after the journey's last region (src/regions.c)
+    if (ReturnToGameAfterHallOfFame())
+        return;
     SetMainCallback2(CB2_StartCreditsSequence);
 }
 

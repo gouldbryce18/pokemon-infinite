@@ -34,6 +34,13 @@ struct RegionCommonSave
 };
 
 #if !IS_FRLG
+// Kanto's own extra data
+struct KantoOwnSave
+{
+    // The Route 5 Day-Care's one Pokémon (FRLG keeps it in SaveBlock1, src/daycare.c)
+    struct DaycareMon route5DayCareMon;
+};
+
 // Johto's own extra data
 struct JohtoOwnSave
 {
@@ -53,6 +60,7 @@ struct RegionSave
     union
     {
 #if !IS_FRLG
+        struct KantoOwnSave kanto;
         struct JohtoOwnSave johto;
 #endif
         u8 space[REGION_OWN_SIZE];
@@ -74,6 +82,7 @@ struct SaveRegions
 extern struct SaveRegions gSaveRegions;
 
 #if !IS_FRLG
+#define gKantoSave (gSaveRegions.region[REGION_KANTO].own.kanto)
 #define gJohtoSave (gSaveRegions.region[REGION_JOHTO].own.johto)
 #endif
 #define GetRegionSave(r) (&gSaveRegions.region[r])

@@ -1669,6 +1669,16 @@
 	.endif
 	.endm
 
+	@ Pokémon Universe: jumps unless the map is in Gen 1 Kanto (FRLG's choices there, include/regions.h)
+	.macro jumpifnotkantomap ptr:req
+	callnative BS_JumpIfNotKantoMap
+	.ifdef NATIVE_POINTER_SIZE_8
+	.8byte \ptr
+	.else
+	.4byte \ptr
+	.endif
+	.endm
+
 	.macro jumpifcantloseitem ptr:req
 	callnative BS_JumpIfCantLoseItem
 	.ifdef NATIVE_POINTER_SIZE_8

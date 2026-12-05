@@ -13,7 +13,7 @@ merged, Mom's Champion check, and Steven as Hoenn's Champion: nothing on a branc
 | Region | Maps | State |
 |---|---|---|
 | Hoenn (Emerald) | Emerald's | expansion's game |
-| Kanto, Gen 1 (expansion's FRLG maps, Sevii Islands) | expansion's | New Game starts in Red's bedroom; own trainers, badges, starter. FRLG build-time choices still Emerald's (second pass) |
+| Kanto, Gen 1 (expansion's FRLG maps, Sevii Islands) | expansion's | New Game starts in Red's bedroom; own trainers, badges, starter; FRLG's choices (second pass, 2026-12-05) |
 | Johto + Gen 2 Kanto (from smithk200's port of Heart & Soul) | 397, every one loads and draws | events NOT played through past the opening |
 
 Journey: Kanto → Johto → Hoenn, by Mom, once the region's Champion is beaten. Every region follows
@@ -46,9 +46,11 @@ Journey: Kanto → Johto → Hoenn, by Mom, once the region's Champion is beaten
 - Merged 2026-12-05 (merge test 82/82): GitHub's build had failed since the learnsets merge (a
   clean build's `teachable_learnsets.h` had an unmatched `#endif`); fixed, and the Makefile now
   remakes that file when `species_info.h` changes. `gh` reads `gouldbryce18/pokemon-infinite`.
-- **Kanto's second pass** (`feature/kanto-second-pass`): every `IS_FRLG` choice listed with a
-  recommendation (`docs/plans/kanto-second-pass.md`); owner decisions in UNIVERSE_DECISIONS.
-  Next: its section 1 bugs (FIXES K3: the rival's first battle sends out Zigzagoon).
+- **Kanto's second pass** (`feature/kanto-second-pass`, 2026-12-05): FRLG's choices in Gen 1
+  Kanto, Emerald's elsewhere (`docs/plans/kanto-second-pass.md`): FRLG's first battle (the rival
+  had Birch's Zigzagoon), HM badges, doors, Safari Zone, Bill's PC, Route 5 Day-Care, Kanto's dex,
+  map pictures; a region's Hall of Fame returns to the game, credits only after Hoenn. To play
+  by hand: FIXES K4.
 
 ## Next (in order)
 
@@ -59,7 +61,7 @@ Journey: Kanto → Johto → Hoenn, by Mom, once the region's Champion is beaten
 3. Architecture review, what is left: D2 (story play-through tests: review phase 2), A5 (move
    region code into our own files as it is touched). B1 is gone: Johto is frozen (2026-12-04).
    The review: `docs/reviews/2026-12-04-architecture.md`.
-4. Gen 1 Kanto's second pass (`IS_FRLG` choices), then Sinnoh to test the template.
+4. Sinnoh, to test the template (Kanto's second pass is done; FIXES K4 to play by hand).
 
 Everything known to be broken or untested: `docs/FIXES.md` (the one list).
 

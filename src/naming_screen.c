@@ -1,4 +1,5 @@
 #include "global.h"
+#include "region_info.h"
 #include "naming_screen.h"
 #include "malloc.h"
 #include "palette.h"
@@ -729,7 +730,7 @@ static UNUSED void DisplaySentToPCMessage(void)
     if (FlagGet(FLAG_SYS_PC_LANETTE))
         stringToDisplay++;
 
-    StringExpandPlaceholders(gStringVar4, sTransferredToPCMessages[stringToDisplay]);
+    StringExpandPlaceholders(gStringVar4, GetPCTransferText(sTransferredToPCMessages[stringToDisplay])); // Pokémon Universe: Bill's PC in Kanto
     DrawDialogueFrame(0, FALSE);
     gTextFlags.canABSpeedUpPrint = TRUE;
     AddTextPrinterParameterized2(0, FONT_NORMAL, gStringVar4, GetPlayerTextSpeedDelay(), 0, TEXT_COLOR_DARK_GRAY, TEXT_COLOR_WHITE, TEXT_COLOR_LIGHT_GRAY);

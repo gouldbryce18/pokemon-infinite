@@ -74,6 +74,7 @@
  *   bag_item_count:ID quantity of item ID in the bag (CountTotalItemQuantityInBag)
  *   pc_box_count:N    Pokemon in PC box N (0 to 13)
  *   pc_box_species:N  species in PC box N, by position, comma separated ("none" when empty)
+ *   enemy_species:N   Pokémon Universe: species of the opponent's party slot N (0 to 5; 0 when empty)
  *   flag:ID           FlagGet(ID), 0 or 1 (ID below FLAGS_COUNT, or a special flag, which no save
  *                     holds, SPECIAL_FLAGS_START to SPECIAL_FLAGS_END)
  *   var:ID            VarGet(ID) (ID from VARS_START to VARS_END, or a special variable,

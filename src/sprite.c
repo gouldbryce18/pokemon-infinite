@@ -1073,12 +1073,22 @@ void JumpToTopOfAnimLoop(struct Sprite *sprite)
     {
         sprite->animCmdIndex--;
 
+#if PLATFORM_NATIVE
+        // An animation that loops without a loop-start marker (FRLG's Hall of Fame monitor,
+        // src/field_effect.c) read the command before its first one; the GBA read the previous
+        // object, found no marker and started again at the first command, as this does.
+        while (sprite->animCmdIndex != 0
+            && sprite->anims[sprite->animNum][sprite->animCmdIndex - 1].type != -3)
+            sprite->animCmdIndex--;
+#else
         while (sprite->anims[sprite->animNum][sprite->animCmdIndex - 1].type != -3)
         {
             if (sprite->animCmdIndex == 0)
                 break;
             sprite->animCmdIndex--;
         }
+#endif
+#line 1082
 
         sprite->animCmdIndex--;
     }

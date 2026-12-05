@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "event_data.h"
 #include "field_move.h"
 #include "fldeff.h"
@@ -19,8 +20,23 @@ static bool32 IsAlwaysTrue(enum FieldMove fieldMove)
     return TRUE;
 }
 
+// Pokémon Universe: in Gen 1 Kanto, FRLG's badge for each HM (the table below has the build's
+// choice, Emerald's in our game): its number, 1..8. Strength (4) and Surf (5) are the same in both.
+static const u8 sKantoFieldMoveBadge[FIELD_MOVES_COUNT] =
+{
+    [FIELD_MOVE_CUT]       = 2, // Cascade Badge
+    [FIELD_MOVE_FLASH]     = 1, // Boulder Badge
+    [FIELD_MOVE_ROCK_SMASH] = 6, // Marsh Badge
+    [FIELD_MOVE_STRENGTH]  = 4, // Rainbow Badge
+    [FIELD_MOVE_SURF]      = 5, // Soul Badge
+    [FIELD_MOVE_FLY]       = 3, // Thunder Badge
+    [FIELD_MOVE_WATERFALL] = 7, // Volcano Badge
+};
+
 static bool32 HasBadgeForFieldMove(enum FieldMove fieldMove)
 {
+    if (IsKantoMap() && sKantoFieldMoveBadge[fieldMove] != 0)
+        return FlagGet(FLAG_BADGE01_GET + sKantoFieldMoveBadge[fieldMove] - 1);
     return FlagGet(gFieldMoveInfo[fieldMove].arg + FLAG_BADGE01_GET);
 }
 

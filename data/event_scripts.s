@@ -1591,27 +1591,33 @@ EventScript_CableClub_SetVarResult0::
 	return
 
 Common_EventScript_UnionRoomAttendant::
-#if IS_FRLG
-	call CableClub_EventScript_UnionRoomAttendant_Frlg
-#else
+	specialvar VAR_RESULT, IsCurrentMapKanto @ Pokémon Universe: FRLG's in Kanto (was #if IS_FRLG)
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_UnionRoomAttendantKanto
 	call CableClub_EventScript_UnionRoomAttendant
-#endif
+	end
+
+Common_EventScript_UnionRoomAttendantKanto:
+	call CableClub_EventScript_UnionRoomAttendant_Frlg
 	end
 
 Common_EventScript_WirelessClubAttendant::
-#if IS_FRLG
-	call CableClub_EventScript_WirelessClubAttendant_Frlg
-#else
+	specialvar VAR_RESULT, IsCurrentMapKanto @ Pokémon Universe: FRLG's in Kanto (was #if IS_FRLG)
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_WirelessClubAttendantKanto
 	call CableClub_EventScript_WirelessClubAttendant
-#endif
+	end
+
+Common_EventScript_WirelessClubAttendantKanto:
+	call CableClub_EventScript_WirelessClubAttendant_Frlg
 	end
 
 Common_EventScript_DirectCornerAttendant::
-#if IS_FRLG
-	call CableClub_EventScript_DirectCornerAttendant_Frlg
-#else
+	specialvar VAR_RESULT, IsCurrentMapKanto @ Pokémon Universe: FRLG's in Kanto (was #if IS_FRLG)
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_DirectCornerAttendantKanto
 	call CableClub_EventScript_DirectCornerAttendant
-#endif
+	end
+
+Common_EventScript_DirectCornerAttendantKanto:
+	call CableClub_EventScript_DirectCornerAttendant_Frlg
 	end
 
 Common_EventScript_RemoveStaticPokemon::

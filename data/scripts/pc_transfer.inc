@@ -35,13 +35,25 @@ EventScript_SomeonesPCBoxFull::
 EventScript_TransferredLanettesPC::
 	specialvar VAR_RESULT, ShouldShowBoxWasFullMessage
 	goto_if_eq VAR_RESULT, TRUE, EventScript_LanettesPCBoxFull
+	specialvar VAR_RESULT, IsCurrentMapKanto @ Pokémon Universe: Bill's PC in Kanto
+	goto_if_eq VAR_RESULT, TRUE, EventScript_TransferredBillsPC
 	msgbox gText_PkmnTransferredLanettesPC, MSGBOX_DEFAULT
+	return
+
+EventScript_TransferredBillsPC:
+	msgbox gText_PkmnTransferredBillsPC, MSGBOX_DEFAULT
 	return
 
 EventScript_LanettesPCBoxFull::
 	specialvar VAR_RESULT, GetPCBoxToSendMon
 	bufferboxname STR_VAR_3, VAR_RESULT
+	specialvar VAR_RESULT, IsCurrentMapKanto @ Pokémon Universe: Bill's PC in Kanto (the box name is already copied)
+	goto_if_eq VAR_RESULT, TRUE, EventScript_BillsPCBoxFull
 	msgbox gText_PkmnTransferredLanettesPCBoxFull, MSGBOX_DEFAULT
+	return
+
+EventScript_BillsPCBoxFull:
+	msgbox gText_PkmnTransferredBillsPCBoxFull, MSGBOX_DEFAULT
 	return
 
 Common_EventScript_NoMoreRoomForPokemon::

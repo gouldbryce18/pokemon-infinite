@@ -1,4 +1,5 @@
 #include "global.h"
+#include "regions.h"
 #include "battle.h"
 #include "event_data.h"
 #include "field_player_avatar.h"
@@ -58,7 +59,7 @@ void EnterSafariMode(void)
     SetSafariZoneFlag();
     ClearAllPokeblockFeeders();
     gNumSafariBalls = 30;
-    if (IS_FRLG)
+    if (IsKantoMap())
         gSafariZoneStepCounter = 600;
     else
         gSafariZoneStepCounter = 500;

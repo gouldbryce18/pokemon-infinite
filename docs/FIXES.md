@@ -142,9 +142,16 @@ Heart & Soul), **later** (comes with maps not imported yet, or a big separate jo
 
 ## K. Gen 1 Kanto
 
-- **K1 (later). The second pass: the ~212 build-time FRLG/Emerald choices** (`IS_FRLG`): Kanto's own
-  player sprite, wild Pokémon, music and region map by region, and which badge allows which HM
-  (`src/field_move.c`); sorted by what a player would notice (`docs/REGION_TEMPLATE.md`).
+- **K4. To play by hand: Kanto's second pass** (2026-12-05; the replays cover the rival's first
+  battle and the Hall of Fame): the Old Man's catching demo in Viridian; the Safari Zone (bait,
+  rocks, 600 steps, the exit to Fuchsia); the Route 5 Day-Care (leave a Pokémon, walk, take it
+  back); a door opening in Pallet and Viridian; a PC lighting up; Bill's PC in its texts; Surf
+  and Bicycle music; a blackout's "PROF. OAK"; Fly needing the Thunder Badge; the Pokédex's
+  Kanto numbers; a map picture entering Mt. Moon. `docs/plans/kanto-second-pass.md`.
+- **K5. Not done in the second pass** (`docs/plans/kanto-second-pass.md`, "As built"): the
+  Trainer Tower (with the post-game, after Sinnoh); Johto's own Pokédex and Johto's HM badges
+  (Johto still has Hoenn's dex and Emerald's badges: J-list when Johto is played); the credits
+  after the last region are Emerald's until the game has its own.
 - **K2 (later). A real way into and out of Kanto** (Mom's truck is a test; the owner wants it only
   at Kanto's end eventually).
 
@@ -169,6 +176,13 @@ Heart & Soul), **later** (comes with maps not imported yet, or a big separate jo
   instead; the old uses still need sorting into each region's own flag.
 
 ## Done
+
+- ~~K1. The second pass: the 226 build-time FRLG/Emerald choices~~: 2026-12-05, FRLG's in Gen 1
+  Kanto, Emerald's elsewhere (`docs/plans/kanto-second-pass.md`); to play by hand: K4.
+- ~~K3. The Kanto rival's first battle sends out Birch's level 2 Zigzagoon~~: fixed 2026-12-05
+  with K1; `tests/smoke/kanto_opening.replay` checks his Charmander.
+- ~~GitHub's build fails since the learnsets merge~~ (found 2026-12-05): a clean build's
+  `teachable_learnsets.h` had an unmatched `#endif`; fixed 2026-12-05.
 
 - ~~Continue crashes on a map with no people~~ (found 2026-12-04, never listed): 171 maps,
   Johto's bedroom among them; fixed with the region table (`docs/UPSTREAM_MODIFICATIONS.md`,
