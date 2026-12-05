@@ -1,6 +1,6 @@
 # Gen 1 Kanto's second pass: the build-time FRLG/Emerald choices (FIXES K1)
 
-Drafted 2026-12-05. expansion builds either Emerald or FireRed/LeafGreen, and chooses between
+Drafted and built 2026-12-05 (as built: the end of this file). expansion builds either Emerald or FireRed/LeafGreen, and chooses between
 them in 226 places with `IS_FRLG` (always 0 in our game). Kanto (Gen 1) uses FRLG's maps and
 scripts, but every one of these places still chooses Emerald. This lists them all, grouped by
 what a player would notice, each with a recommendation. Nothing here is built yet.
@@ -85,3 +85,21 @@ what a player would notice, each with a recommendation. Nothing here is built ye
 2. Section 2 and 3: look and sound.
 3. Section 4: the Route 5 Day-Care (with FIXES J1, Johto's).
 4. Section 5 after the owner's answers.
+
+## As built (2026-12-05)
+
+The owner asked for every choice at once. Built: sections 1 to 3 all as recommended, and from
+section 4 the Route 5 Day-Care (Kanto's own save space, `struct KantoOwnSave`). From section 5:
+the regional Pokédex follows the map (Kanto's in Kanto; Johto still Hoenn's, FIXES K5), the
+map pictures are on in Kanto, and a region's Hall of Fame goes back to the game (its
+`setrespawn`) unless it is `UNIVERSE_LAST_REGION` (Hoenn), which rolls the credits.
+Differences from the list:
+- The bike state follows the map (K), not Emerald's: expansion's standard bike sets both bike
+  flags, as FRLG's state does.
+- The region's name (`{REGION}`, the region map's title) is the current region's from
+  `gRegionInfo`, for every region.
+- Johto's `GameClear` set its Continue to Littleroot; it now continues at New Bark Town.
+- Left as they were: the trainer card, the title screen, intro and credits, the debug menu's
+  cheat start, Emerald's starter bag (Hoenn only), the Trainer Tower (post-game).
+Tested by `tests/smoke/kanto_opening.replay` (the rival's Charmander, FRLG's first battle,
+Kanto's Hall of Fame and the return to Pallet Town); the rest by hand: FIXES K4.
