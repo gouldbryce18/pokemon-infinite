@@ -142,9 +142,12 @@ Heart & Soul), **later** (comes with maps not imported yet, or a big separate jo
 
 ## K. Gen 1 Kanto
 
-- **K1 (later). The second pass: the ~212 build-time FRLG/Emerald choices** (`IS_FRLG`): Kanto's own
-  player sprite, wild Pokémon, music and region map by region, and which badge allows which HM
-  (`src/field_move.c`); sorted by what a player would notice (`docs/REGION_TEMPLATE.md`).
+- **K1. The second pass: the 226 build-time FRLG/Emerald choices** (`IS_FRLG`), each listed with a
+  recommendation in `docs/plans/kanto-second-pass.md` (2026-12-05); the bugs below first.
+- **K3. The rival's first battle in Oak's lab sends out a level 2 Zigzagoon** (Emerald's first
+  battle, `src/battle_controllers.c`), without Oak's tips; found 2026-12-05. Likely the same kind:
+  the Old Man's demo as Wally, the Safari Zone's exit to Hoenn, Emerald's HM badges in Kanto
+  (`docs/plans/kanto-second-pass.md`, section 1).
 - **K2 (later). A real way into and out of Kanto** (Mom's truck is a test; the owner wants it only
   at Kanto's end eventually).
 
