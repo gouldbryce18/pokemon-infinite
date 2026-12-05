@@ -46,7 +46,7 @@ Journey: Kanto → Johto → Hoenn, by Mom, once the region's Champion is beaten
 - Merged 2026-12-05 (merge test 82/82): GitHub's build had failed since the learnsets merge (a
   clean build's `teachable_learnsets.h` had an unmatched `#endif`); fixed, and the Makefile now
   remakes that file when `species_info.h` changes. `gh` reads `gouldbryce18/pokemon-infinite`.
-- **Kanto's second pass** (`feature/kanto-second-pass`, 2026-12-05): FRLG's choices in Gen 1
+- **Kanto's second pass** merged 2026-12-05 (merge test 82/82): FRLG's choices in Gen 1
   Kanto, Emerald's elsewhere (`docs/plans/kanto-second-pass.md`): FRLG's first battle (the rival
   had Birch's Zigzagoon), HM badges, doors, Safari Zone, Bill's PC, Route 5 Day-Care, Kanto's dex,
   map pictures; a region's Hall of Fame returns to the game, credits only after Hoenn. To play
