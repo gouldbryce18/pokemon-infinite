@@ -251,9 +251,9 @@ const struct SpeciesInfo gSpeciesInfo[] =
     },
     */
 
-#if !TESTING // expansion's tests check its engine with its own species data
+// (its own "not in expansion's tests" test is inside it: tools/learnset_helpers/make_teaching_types.py
+// reads this file's conditional lines, and one of ours here unbalanced its output)
 #include "species_info_universe.h"
-#endif
 };
 #pragma GCC diagnostic pop
 
