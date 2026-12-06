@@ -1,0 +1,49 @@
+# Story jumps: play-test any scripted scene (owner, 2026-12-05)
+
+The owner wants to play-test the story without playing to it: jump to just before any scripted
+scene (an NPC's cutscene, a rival, a Gym Leader, a gift, a legendary), with a fitting team, in
+all three regions. Johto first (its story is the least tested: FIXES J6-J13), then Kanto, then
+Hoenn. Sinnoh waits until the owner has play-tested.
+
+## How a jump works
+
+The debug menu (Start with R held): **Story jump… > region > scene**. A jump:
+
+1. starts a **fresh game** (the same reset as New Game; the current game is dropped, the player's
+   name and gender kept), as a journey begun in Kanto; the regions before the jump's region
+   (Kanto → Johto → Hoenn) are started and cleared;
+2. applies, in order, the **"after" of every earlier scene** of that region: the flags, vars and
+   badges its script leaves set (through `SetDataRegion`, so it works from any map);
+3. gives the scene's **team** (the region's starter line and catchable Pokémon at a fitting
+   level, knowing the HMs the story has reached) and its key items and money;
+4. **warps** to the spot just before the scene.
+
+## The scene lists
+
+One file a region, `tools/universe/story_jumps/<region>.txt`, in story order:
+
+```
+scene Elm's lab: the starter
+  at MAP_NEW_BARK_TOWN_LAB 4 3
+  team 1
+  after
+    setvar VAR_NEWBARKTOWN_LABSTATE, 2
+    setflag FLAG_SYS_POKEMON_GET
+```
+
+`at` is where the player stands before the scene; `after` is what the scene leaves set (script
+commands); `team N` picks one of the region's team stages (`teamstage N: SPECIES LEVEL ...`).
+`tools/universe/story_jumps.py` makes from them `data/scripts/story_jumps.inc` (one script a
+scene) and `src/data/story_jumps.h` (the debug menu's lists), and `--check` says whether they are
+up to date (the merge test runs it).
+
+Writing a scene's `after`: a scene's script branches (the starter choice, yes/no) and moves its
+story var step by step, so a tool cannot know which branch is "the story". The tool lists every
+flag and var a scene's script (and what it calls) can set, as help; the list says what the
+normal play-through leaves.
+
+## Tests
+
+A replay (`tests/smoke/story_jumps.replay`) jumps to scenes in each region and checks that the
+scene starts there: the script runs, its story var moves on. Each region's list gets checked
+this way as it is written.

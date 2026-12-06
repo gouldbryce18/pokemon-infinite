@@ -555,3 +555,9 @@ The 226 build-time FRLG/Emerald choices (`docs/plans/kanto-second-pass.md`): eac
   shows credits (the game's own, decided with the title screen later).
 - **FireRed's map name pictures in Kanto** (entering Mt. Moon, Rock Tunnel, ...); Hoenn and Johto
   keep the plain name popup.
+
+## 2026-12-05: Story jumps for play-testing (owner)
+- **Johto's catch-up next; Sinnoh waits** until the owner has play-tested.
+- **A better play-test: jump to just before any scripted scene** (cutscenes, rivals, leaders,
+  gifts, legendaries) from the debug menu, in all three regions, with a fitting team.
+  Plan: `docs/plans/story-jumps.md`.
