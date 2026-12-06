@@ -6,6 +6,11 @@ StoryJump_Johto_Team01:
 	givemon SPECIES_CYNDAQUIL, 5, ITEM_NONE
 	return
 
+StoryJump_Johto_Team02:
+	givemon SPECIES_CYNDAQUIL, 8, ITEM_NONE
+	givemon SPECIES_PIDGEY, 5, ITEM_NONE
+	return
+
 StoryJump_Johto_After01: @ after "Bedroom: the clock"
 	setvar VAR_NEWBARK_TOWN_STATE, 1
 	setflag FLAG_SET_WALL_CLOCK
@@ -46,6 +51,54 @@ StoryJump_Johto_After06: @ after "Lab door: a Potion"
 	additem ITEM_POTION
 	setflag FLAG_RECEIVED_FIRST_POTION
 	setvar VAR_NEWBARKTOWN_LABSTATE, 3
+	return
+
+StoryJump_Johto_After07: @ after "Cherrygrove: the guide"
+	setflag FLAG_VISITED_CHERRYGROVE_CITY
+	setflag FLAG_HIDE_GUIDE_GENT_CHERRYGROVE
+	clearflag FLAG_HIDE_CHERRYGROVE_GUIDE_GENT_HOUSE
+	setvar VAR_CHERRYGROVE_CITY_STATE, 1
+	return
+
+StoryJump_Johto_After08: @ after "Mr. Pokémon: the Egg"
+	additem ITEM_MYSTERY_EGG
+	setflag FLAG_DELIVERED_EGG
+	clearflag FLAG_HIDE_MRPOKEMON
+	setvar VAR_NEWBARKTOWN_LABSTATE, 4
+	setflag FLAG_HIDE_SILVER_NEWBARKTOWN
+	setflag FLAG_SYS_POKEDEX_GET
+	clearflag FLAG_HIDE_LAB_POLICEMAN
+	setvar VAR_CHERRYGROVE_CITY_STATE, 2
+	setrespawn HEAL_LOCATION_GS_CHERRYGROVE_CITY
+	clearflag FLAG_HIDE_SILVER_CHERRYGROVE
+	return
+
+StoryJump_Johto_After09: @ after "Route 30: Elm calls"
+	setvar VAR_CHERRYGROVE_CITY_STATE, 3
+	return
+
+StoryJump_Johto_After10: @ after "Cherrygrove: the rival"
+	settrainerflag TRAINER_RIVAL_TOTODILE_1
+	setflag FLAG_HIDE_SILVER_CHERRYGROVE
+	setvar VAR_CHERRYGROVE_CITY_STATE, 4
+	return
+
+StoryJump_Johto_After11: @ after "Elm's lab: the police"
+	setflag FLAG_HIDE_TOTODILEBALL
+	setflag FLAG_NAMED_SILVER
+	setflag FLAG_HIDE_LAB_POLICEMAN
+	setvar VAR_NEWBARKTOWN_LABSTATE, 5
+	setvar VAR_NEWBARK_TOWN_STATE, 4
+	setflag FLAG_HIDE_MOMS_FRIEND
+	clearflag FLAG_HIDE_MOMS_FRIEND2
+	setflag FLAG_ADVENTURE_STARTED
+	removeitem ITEM_MYSTERY_EGG
+	return
+
+StoryJump_Johto_After12: @ after "Lab door: Poké Balls"
+	additem ITEM_POKE_BALL, 5
+	setflag FLAG_RECEIVED_FIRST_BALLS
+	setvar VAR_NEWBARKTOWN_LABSTATE, 6
 	return
 
 StoryJump_Johto_Scene01:: @ Bedroom: the clock
@@ -108,6 +161,111 @@ StoryJump_Johto_Scene06:: @ Lab door: a Potion
 	call StoryJump_Johto_After04
 	call StoryJump_Johto_After05
 	call StoryJump_Johto_Team01
+	special StoryJump_End
+	warp MAP_GS_NEW_BARK_TOWN_LAB, 6, 11
+	waitstate
+	end
+
+StoryJump_Johto_Scene07:: @ Cherrygrove: the guide
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_Team01
+	special StoryJump_End
+	warp MAP_GS_CHERRYGROVE_CITY, 58, 10
+	waitstate
+	end
+
+StoryJump_Johto_Scene08:: @ Mr. Pokémon: the Egg
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_Team01
+	special StoryJump_End
+	warp MAP_GS_ROUTE30_MR_POKEMONS_HOUSE, 5, 8
+	waitstate
+	end
+
+StoryJump_Johto_Scene09:: @ Route 30: Elm calls
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_Team01
+	special StoryJump_End
+	warp MAP_GS_ROUTE30, 35, 5
+	waitstate
+	end
+
+StoryJump_Johto_Scene10:: @ Cherrygrove: the rival
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_Team02
+	special StoryJump_End
+	warp MAP_GS_CHERRYGROVE_CITY, 55, 10
+	waitstate
+	end
+
+StoryJump_Johto_Scene11:: @ Elm's lab: the police
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_Team02
+	special StoryJump_End
+	warp MAP_GS_NEW_BARK_TOWN_LAB, 6, 11
+	waitstate
+	end
+
+StoryJump_Johto_Scene12:: @ Lab door: Poké Balls
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_Team02
 	special StoryJump_End
 	warp MAP_GS_NEW_BARK_TOWN_LAB, 6, 11
 	waitstate

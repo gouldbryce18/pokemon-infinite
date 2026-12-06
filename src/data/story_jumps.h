@@ -7,6 +7,12 @@ extern const u8 StoryJump_Johto_Scene03[];
 extern const u8 StoryJump_Johto_Scene04[];
 extern const u8 StoryJump_Johto_Scene05[];
 extern const u8 StoryJump_Johto_Scene06[];
+extern const u8 StoryJump_Johto_Scene07[];
+extern const u8 StoryJump_Johto_Scene08[];
+extern const u8 StoryJump_Johto_Scene09[];
+extern const u8 StoryJump_Johto_Scene10[];
+extern const u8 StoryJump_Johto_Scene11[];
+extern const u8 StoryJump_Johto_Scene12[];
 
 static const struct DebugMenuOption sDebugMenu_StoryJump_Johto[] =
 {
@@ -16,6 +22,12 @@ static const struct DebugMenuOption sDebugMenu_StoryJump_Johto[] =
     { COMPOUND_STRING("04 Elm's lab: a starter"), DebugAction_ExecuteScript, StoryJump_Johto_Scene04 },
     { COMPOUND_STRING("05 Elm: to Mr. Pokémon"), DebugAction_ExecuteScript, StoryJump_Johto_Scene05 },
     { COMPOUND_STRING("06 Lab door: a Potion"), DebugAction_ExecuteScript, StoryJump_Johto_Scene06 },
+    { COMPOUND_STRING("07 Cherrygrove: the guide"), DebugAction_ExecuteScript, StoryJump_Johto_Scene07 },
+    { COMPOUND_STRING("08 Mr. Pokémon: the Egg"), DebugAction_ExecuteScript, StoryJump_Johto_Scene08 },
+    { COMPOUND_STRING("09 Route 30: Elm calls"), DebugAction_ExecuteScript, StoryJump_Johto_Scene09 },
+    { COMPOUND_STRING("10 Cherrygrove: the rival"), DebugAction_ExecuteScript, StoryJump_Johto_Scene10 },
+    { COMPOUND_STRING("11 Elm's lab: the police"), DebugAction_ExecuteScript, StoryJump_Johto_Scene11 },
+    { COMPOUND_STRING("12 Lab door: Poké Balls"), DebugAction_ExecuteScript, StoryJump_Johto_Scene12 },
     { NULL }
 };
 

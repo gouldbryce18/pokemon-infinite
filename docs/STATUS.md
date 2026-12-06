@@ -54,7 +54,7 @@ Journey: Kanto → Johto → Hoenn, by Mom, once the region's Champion is beaten
 
 - **Story jumps** (`feature/story-jumps`, `docs/plans/story-jumps.md`): the debug menu's
   Story jump… > region > scene. The engine works (tested on Johto 05); Johto's list has its
-  first 6 scenes (New Bark Town). Next: the rest of Johto's story, then Kanto's, then Hoenn's;
+  first 12 scenes (New Bark Town to the aide's Poké Balls). Next: the rest of Johto's story, then Kanto's, then Hoenn's;
   then Johto's fixes as the play-tests find them. Sinnoh waits (owner).
 
 ## Next (in order)

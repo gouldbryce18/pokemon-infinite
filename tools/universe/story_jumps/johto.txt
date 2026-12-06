@@ -5,6 +5,10 @@ region JOHTO
 teamstage 1
   CYNDAQUIL 5
 
+teamstage 2
+  CYNDAQUIL 8
+  PIDGEY 5
+
 # ---- New Bark Town --------------------------------------------------------------------------
 scene Bedroom: the clock
   at MAP_GS_NEW_BARK_TOWN_PLAYERS_HOUSE_2F 9 4
@@ -59,3 +63,65 @@ scene Lab door: a Potion
     additem ITEM_POTION
     setflag FLAG_RECEIVED_FIRST_POTION
     setvar VAR_NEWBARKTOWN_LABSTATE, 3
+
+# ---- Cherrygrove and Mr. Pokémon -----------------------------------------------------------
+scene Cherrygrove: the guide
+  at MAP_GS_CHERRYGROVE_CITY 58 10
+  team 1
+  after
+    setflag FLAG_VISITED_CHERRYGROVE_CITY
+    setflag FLAG_HIDE_GUIDE_GENT_CHERRYGROVE
+    clearflag FLAG_HIDE_CHERRYGROVE_GUIDE_GENT_HOUSE
+    setvar VAR_CHERRYGROVE_CITY_STATE, 1
+
+scene Mr. Pokémon: the Egg
+  at MAP_GS_ROUTE30_MR_POKEMONS_HOUSE 5 8
+  team 1
+  after
+    additem ITEM_MYSTERY_EGG
+    setflag FLAG_DELIVERED_EGG
+    clearflag FLAG_HIDE_MRPOKEMON
+    setvar VAR_NEWBARKTOWN_LABSTATE, 4
+    setflag FLAG_HIDE_SILVER_NEWBARKTOWN
+    setflag FLAG_SYS_POKEDEX_GET
+    clearflag FLAG_HIDE_LAB_POLICEMAN
+    setvar VAR_CHERRYGROVE_CITY_STATE, 2
+    setrespawn HEAL_LOCATION_GS_CHERRYGROVE_CITY
+    clearflag FLAG_HIDE_SILVER_CHERRYGROVE
+
+scene Route 30: Elm calls
+  at MAP_GS_ROUTE30 35 5
+  team 1
+  after
+    setvar VAR_CHERRYGROVE_CITY_STATE, 3
+
+scene Cherrygrove: the rival
+  at MAP_GS_CHERRYGROVE_CITY 55 10
+  team 2
+  after
+    settrainerflag TRAINER_RIVAL_TOTODILE_1
+    setflag FLAG_HIDE_SILVER_CHERRYGROVE
+    setvar VAR_CHERRYGROVE_CITY_STATE, 4
+
+# ---- Back to New Bark Town -------------------------------------------------------------------
+scene Elm's lab: the police
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 11
+  team 2
+  after
+    setflag FLAG_HIDE_TOTODILEBALL
+    setflag FLAG_NAMED_SILVER
+    setflag FLAG_HIDE_LAB_POLICEMAN
+    setvar VAR_NEWBARKTOWN_LABSTATE, 5
+    setvar VAR_NEWBARK_TOWN_STATE, 4
+    setflag FLAG_HIDE_MOMS_FRIEND
+    clearflag FLAG_HIDE_MOMS_FRIEND2
+    setflag FLAG_ADVENTURE_STARTED
+    removeitem ITEM_MYSTERY_EGG
+
+scene Lab door: Poké Balls
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 11
+  team 2
+  after
+    additem ITEM_POKE_BALL, 5
+    setflag FLAG_RECEIVED_FIRST_BALLS
+    setvar VAR_NEWBARKTOWN_LABSTATE, 6
