@@ -656,6 +656,8 @@ static const struct known_map known_maps[] = {
     {MAP_GS_SAFARI_ZONE_TOP_MID, "MAP_GS_SAFARI_ZONE_TOP_MID"},
     {MAP_GS_SAFARI_ZONE_TOP_RIGHT, "MAP_GS_SAFARI_ZONE_TOP_RIGHT"},
     {MAP_ROUTE1, "MAP_ROUTE1"},
+    {MAP_PEWTER_CITY_GYM, "MAP_PEWTER_CITY_GYM"},
+    {MAP_RUSTBORO_CITY_GYM, "MAP_RUSTBORO_CITY_GYM"},
 };
 
 static void fact_map_name(char *out, size_t size)

@@ -5,8 +5,8 @@ and updates it whenever work is committed or a decision is made. Keep it to one 
 history is in `docs/JOURNAL.md` and the commits. **Pull before you start, push before you
 switch computers.**
 
-Last updated: 2026-12-05: Emerald Legacy's first batch, its moves and Hoenn's wild Pokémon are
-merged, Mom's Champion check, and Steven as Hoenn's Champion: nothing on a branch (plan: `docs/plans/emerald-legacy.md`).
+Last updated: 2026-12-05: story jumps for all three regions (`feature/story-jumps-2`; plan:
+`docs/plans/story-jumps.md`).
 
 ## In the game
 
@@ -52,14 +52,14 @@ Journey: Kanto → Johto → Hoenn, by Mom, once the region's Champion is beaten
   map pictures; a region's Hall of Fame returns to the game, credits only after Hoenn. To play
   by hand: FIXES K4.
 
-- **Story jumps** (`feature/story-jumps`, `docs/plans/story-jumps.md`): the debug menu's
-  Story jump… > region > chapter > scene. Johto has 37 scenes in 4 chapters: New Bark and
-  Cherrygrove, Violet City (Sprout Tower, Falkner, the Togepi Egg), Azalea and Ilex Forest
-  (Slowpoke Well, Bugsy, the rival, HM Cut), Goldenrod City (the bike, the radio, Whitney, the
-  Squirtbottle). Every scene was jumped to and its landing checked; `story_jumps.replay` plays
-  Elm, Whitney's Gym and Falkner. Next: Johto from Route 35 (the Bug-Catching Contest, Ecruteak,
-  the Burned Tower) on, then Kanto's list, then Hoenn's; then Johto's fixes as the play-tests
-  find them. Sinnoh waits (owner).
+- **Story jumps** (`feature/story-jumps-2`, `docs/plans/story-jumps.md`): the debug menu's
+  Story jump… > region > chapter > scene, for every region's whole story: Kanto 62 scenes
+  (FireRed, through the Sevii Islands), Johto 126 (through Red on Mt. Silver), Hoenn 58 (through
+  Steven). Every scene was jumped to and its landing checked; `story_jumps.replay` plays Elm,
+  Whitney and Falkner and lands at Brock and Roxanne. Found on the way: a crash on any
+  `warp MAP, N` (port fix, `src/event_data.c`) and Blaine giving no Volcano Badge (Johto, fixed).
+  Next: the owner play-tests with them; Johto's fixes as the play-tests find them. Sinnoh waits
+  (owner).
 
 ## Next (in order)
 

@@ -22,6 +22,7 @@ wait-until debug_menu_open=1 max 60
 press DOWN times 11 # Story jump...
 press A
 wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN # Johto (after Kanto)
 press A # Johto
 wait 15
 press A # chapter: New Bark, Cherrygrove
@@ -53,6 +54,7 @@ wait-until debug_menu_open=1 max 600
 press DOWN times 11 # Story jump...
 press A
 wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN # Johto (after Kanto)
 press A # Johto
 wait-until task_last=DebugTask_HandleMenuInput_General max 60
 press DOWN times 3 # chapter: Goldenrod City
@@ -72,6 +74,52 @@ mash A until region_var:2:16729=4 max 3000
 mash B until controls_locked=0 max 3000
 screenshot j35_whitney
 
+# Kanto (FireRed), chapter "Pallet to Pewter", scene 08 "Pewter Gym: Brock": in front of Brock
+# with Bulbasaur, Pidgey and Nidoran; talking to him starts his battle (checked in the next jump).
+hold R
+press START
+release R
+wait-until debug_menu_open=1 max 600
+press DOWN times 11 # Story jump...
+press A
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press A # Kanto
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press A # chapter: Pallet to Pewter
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN times 7 # 08 Pewter Gym: Brock
+press A
+wait-until map_name=MAP_PEWTER_CITY_GYM max 600
+wait 60 # the arrival fade
+wait-until controls_locked=0 max 600
+expect pos=6,6
+expect party_species=1,16,32
+screenshot k08_brock
+
+# Hoenn, chapter "Rustboro, Dewford", scene 13 "Rustboro Gym: Roxanne": in front of Roxanne with
+# Mudkip, Zigzagoon and Shroomish.
+hold R
+press START
+release R
+wait-until debug_menu_open=1 max 600
+press DOWN times 11 # Story jump...
+press A
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN times 2 # Hoenn
+press A
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN # chapter: Rustboro, Dewford
+press A
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN # 13 Rustboro Gym: Roxanne
+press A
+wait-until map_name=MAP_RUSTBORO_CITY_GYM max 600
+wait 60 # the arrival fade
+wait-until controls_locked=0 max 600
+expect pos=5,3
+expect party_species=258,263,285
+screenshot h13_roxanne
+
 # Violet chapter, scene 16 "Violet Gym: Falkner": talking to Falkner starts his battle.
 hold R
 press START
@@ -80,6 +128,7 @@ wait-until debug_menu_open=1 max 600
 press DOWN times 11 # Story jump...
 press A
 wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN # Johto (after Kanto)
 press A # Johto
 wait-until task_last=DebugTask_HandleMenuInput_General max 60
 press DOWN times 1 # chapter: Violet City
