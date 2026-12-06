@@ -5,7 +5,7 @@ and updates it whenever work is committed or a decision is made. Keep it to one 
 history is in `docs/JOURNAL.md` and the commits. **Pull before you start, push before you
 switch computers.**
 
-Last updated: 2026-12-05: story jumps for all three regions (`feature/story-jumps-2`; plan:
+Last updated: 2026-12-05: story jumps for all three regions, merged (plan:
 `docs/plans/story-jumps.md`).
 
 ## In the game
@@ -52,7 +52,7 @@ Journey: Kanto → Johto → Hoenn, by Mom, once the region's Champion is beaten
   map pictures; a region's Hall of Fame returns to the game, credits only after Hoenn. To play
   by hand: FIXES K4.
 
-- **Story jumps** (`feature/story-jumps-2`, `docs/plans/story-jumps.md`): the debug menu's
+- **Story jumps** (merged 2026-12-05, merge test 87/87; `docs/plans/story-jumps.md`): the debug menu's
   Story jump… > region > chapter > scene, for every region's whole story: Kanto 62 scenes
   (FireRed, through the Sevii Islands), Johto 126 (through Red on Mt. Silver), Hoenn 58 (through
   Steven). Every scene was jumped to and its landing checked; `story_jumps.replay` plays Elm,
