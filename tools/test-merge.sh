@@ -61,6 +61,8 @@ python3 -I tools/universe/gen_learnset_data.py --check > "$out/learnset_data.log
 check "learnset data" $? "$(tail -1 "$out/learnset_data.log" | cut -c1-80)"
 python3 -I tools/universe/obstacle_flags.py --check > "$out/obstacle_flags.log" 2>&1
 check "rock and tree flags" $? "$(tail -1 "$out/obstacle_flags.log" | cut -c1-80)"
+python3 -I tools/universe/story_jumps.py --check > "$out/story_jumps.log" 2>&1
+check "story jumps" $? "$(tail -1 "$out/story_jumps.log" | cut -c1-80)"
 tools/build-native.sh --os linux > "$out/pc_build.log" 2>&1
 check "pc build" $?
 make -f Makefile.native -j"$jobs" native BITS=64 SANITIZE=1 > "$out/san_build.log" 2>&1

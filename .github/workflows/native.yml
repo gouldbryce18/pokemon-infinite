@@ -118,6 +118,9 @@ jobs:
       - name: Every breakable rock and cuttable tree has its own flag (stays cleared)
         run: python3 -I tools/universe/obstacle_flags.py --check
 
+      - name: The story jumps are made from their scene lists (docs/plans/story-jumps.md)
+        run: python3 -I tools/universe/story_jumps.py --check
+
       - name: Gates d and e, 64-bit
         run: |
           set -o pipefail; mkdir -p ci-logs

@@ -1,0 +1,100 @@
+# Story jumps (docs/plans/story-jumps.md): New Game, then the debug menu's Story jump... >
+# region > scene, and the scene starts there. Run: build/native64/pokeemerald-native --headless
+# --silent --unthrottled --replay tests/smoke/story_jumps.replay --out OUT --save OUT/s.sav
+# --rtc-offset OUT/s.rtc --rtc-fixed 1700000000      (exit 0: every expect held)
+# The debug menu: Story jump... is the 12th entry (11 down), before Cancel; a region's scenes are
+# numbered as in tools/universe/story_jumps/<region>.txt. Johto's story vars:
+# VAR_NEWBARK_TOWN_STATE 0x4150 = 16720, VAR_NEWBARKTOWN_LABSTATE 0x4152 = 16722.
+
+wait-until callback2=MainCB2 max 20000
+wait-until task_first=Task_TitleScreenPhase3 max 600
+press START
+wait-until task_first=Task_HandleMainMenuInput max 600
+press A
+wait-until callback2=CB2_Overworld max 3000
+wait-until controls_locked=0 max 600
+
+# ---- Johto 05, Elm: to Mr. Pokémon: in the lab with Cyndaquil; talking to Elm sends you off
+hold R
+press START
+release R
+wait-until debug_menu_open=1 max 60
+press DOWN times 11 # Story jump...
+press A
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press A # Johto
+wait 15
+press A # chapter: New Bark, Cherrygrove
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN times 4
+press A
+wait-until map_name=MAP_GS_NEW_BARK_TOWN_LAB max 600
+wait 60 # the arrival fade
+wait-until controls_locked=0 max 600
+expect pos=6,4
+expect party_species=155
+expect got_pokemon=1:0,2:1,3:0,4:0,5:0,6:0,7:0,8:0,9:0,10:0
+expect region_var:2:16722=1
+expect region_var:2:16720=2
+press UP # face Elm
+wait 30 # the turn
+press A
+mash A until controls_locked=0 max 3000
+expect region_var:2:16722=2
+expect region_var:2:16720=3
+screenshot j05_elm
+
+# Goldenrod chapter, scene 35 "Whitney: crying": one step toward Whitney and the Gym's girl
+# tells you to come back once Whitney has stopped crying (VAR_GOLDENROD_CITY_STATE 3 -> 4).
+hold R
+press START
+release R
+wait-until debug_menu_open=1 max 600
+press DOWN times 11 # Story jump...
+press A
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press A # Johto
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN times 3 # chapter: Goldenrod City
+press A
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN times 4 # 35 Whitney: crying
+press A
+wait-until map_name=MAP_GS_GOLDENROD_CITY_GYM max 600
+wait 60 # the arrival fade
+wait-until controls_locked=0 max 600
+expect pos=15,12
+expect region_var:2:16729=3
+press UP # turn
+wait 20
+press UP # the step onto the trigger
+mash A until region_var:2:16729=4 max 3000
+mash B until controls_locked=0 max 3000
+screenshot j35_whitney
+
+# Violet chapter, scene 16 "Violet Gym: Falkner": talking to Falkner starts his battle.
+hold R
+press START
+release R
+wait-until debug_menu_open=1 max 600
+press DOWN times 11 # Story jump...
+press A
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press A # Johto
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN times 1 # chapter: Violet City
+press A
+wait-until task_last=DebugTask_HandleMenuInput_General max 60
+press DOWN times 3 # 16 Violet Gym: Falkner
+press A
+wait-until map_name=MAP_GS_VIOLET_CITY_GYM max 600
+wait 60 # the arrival fade
+wait-until controls_locked=0 max 600
+expect pos=9,5
+expect party_species=155,16,74
+press UP # face Falkner
+wait 30
+press A
+mash A until in_battle=1 max 3000
+expect enemy_species:0=16
+screenshot j16_falkner

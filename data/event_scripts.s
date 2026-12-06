@@ -1172,6 +1172,7 @@ EventScript_SetBrineyLocation_Route109::
 	.include "data/scripts/pkmn_center_nurse.inc"
 	.include "data/scripts/obtain_item.inc"
 	.include "data/scripts/trade_evolution_npc.inc"
+	.include "data/scripts/story_jumps.inc" @ Pokémon Universe: generated, tools/universe/story_jumps.py
 	.include "data/scripts/record_mix.inc"
 	.include "data/scripts/pc.inc"
 	.include "data/scripts/move_relearner.inc"

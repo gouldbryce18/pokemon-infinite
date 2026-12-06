@@ -1,0 +1,457 @@
+# Johto's story in scenes (docs/plans/story-jumps.md). The play-through: Cyndaquil
+# (VAR_STARTER_MON 1), the rival takes Totodile.
+region JOHTO
+
+teamstage 1
+  CYNDAQUIL 5
+
+teamstage 2
+  CYNDAQUIL 8
+  PIDGEY 5
+
+teamstage 3
+  CYNDAQUIL 12
+  PIDGEY 10
+  GEODUDE 10
+
+teamstage 4
+  QUILAVA 16
+  PIDGEOTTO 18
+  GEODUDE 14
+  MAREEP 13 TACKLE GROWL THUNDER_SHOCK FLASH
+
+teamstage 5
+  QUILAVA 17
+  PIDGEOTTO 18
+  GEODUDE 15
+  MAREEP 15 TACKLE GROWL THUNDER_SHOCK FLASH
+
+teamstage 6
+  QUILAVA 20
+  PIDGEOTTO 21
+  GEODUDE 19
+  FLAAFFY 18 TACKLE THUNDER_SHOCK COTTON_SPORE FLASH
+  BELLSPROUT 16 VINE_WHIP GROWTH WRAP CUT
+
+teamstage 7
+  QUILAVA 23
+  PIDGEOTTO 22
+  GEODUDE 21
+  FLAAFFY 21 TACKLE THUNDER_SHOCK COTTON_SPORE FLASH
+  WEEPINBELL 21 VINE_WHIP GROWTH WRAP CUT
+  MACHOP 20 LOW_KICK LEER FOCUS_ENERGY KARATE_CHOP
+
+# ---- New Bark Town --------------------------------------------------------------------------
+chapter New Bark, Cherrygrove
+
+scene Bedroom: the clock
+  at MAP_GS_NEW_BARK_TOWN_PLAYERS_HOUSE_2F 9 4
+  team none
+  after
+    setvar VAR_NEWBARK_TOWN_STATE, 1
+    setflag FLAG_SET_WALL_CLOCK
+
+scene Mom: the Pokégear
+  at MAP_GS_NEW_BARK_TOWN_PLAYERS_HOUSE_1F 10 2
+  team none
+  after
+    setflag FLAG_SYS_POKENAV_GET
+    setflag FLAG_RECEIVED_POKENAV
+    setflag FLAG_ADDED_MATCH_CALL_TO_POKENAV
+    setflag FLAG_REGISTER_RIVAL_POKENAV
+    setflag FLAG_RECEIVED_RUNNING_SHOES
+    setflag FLAG_SYS_B_DASH
+    setvar VAR_NEWBARK_TOWN_STATE, 2
+    setvar VAR_NEWBARKTOWN_LABSTATE, 0
+    setflag FLAG_HIDE_LAB_POLICEMAN
+    setflag FLAG_VISITED_NEWBARK_TOWN
+
+scene Elm's lab: Elm
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 11
+  team none
+  after
+    setvar VAR_NEWBARKTOWN_LABSTATE, 1
+
+scene Elm's lab: a starter
+  at MAP_GS_NEW_BARK_TOWN_LAB 9 5
+  team none
+  after
+    setflag FLAG_HIDE_CYNDAQUILBALL
+    setvar VAR_STARTER_MON, 1
+    setflag FLAG_SYS_POKEMON_GET
+
+scene Elm: to Mr. Pokémon
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 4
+  team 1
+  after
+    setvar VAR_NEWBARKTOWN_LABSTATE, 2
+    setvar VAR_NEWBARK_TOWN_STATE, 3
+    setflag FLAG_ENABLE_PROF_BIRCH_MATCH_CALL
+    clearflag FLAG_RECEIVED_FIRST_BALLS
+    clearflag FLAG_RECEIVED_FIRST_POTION
+
+scene Lab door: a Potion
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 11
+  team 1
+  after
+    additem ITEM_POTION
+    setflag FLAG_RECEIVED_FIRST_POTION
+    setvar VAR_NEWBARKTOWN_LABSTATE, 3
+
+# ---- Cherrygrove and Mr. Pokémon -----------------------------------------------------------
+scene Cherrygrove: the guide
+  at MAP_GS_CHERRYGROVE_CITY 58 10
+  team 1
+  after
+    setflag FLAG_VISITED_CHERRYGROVE_CITY
+    setflag FLAG_HIDE_GUIDE_GENT_CHERRYGROVE
+    clearflag FLAG_HIDE_CHERRYGROVE_GUIDE_GENT_HOUSE
+    setvar VAR_CHERRYGROVE_CITY_STATE, 1
+
+scene Mr. Pokémon: the Egg
+  at MAP_GS_ROUTE30_MR_POKEMONS_HOUSE 5 8
+  team 1
+  after
+    additem ITEM_MYSTERY_EGG
+    setflag FLAG_DELIVERED_EGG
+    clearflag FLAG_HIDE_MRPOKEMON
+    setvar VAR_NEWBARKTOWN_LABSTATE, 4
+    setflag FLAG_HIDE_SILVER_NEWBARKTOWN
+    setflag FLAG_SYS_POKEDEX_GET
+    clearflag FLAG_HIDE_LAB_POLICEMAN
+    setvar VAR_CHERRYGROVE_CITY_STATE, 2
+    setrespawn HEAL_LOCATION_GS_CHERRYGROVE_CITY
+    clearflag FLAG_HIDE_SILVER_CHERRYGROVE
+
+scene Route 30: Elm calls
+  at MAP_GS_ROUTE30 35 5
+  team 1
+  after
+    setvar VAR_CHERRYGROVE_CITY_STATE, 3
+
+scene Cherrygrove: the rival
+  at MAP_GS_CHERRYGROVE_CITY 55 10
+  team 2
+  after
+    settrainerflag TRAINER_RIVAL_TOTODILE_1
+    setflag FLAG_HIDE_SILVER_CHERRYGROVE
+    setvar VAR_CHERRYGROVE_CITY_STATE, 4
+
+# ---- Back to New Bark Town -------------------------------------------------------------------
+scene Elm's lab: the police
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 11
+  team 2
+  after
+    setflag FLAG_HIDE_TOTODILEBALL
+    setflag FLAG_NAMED_SILVER
+    setflag FLAG_HIDE_LAB_POLICEMAN
+    setvar VAR_NEWBARKTOWN_LABSTATE, 5
+    setvar VAR_NEWBARK_TOWN_STATE, 4
+    setflag FLAG_HIDE_MOMS_FRIEND
+    clearflag FLAG_HIDE_MOMS_FRIEND2
+    setflag FLAG_ADVENTURE_STARTED
+    removeitem ITEM_MYSTERY_EGG
+
+scene Lab door: Poké Balls
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 11
+  team 2
+  after
+    additem ITEM_POKE_BALL, 5
+    setflag FLAG_RECEIVED_FIRST_BALLS
+    setvar VAR_NEWBARKTOWN_LABSTATE, 6
+
+chapter Violet City
+
+# ---- Violet City ---------------------------------------------------------------------------
+scene Violet: arriving
+  at MAP_GS_GATE_ROUTE31_VIOLET_CITY 2 5
+  team 2
+  after
+    clearflag FLAG_RECEIVED_TOGEPI_EGG
+    clearflag FLAG_HIDE_SPROUT_TOWER_SILVER
+    clearflag FLAG_HIDE_JOHTO_GYM_LEADERS
+    clearflag FLAG_HIDE_SUDOWOODO
+    clearflag FLAG_HIDE_UNION_CAVE_LAPRAS
+    setvar VAR_SLOWPOKE_TAIL, 0
+    setvar VAR_VIOLET_CITY_KIMONO_GIRL, 0
+    setvar VAR_RUINSOFALPH_STATE, 0
+    setflag FLAG_ITEM_GS_BALL
+    setflag FLAG_ITEM_DOME_FOSSIL
+    setflag FLAG_ITEM_HELIX_FOSSIL
+    setflag FLAG_ITEM_OLD_AMBER
+    setflag FLAG_HIDE_TRAINER_SCHOOL_EARL
+    setflag FLAG_HIDE_VIOLET_CITY_AIDE
+    setflag FLAG_HIDE_VIOLET_CITY_KIMONO_GIRL
+    setvar VAR_SPROUT_TOWER, 0
+    setvar VAR_VIOLET_CITY_STATE, 1
+
+scene Sprout Tower: rival
+  at MAP_GS_SPROUT_TOWER_3F 13 8
+  team 3
+  before
+    settrainerflag TRAINER_CHOW
+    settrainerflag TRAINER_GS_EDMOND
+    settrainerflag TRAINER_NICO
+  after
+    setflag FLAG_HIDE_SPROUT_TOWER_SILVER
+    setvar VAR_SPROUT_TOWER, 1
+
+scene Sprout Tower: Sage Li
+  at MAP_GS_SPROUT_TOWER_3F 11 4
+  team 3
+  before
+    settrainerflag TRAINER_JIN
+    settrainerflag TRAINER_NEAL
+    settrainerflag TRAINER_TROY
+  after
+    settrainerflag TRAINER_LI
+    additem ITEM_HM_FLASH
+    setflag FLAG_RECEIVED_HM_FLASH
+
+scene Violet Gym: Falkner
+  at MAP_GS_VIOLET_CITY_GYM 9 5
+  team 3
+  before
+    settrainerflag TRAINER_ABE
+    settrainerflag TRAINER_ROD
+  after
+    settrainerflag TRAINER_FALKNER_1
+    setflag FLAG_BADGE01_GET
+    setflag FLAG_DEFEATED_VIOLET_GYM
+    addvar VAR_NUM_BADGES, 1
+    additem ITEM_TM_DOUBLE_TEAM
+    setvar VAR_VIOLET_CITY_STATE, 3
+    setrespawn HEAL_LOCATION_GS_VIOLET_CITY
+
+scene Violet: Elm calls
+  at MAP_GS_VIOLET_CITY 23 37
+  team 4
+  after
+    clearflag FLAG_HIDE_VIOLET_CITY_AIDE
+    setflag FLAG_HIDE_NEWBARKTOWN_LAB_AIDE
+    setvar VAR_VIOLET_CITY_STATE, 4
+
+scene Violet Center: the Egg
+  at MAP_GS_VIOLET_CITY_POKEMON_CENTER 9 5
+  team 4
+  after
+    setflag FLAG_RECEIVED_TOGEPI_EGG
+    additem ITEM_EXP_SHARE
+    setflag FLAG_HIDE_VIOLET_CITY_AIDE
+    setvar VAR_VIOLET_CITY_KIMONO_GIRL, 1
+    clearflag FLAG_HIDE_VIOLET_CITY_KIMONO_GIRL
+    clearflag FLAG_HIDE_NEWBARKTOWN_LAB_AIDE
+
+scene Violet: Kimono Girl
+  at MAP_GS_VIOLET_CITY 39 46
+  team 4
+  after
+    setvar VAR_VIOLET_CITY_KIMONO_GIRL, 2
+    setflag FLAG_HIDE_VIOLET_CITY_KIMONO_GIRL
+
+scene Route 32: Miracle Seed
+  at MAP_GS_ROUTE32 28 9
+  team 4
+  after
+    additem ITEM_MIRACLE_SEED
+    setvar VAR_VIOLET_CITY_STATE, 5
+
+scene Route 32: Slowpoketail
+  at MAP_GS_ROUTE32 16 79
+  team 4
+  after
+    setvar VAR_SLOWPOKE_TAIL, 1
+
+chapter Azalea, Ilex Forest
+
+# ---- Azalea Town, Slowpoke Well, Ilex Forest -----------------------------------------------
+scene Azalea: arriving
+  at MAP_GS_ROUTE33 1 23
+  team 5
+  after
+    setflag FLAG_VISITED_AZALEA_TOWN
+    setflag FLAG_HIDE_AZALEA_TOWN_SLOWPOKE
+    setflag FLAG_HIDE_AZALEA_TOWN_SILVER
+    setflag FLAG_HIDE_KURT_2
+    setflag FLAG_HIDE_ILEX_FOREST_APPRENTICE
+    setflag FLAG_HIDE_ILEX_FOREST_MASTER
+    setflag FLAG_HIDE_ILEX_FOREST_FARFETCHD_4
+    setflag FLAG_HIDE_ILEX_FOREST_FARFETCHD_3
+    setflag FLAG_HIDE_ILEX_FOREST_FARFETCHD_2
+    setflag FLAG_HIDE_ILEX_FOREST_FARFETCHD_1
+    setflag FLAG_HIDE_CELEBI
+    setflag FLAG_HIDE_ILEX_FOREST_KURT
+    setflag FLAG_HIDE_AZALEA_TOWN_KURT
+    setflag FLAG_HIDE_AZALEA_ARIADOS_LEFT
+    setflag FLAG_HIDE_AZALEA_ARIADOS_MID
+    setflag FLAG_HIDE_AZALEA_ARIADOS_RIGHT
+    clearflag FLAG_HIDE_ILEX_FOREST_KIMONO
+    clearflag FLAG_HIDE_AZALEA_TOWN_ROCKETS
+    clearflag FLAG_HIDE_AZALEA_TOWN_WELL_ROCKET
+    clearflag FLAG_HIDE_KURT_1
+    clearflag FLAG_HIDE_AZALEA_TOWN_FARFETCHD
+    clearflag FLAG_HIDE_AZALEA_TOWN_CUT_MASTER
+    setvar VAR_AZALEA_TOWN_STATE, 1
+
+scene Kurt: Slowpoke Well
+  at MAP_GS_AZALEA_TOWN_KURTS_HOUSE 4 4
+  team 5
+  after
+    setflag FLAG_HIDE_KURT_1
+    setflag FLAG_HIDE_AZALEA_TOWN_WELL_ROCKET
+    setvar VAR_AZALEA_TOWN_STATE, 2
+
+scene Slowpoke Well: Proton
+  at MAP_GS_SLOWPOKE_WELL_B1F 14 4
+  team 5
+  before
+    settrainerflag TRAINER_ETO
+    settrainerflag TRAINER_GRUNT_21
+    settrainerflag TRAINER_GRUNT_22
+  after
+    settrainerflag TRAINER_PROTON_1
+    setflag FLAG_HIDE_AZALEA_TOWN_ROCKETS
+    setflag FLAG_HIDE_SLOWPOKE_WELL_KURT
+    setflag FLAG_HIDE_KURT_1
+    clearflag FLAG_HIDE_KURT_2
+    clearflag FLAG_HIDE_AZALEA_TOWN_SLOWPOKE
+    setvar VAR_AZALEA_TOWN_STATE, 3
+
+scene Kurt: the Fast Ball
+  at MAP_GS_AZALEA_TOWN_KURTS_HOUSE 15 4
+  team 5
+  after
+    additem ITEM_FAST_BALL
+    setvar VAR_AZALEA_TOWN_STATE, 4
+
+scene Azalea Gym: Bugsy
+  at MAP_GS_AZALEA_TOWN_GYM 11 7
+  team 5
+  before
+    settrainerflag TRAINER_AL
+    settrainerflag TRAINER_AMY_AND_MAY
+    settrainerflag TRAINER_GS_BENNY
+    settrainerflag TRAINER_GS_JOSH
+  after
+    settrainerflag TRAINER_BUGSY_1
+    setflag FLAG_BADGE02_GET
+    setflag FLAG_DEFEATED_AZALEA_TOWN_GYM
+    addvar VAR_NUM_BADGES, 1
+    additem ITEM_TM_BULLET_SEED
+    setvar VAR_AZALEA_TOWN_STATE, 5
+    setflag FLAG_HIDE_AZALEA_TOWN_FARFETCHD
+    setflag FLAG_GET_HEADBUTT
+    clearflag FLAG_HIDE_ILEX_FOREST_APPRENTICE
+    clearflag FLAG_HIDE_ILEX_FOREST_FARFETCHD_1
+
+scene Azalea: the rival
+  at MAP_GS_AZALEA_TOWN 12 16
+  team 5
+  after
+    settrainerflag TRAINER_RIVAL_TOTODILE_2
+    setflag FLAG_HIDE_AZALEA_TOWN_SILVER
+    setvar VAR_AZALEA_TOWN_STATE, 6
+
+scene Ilex: the Farfetch'd
+  at MAP_GS_ILEX_FOREST 27 43
+  team 5
+  after
+    setvar VAR_ILEX_FOREST_FARFETCHD, 2
+    clearflag FLAG_HIDE_ILEX_FOREST_KIMONO
+    clearflag FLAG_HIDE_ILEX_FOREST_MASTER
+    setflag FLAG_HIDE_AZALEA_TOWN_CUT_MASTER
+
+scene Ilex: HM Cut
+  at MAP_GS_ILEX_FOREST 26 45
+  team 5
+  after
+    additem ITEM_HM_CUT
+    setflag FLAG_RECEIVED_HM_CUT
+    setflag FLAG_HIDE_ILEX_FOREST_MASTER
+    setflag FLAG_HIDE_ILEX_FOREST_APPRENTICE
+    setflag FLAG_HIDE_ILEX_FOREST_FARFETCHD_1
+    setvar VAR_ILEX_FOREST_FARFETCHD, 3
+    setvar VAR_AZALEA_TOWN_STATE, 7
+    clearflag FLAG_HIDE_AZALEA_TOWN_FARFETCHD
+    clearflag FLAG_HIDE_AZALEA_TOWN_CUT_MASTER
+
+scene Ilex: Kimono Girl
+  at MAP_GS_ILEX_FOREST 55 12
+  team 6
+  after
+    setvar VAR_ILEX_FOREST_FARFETCHD, 4
+    setflag FLAG_HIDE_ILEX_FOREST_KIMONO
+
+chapter Goldenrod City
+
+# ---- Goldenrod City -------------------------------------------------------------------------
+scene Goldenrod: arriving
+  at MAP_GS_ROUTE34 26 6
+  team 6
+  after
+    setflag FLAG_VISITED_GOLDENROD_CITY
+    setflag FLAG_HIDE_GOLDENROD_ROCKETS
+    setflag FLAG_HIDE_GOLDENROD_BILL
+    setflag FLAG_HIDE_GOLDENROD_UNDERGROUND_KIMONO
+    setflag FLAG_HIDE_GOLDENROD_UNDERGROUND_SILVER
+    setflag FLAG_HIDE_ROCKET_GOLDENROD_RADIOTOWER_1
+    setflag FLAG_HIDE_GOLDENROD_RADIOTOWER_PETREL
+    setflag FLAG_HIDE_GOLDENROD_RADIOTOWER_DIRECTOR_2
+    clearflag FLAG_HIDE_GOLDENROD_BEAUTY
+    clearflag FLAG_HIDE_GOLDENROD_ROCKET_SCOUT
+    clearflag FLAG_HIDE_GOLDENROD_NPCS
+    clearflag FLAG_HIDE_RADIOTOWER_GATE
+    clearflag FLAG_HIDE_GOLDENROD_RADIOTOWER_DIRECTOR
+    setvar VAR_BUG_CONTEST_STATE, 0
+    setvar VAR_GOLDENROD_CITY_STATE, 1
+
+scene Bike Shop: a bike
+  at MAP_GS_GOLDENROD_CITY_BIKE_SHOP 4 5
+  team 6
+  after
+    additem ITEM_MACH_BIKE
+    setflag FLAG_RECEIVED_BIKE
+
+scene Radio Tower: the quiz
+  at MAP_GS_GOLDENROD_CITY_RADIO_TOWER_1F 14 9
+  team 6
+  after
+    additem ITEM_RADIO
+    setflag FLAG_ENABLE_RADIO
+    setflag FLAG_HIDE_GOLDENROD_BEAUTY
+    setvar VAR_GOLDENROD_CITY_STATE, 2
+
+scene Goldenrod Gym: Whitney
+  at MAP_GS_GOLDENROD_CITY_GYM 15 9
+  team 7
+  before
+    settrainerflag TRAINER_CARRIE
+    settrainerflag TRAINER_GS_BRIDGET
+    settrainerflag TRAINER_GS_SAMANTHA
+    settrainerflag TRAINER_GS_VICTORIA
+  after
+    settrainerflag TRAINER_WHITNEY_1
+    setvar VAR_GOLDENROD_CITY_STATE, 3
+
+scene Whitney: crying
+  at MAP_GS_GOLDENROD_CITY_GYM 15 12
+  team 7
+  after
+    setvar VAR_GOLDENROD_CITY_STATE, 4
+
+scene Whitney: the badge
+  at MAP_GS_GOLDENROD_CITY_GYM 15 9
+  team 7
+  after
+    setflag FLAG_BADGE03_GET
+    setflag FLAG_DEFEATED_GOLDENROD_CITY_GYM
+    addvar VAR_NUM_BADGES, 1
+    additem ITEM_TM_ATTRACT
+    setvar VAR_GOLDENROD_CITY_STATE, 5
+
+scene Flower Shop: bottle
+  at MAP_GS_GOLDENROD_CITY_FLOWER_SHOP 2 5
+  team 7
+  after
+    additem ITEM_WAILMER_PAIL
+    setflag FLAG_RECEIVED_SQUIRTBOTTLE

@@ -139,6 +139,10 @@ Heart & Soul), **later** (comes with maps not imported yet, or a big separate jo
 - **J30. Music is stand-ins**: every one is in `docs/MUSIC_PLACEHOLDERS.md` (62 map/scene songs,
   10 trainer encounter tunes, the battle music). Needs HG/SS's songs and about 760 instrument
   samples; smithk200's HQ-Mixer is GPLv3 and must not be taken.
+- **J31. Route 7 (Gen 2 Kanto) uses metatile 902**, past the end of `gTileset_Gs_SaffronCity` (230):
+  the game reads past that tileset's tables there (smithk200's map has it too). Find the tile it
+  should be. `tools/universe/check_metatiles.py` lists such maps; the others it lists are the
+  RS Safari Zone layouts, which no map uses.
 
 ## K. Gen 1 Kanto
 
