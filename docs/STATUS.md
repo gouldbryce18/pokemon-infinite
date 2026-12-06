@@ -52,6 +52,11 @@ Journey: Kanto → Johto → Hoenn, by Mom, once the region's Champion is beaten
   map pictures; a region's Hall of Fame returns to the game, credits only after Hoenn. To play
   by hand: FIXES K4.
 
+- **Story jumps** (`feature/story-jumps`, `docs/plans/story-jumps.md`): the debug menu's
+  Story jump… > region > scene. The engine works (tested on Johto 05); Johto's list has its
+  first 6 scenes (New Bark Town). Next: the rest of Johto's story, then Kanto's, then Hoenn's;
+  then Johto's fixes as the play-tests find them. Sinnoh waits (owner).
+
 ## Next (in order)
 
 1. On the device: FIXES H1 (buttons, help text, Select + Start, then a 15-30 minute play).

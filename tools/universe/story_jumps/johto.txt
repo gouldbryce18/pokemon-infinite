@@ -1,0 +1,61 @@
+# Johto's story in scenes (docs/plans/story-jumps.md). The play-through: Cyndaquil
+# (VAR_STARTER_MON 1), the rival takes Totodile.
+region JOHTO
+
+teamstage 1
+  CYNDAQUIL 5
+
+# ---- New Bark Town --------------------------------------------------------------------------
+scene Bedroom: the clock
+  at MAP_GS_NEW_BARK_TOWN_PLAYERS_HOUSE_2F 9 4
+  team none
+  after
+    setvar VAR_NEWBARK_TOWN_STATE, 1
+    setflag FLAG_SET_WALL_CLOCK
+
+scene Mom: the Pokégear
+  at MAP_GS_NEW_BARK_TOWN_PLAYERS_HOUSE_1F 10 2
+  team none
+  after
+    setflag FLAG_SYS_POKENAV_GET
+    setflag FLAG_RECEIVED_POKENAV
+    setflag FLAG_ADDED_MATCH_CALL_TO_POKENAV
+    setflag FLAG_REGISTER_RIVAL_POKENAV
+    setflag FLAG_RECEIVED_RUNNING_SHOES
+    setflag FLAG_SYS_B_DASH
+    setvar VAR_NEWBARK_TOWN_STATE, 2
+    setvar VAR_NEWBARKTOWN_LABSTATE, 0
+    setflag FLAG_HIDE_LAB_POLICEMAN
+    setflag FLAG_VISITED_NEWBARK_TOWN
+
+scene Elm's lab: Elm
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 11
+  team none
+  after
+    setvar VAR_NEWBARKTOWN_LABSTATE, 1
+
+scene Elm's lab: a starter
+  at MAP_GS_NEW_BARK_TOWN_LAB 9 5
+  team none
+  after
+    setflag FLAG_HIDE_CYNDAQUILBALL
+    setvar VAR_STARTER_MON, 1
+    setflag FLAG_SYS_POKEMON_GET
+
+scene Elm: to Mr. Pokémon
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 4
+  team 1
+  after
+    setvar VAR_NEWBARKTOWN_LABSTATE, 2
+    setvar VAR_NEWBARK_TOWN_STATE, 3
+    setflag FLAG_ENABLE_PROF_BIRCH_MATCH_CALL
+    clearflag FLAG_RECEIVED_FIRST_BALLS
+    clearflag FLAG_RECEIVED_FIRST_POTION
+
+scene Lab door: a Potion
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 11
+  team 1
+  after
+    additem ITEM_POTION
+    setflag FLAG_RECEIVED_FIRST_POTION
+    setvar VAR_NEWBARKTOWN_LABSTATE, 3
