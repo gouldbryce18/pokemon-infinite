@@ -53,9 +53,13 @@ Journey: Kanto → Johto → Hoenn, by Mom, once the region's Champion is beaten
   by hand: FIXES K4.
 
 - **Story jumps** (`feature/story-jumps`, `docs/plans/story-jumps.md`): the debug menu's
-  Story jump… > region > scene. The engine works (tested on Johto 05); Johto's list has its
-  first 12 scenes (New Bark Town to the aide's Poké Balls). Next: the rest of Johto's story, then Kanto's, then Hoenn's;
-  then Johto's fixes as the play-tests find them. Sinnoh waits (owner).
+  Story jump… > region > chapter > scene. Johto has 37 scenes in 4 chapters: New Bark and
+  Cherrygrove, Violet City (Sprout Tower, Falkner, the Togepi Egg), Azalea and Ilex Forest
+  (Slowpoke Well, Bugsy, the rival, HM Cut), Goldenrod City (the bike, the radio, Whitney, the
+  Squirtbottle). Every scene was jumped to and its landing checked; `story_jumps.replay` plays
+  Elm, Whitney's Gym and Falkner. Next: Johto from Route 35 (the Bug-Catching Contest, Ecruteak,
+  the Burned Tower) on, then Kanto's list, then Hoenn's; then Johto's fixes as the play-tests
+  find them. Sinnoh waits (owner).
 
 ## Next (in order)
 

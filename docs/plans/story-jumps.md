@@ -33,6 +33,13 @@ scene Elm's lab: the starter
 
 `at` is where the player stands before the scene; `after` is what the scene leaves set (script
 commands); `team N` picks one of the region's team stages (`teamstage N: SPECIES LEVEL ...`).
+An optional `before` block is what the way to the scene leaves set (the Gym's trainers, beaten:
+otherwise a trainer who sees the landing spot starts a battle before the scene can); it applies to
+that scene's jump and every later one.
+
+A debug menu list holds at most 20 lines (`DEBUG_MAX_MENU_ITEMS`), so a region's scenes are cut
+into **chapters** (`chapter Violet City` before its scenes): Story jump… > region > chapter >
+scene. The tool refuses a list longer than 20.
 `tools/universe/story_jumps.py` makes from them `data/scripts/story_jumps.inc` (one script a
 scene) and `src/data/story_jumps.h` (the debug menu's lists), and `--check` says whether they are
 up to date (the merge test runs it).

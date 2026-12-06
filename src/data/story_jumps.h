@@ -13,8 +13,33 @@ extern const u8 StoryJump_Johto_Scene09[];
 extern const u8 StoryJump_Johto_Scene10[];
 extern const u8 StoryJump_Johto_Scene11[];
 extern const u8 StoryJump_Johto_Scene12[];
+extern const u8 StoryJump_Johto_Scene13[];
+extern const u8 StoryJump_Johto_Scene14[];
+extern const u8 StoryJump_Johto_Scene15[];
+extern const u8 StoryJump_Johto_Scene16[];
+extern const u8 StoryJump_Johto_Scene17[];
+extern const u8 StoryJump_Johto_Scene18[];
+extern const u8 StoryJump_Johto_Scene19[];
+extern const u8 StoryJump_Johto_Scene20[];
+extern const u8 StoryJump_Johto_Scene21[];
+extern const u8 StoryJump_Johto_Scene22[];
+extern const u8 StoryJump_Johto_Scene23[];
+extern const u8 StoryJump_Johto_Scene24[];
+extern const u8 StoryJump_Johto_Scene25[];
+extern const u8 StoryJump_Johto_Scene26[];
+extern const u8 StoryJump_Johto_Scene27[];
+extern const u8 StoryJump_Johto_Scene28[];
+extern const u8 StoryJump_Johto_Scene29[];
+extern const u8 StoryJump_Johto_Scene30[];
+extern const u8 StoryJump_Johto_Scene31[];
+extern const u8 StoryJump_Johto_Scene32[];
+extern const u8 StoryJump_Johto_Scene33[];
+extern const u8 StoryJump_Johto_Scene34[];
+extern const u8 StoryJump_Johto_Scene35[];
+extern const u8 StoryJump_Johto_Scene36[];
+extern const u8 StoryJump_Johto_Scene37[];
 
-static const struct DebugMenuOption sDebugMenu_StoryJump_Johto[] =
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter01[] =
 {
     { COMPOUND_STRING("01 Bedroom: the clock"), DebugAction_ExecuteScript, StoryJump_Johto_Scene01 },
     { COMPOUND_STRING("02 Mom: the Pokégear"), DebugAction_ExecuteScript, StoryJump_Johto_Scene02 },
@@ -31,8 +56,57 @@ static const struct DebugMenuOption sDebugMenu_StoryJump_Johto[] =
     { NULL }
 };
 
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter02[] =
+{
+    { COMPOUND_STRING("13 Violet: arriving"), DebugAction_ExecuteScript, StoryJump_Johto_Scene13 },
+    { COMPOUND_STRING("14 Sprout Tower: rival"), DebugAction_ExecuteScript, StoryJump_Johto_Scene14 },
+    { COMPOUND_STRING("15 Sprout Tower: Sage Li"), DebugAction_ExecuteScript, StoryJump_Johto_Scene15 },
+    { COMPOUND_STRING("16 Violet Gym: Falkner"), DebugAction_ExecuteScript, StoryJump_Johto_Scene16 },
+    { COMPOUND_STRING("17 Violet: Elm calls"), DebugAction_ExecuteScript, StoryJump_Johto_Scene17 },
+    { COMPOUND_STRING("18 Violet Center: the Egg"), DebugAction_ExecuteScript, StoryJump_Johto_Scene18 },
+    { COMPOUND_STRING("19 Violet: Kimono Girl"), DebugAction_ExecuteScript, StoryJump_Johto_Scene19 },
+    { COMPOUND_STRING("20 Route 32: Miracle Seed"), DebugAction_ExecuteScript, StoryJump_Johto_Scene20 },
+    { COMPOUND_STRING("21 Route 32: Slowpoketail"), DebugAction_ExecuteScript, StoryJump_Johto_Scene21 },
+    { NULL }
+};
+
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter03[] =
+{
+    { COMPOUND_STRING("22 Azalea: arriving"), DebugAction_ExecuteScript, StoryJump_Johto_Scene22 },
+    { COMPOUND_STRING("23 Kurt: Slowpoke Well"), DebugAction_ExecuteScript, StoryJump_Johto_Scene23 },
+    { COMPOUND_STRING("24 Slowpoke Well: Proton"), DebugAction_ExecuteScript, StoryJump_Johto_Scene24 },
+    { COMPOUND_STRING("25 Kurt: the Fast Ball"), DebugAction_ExecuteScript, StoryJump_Johto_Scene25 },
+    { COMPOUND_STRING("26 Azalea Gym: Bugsy"), DebugAction_ExecuteScript, StoryJump_Johto_Scene26 },
+    { COMPOUND_STRING("27 Azalea: the rival"), DebugAction_ExecuteScript, StoryJump_Johto_Scene27 },
+    { COMPOUND_STRING("28 Ilex: the Farfetch'd"), DebugAction_ExecuteScript, StoryJump_Johto_Scene28 },
+    { COMPOUND_STRING("29 Ilex: HM Cut"), DebugAction_ExecuteScript, StoryJump_Johto_Scene29 },
+    { COMPOUND_STRING("30 Ilex: Kimono Girl"), DebugAction_ExecuteScript, StoryJump_Johto_Scene30 },
+    { NULL }
+};
+
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter04[] =
+{
+    { COMPOUND_STRING("31 Goldenrod: arriving"), DebugAction_ExecuteScript, StoryJump_Johto_Scene31 },
+    { COMPOUND_STRING("32 Bike Shop: a bike"), DebugAction_ExecuteScript, StoryJump_Johto_Scene32 },
+    { COMPOUND_STRING("33 Radio Tower: the quiz"), DebugAction_ExecuteScript, StoryJump_Johto_Scene33 },
+    { COMPOUND_STRING("34 Goldenrod Gym: Whitney"), DebugAction_ExecuteScript, StoryJump_Johto_Scene34 },
+    { COMPOUND_STRING("35 Whitney: crying"), DebugAction_ExecuteScript, StoryJump_Johto_Scene35 },
+    { COMPOUND_STRING("36 Whitney: the badge"), DebugAction_ExecuteScript, StoryJump_Johto_Scene36 },
+    { COMPOUND_STRING("37 Flower Shop: bottle"), DebugAction_ExecuteScript, StoryJump_Johto_Scene37 },
+    { NULL }
+};
+
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto[] =
+{
+    { COMPOUND_STRING("New Bark, Cherrygrove"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter01 },
+    { COMPOUND_STRING("Violet City"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter02 },
+    { COMPOUND_STRING("Azalea, Ilex Forest"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter03 },
+    { COMPOUND_STRING("Goldenrod City"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter04 },
+    { NULL }
+};
+
 static const struct DebugMenuOption sDebugMenu_StoryJump_Regions[] =
 {
-    { COMPOUND_STRING("Johto…"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto },
+    { COMPOUND_STRING("Johto"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto },
     { NULL }
 };
