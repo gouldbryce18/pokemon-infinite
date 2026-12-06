@@ -10,6 +10,11 @@ menu's lists: Story jump... > region > scene).
   story_jumps.py --sets LABEL [MAPDIR]
                            help for writing a scene's `after`: every flag and var the script
                            LABEL, and what it calls or jumps to, can set (all branches)
+  story_jumps.py --after LABEL [MAPDIR]
+                           a first draft of that `after`: the same, followed in script order,
+                           as lines for the list (a battle becomes settrainerflag, a gift
+                           additem; a flag or var set twice keeps its last value). Read it
+                           against the script: a branch the play-through does not take is in it
 
 A region's file:
 
@@ -21,7 +26,8 @@ A region's file:
                                    debug menu shows at most 20 lines, so a region with more
                                    than 20 scenes is cut into chapters)
   scene Elm's lab: the starter     a scene (its name in the menu: keep it under 22 characters)
-    at MAP_NEW_BARK_TOWN_LAB 4 3   where the player stands before it
+    at MAP_NEW_BARK_TOWN_LAB 4 3   where the player stands before it (a warp holds x and y up
+                                   to 127; past that, `at MAP warp N`: on the map's warp N)
     team 1                         the team stage it gives (none: no Pokémon)
     before                         optional: what the way to the scene leaves set (the Gym
       settrainerflag TRAINER_ABE   trainers on the path): applied to this scene and the later ones
@@ -99,8 +105,12 @@ def parse(path):
         elif scene is not None:
             if in_block and words[0] not in ('before', 'after'):
                 scene[in_block].append(text.strip())
+            elif words[0] == 'at' and len(words) == 4 and words[2] == 'warp':
+                scene['at'] = (words[1], 'warp', int(words[3]))
             elif words[0] == 'at' and len(words) == 4:
                 scene['at'] = (words[1], int(words[2]), int(words[3]))
+                if not (0 <= scene['at'][1] <= 127 and 0 <= scene['at'][2] <= 127):
+                    fail(path, number, 'a warp holds x and y up to 127: use `at MAP warp N`')
             elif words[0] == 'team' and len(words) == 2:
                 scene['team'] = None if words[1] == 'none' else int(words[1])
             elif words[0] in ('before', 'after') and len(words) == 1:
@@ -179,7 +189,10 @@ def make_inc(regions):
             if scene['team'] is not None:
                 out.append('\tcall StoryJump_%s_Team%02d' % (cap, scene['team']))
             out.append('\tspecial StoryJump_End')
-            out.append('\twarp %s, %d, %d' % (mapname, x, y))
+            if x == 'warp':
+                out.append('\twarp %s, %d, 0, 0' % (mapname, y))  # x, y unused with a warp id
+            else:
+                out.append('\twarp %s, %d, %d' % (mapname, x, y))
             out.append('\twaitstate')
             out.append('\tend')
             out.append('')
@@ -233,6 +246,53 @@ def make_h(regions):
     out.append('    { NULL }')
     out.append('};')
     return '\n'.join(out) + '\n'
+
+
+def check_landings(regions):
+    """Every scene's `at` must be on its map, on a tile the player can stand on (the layout's
+    collision bits clear). A person standing there (unless hidden by a flag) is a warning."""
+    import json
+    import struct
+    maps = {}
+    for name in os.listdir(os.path.join(ROOT, 'data', 'maps')):
+        path = os.path.join(ROOT, 'data', 'maps', name, 'map.json')
+        if os.path.exists(path):
+            data = json.load(open(path, encoding='utf-8'))
+            maps[data['id']] = data
+    layouts = {l['id']: l for l in json.load(open(os.path.join(ROOT, 'data', 'layouts', 'layouts.json'),
+                                                   encoding='utf-8'))['layouts'] if 'id' in l}
+    problems = []
+    for region in regions:
+        for index, scene in enumerate(region.scenes, 1):
+            mapname, x, y = scene['at']
+            where = '%s:%d: %02d %s' % (os.path.relpath(region.path, ROOT), scene['line'], index, scene['name'])
+            if mapname not in maps:
+                problems.append('%s: no map %s' % (where, mapname))
+                continue
+            if x == 'warp':
+                warps = maps[mapname].get('warp_events') or []
+                if y >= len(warps):
+                    problems.append('%s: %s has no warp %d' % (where, mapname, y))
+                    continue
+                x, y = warps[y]['x'], warps[y]['y']
+            layout = layouts.get(maps[mapname]['layout'])
+            if not layout or 'blockdata_filepath' not in layout:
+                continue
+            width, height = layout['width'], layout['height']
+            if not (0 <= x < width and 0 <= y < height):
+                problems.append('%s: (%d,%d) is outside %s (%dx%d)' % (where, x, y, mapname, width, height))
+                continue
+            data = open(os.path.join(ROOT, layout['blockdata_filepath']), 'rb').read()
+            block = struct.unpack_from('<H', data, 2 * (x + y * width))[0]
+            if block & 0x0C00:
+                problems.append('%s: (%d,%d) on %s is a tile the player cannot stand on' % (where, x, y, mapname))
+            elif block >> 12 == 1:
+                problems.append('%s: (%d,%d) on %s is water' % (where, x, y, mapname))
+            for obj in maps[mapname].get('object_events') or []:
+                if obj.get('x') == x and obj.get('y') == y and obj.get('flag') in (None, '0', 0):
+                    print('story_jumps: note: %s: %s stands on (%d,%d)' % (where, obj.get('graphics_id'), x, y))
+    if problems:
+        sys.exit('story_jumps: landing problems:\n  ' + '\n  '.join(problems))
 
 
 def load_regions():
@@ -314,11 +374,67 @@ def show_sets(start, mapdir):
                 print('    ' + line.strip())
 
 
+def draft_after(start, mapdir):
+    labels = find_labels(mapdir)
+    if start not in labels:
+        sys.exit('story_jumps: no label %s' % start)
+    order, value = [], {}
+    seen = set()
+
+    def put(key, line):
+        if key not in value:
+            order.append(key)
+        value[key] = line
+
+    def walk(name):
+        if name in seen or name not in labels:
+            return
+        seen.add(name)
+        for text in labels[name][1]:
+            text = text.split('@', 1)[0].strip()
+            words = re.split(r'[,\s]+', text)
+            if not words or not words[0]:
+                continue
+            op = words[0]
+            if op in ('setflag', 'clearflag') and len(words) > 1:
+                put(words[1], '%s %s' % (op, words[1]))
+            elif op in ('setvar', 'addvar') and len(words) > 2 and re.match(r'VAR_(0x8|RESULT|TEMP|LAST|FACING)', words[1]):
+                pass  # the script's own scratch vars
+            elif op in ('setvar', 'addvar') and len(words) > 2:
+                put(words[1] + op, '%s %s, %s' % (op, words[1], words[2]))
+            elif op in ('settrainerflag', 'cleartrainerflag') and len(words) > 1:
+                put(words[1], '%s %s' % (op, words[1]))
+            elif op.startswith('trainerbattle') and len(words) > 1:
+                put(words[1], 'settrainerflag %s' % words[1])
+                for word in words[2:]:   # the script after the battle
+                    walk(word)
+            elif op in ('giveitem', 'additem') and len(words) > 1:
+                count = ', %s' % words[2] if len(words) > 2 and re.match(r'^\d+$', words[2]) else ''
+                put('item ' + words[1], 'additem %s%s' % (words[1], count))
+            elif op == 'setrespawn' and len(words) > 1:
+                put('respawn', 'setrespawn %s' % words[1])
+            elif op in ('givemon', 'giveegg') and len(words) > 1:
+                put('mon ' + words[1], '# %s (give it in a teamstage)' % text)
+            elif op in ('goto', 'call') or op.startswith('goto_if') or op.startswith('call_if'):
+                for word in words[1:]:
+                    walk(word)
+            if op in ('end', 'return', 'goto', 'releaseall_end'):
+                break
+
+    walk(start)
+    for key in order:
+        print('    ' + value[key])
+
+
 def main():
+    if len(sys.argv) >= 3 and sys.argv[1] == '--after':
+        draft_after(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+        return
     if len(sys.argv) >= 3 and sys.argv[1] == '--sets':
         show_sets(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
         return
     regions = load_regions()
+    check_landings(regions)
     wanted = {OUT_INC: make_inc(regions), OUT_H: make_h(regions)}
     if len(sys.argv) > 1 and sys.argv[1] == '--check':
         stale = [path for path, text in wanted.items()

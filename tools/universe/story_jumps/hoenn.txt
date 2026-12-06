@@ -1,0 +1,750 @@
+# Hoenn's story in scenes (Emerald, with Emerald Legacy's League; docs/plans/story-jumps.md).
+# The play-through: a boy (Brendan; the rival is May, next door), Mudkip (VAR_STARTER_MON 2), so
+# May has Treecko. A girl's jumps to the houses land in Brendan's house all the same.
+region HOENN
+
+teamstage 1
+  MUDKIP 5
+
+teamstage 2
+  MUDKIP 9
+  ZIGZAGOON 7
+
+teamstage 3
+  MUDKIP 14
+  ZIGZAGOON 12
+  SHROOMISH 12
+
+teamstage 4
+  MARSHTOMP 18
+  ZIGZAGOON 16 CUT HEADBUTT TAIL_WHIP SAND_ATTACK
+  SHROOMISH 16
+  MAKUHITA 15
+
+teamstage 5
+  MARSHTOMP 23
+  LINOONE 22 CUT HEADBUTT ROCK_SMASH SAND_ATTACK
+  BRELOOM 23
+  MAKUHITA 21
+  ELECTRIKE 20
+
+teamstage 6
+  MARSHTOMP 29
+  LINOONE 27 CUT HEADBUTT ROCK_SMASH SAND_ATTACK
+  BRELOOM 28
+  HARIYAMA 27 STRENGTH ARM_THRUST FAKE_OUT VITAL_THROW
+  MANECTRIC 27
+  SWABLU 25
+
+teamstage 7
+  SWAMPERT 36 SURF MUD_SHOT TAKE_DOWN PROTECT
+  LINOONE 33 CUT HEADBUTT ROCK_SMASH SAND_ATTACK
+  BRELOOM 34
+  HARIYAMA 34 STRENGTH ARM_THRUST FAKE_OUT VITAL_THROW
+  MANECTRIC 34
+  ALTARIA 35 FLY DRAGON_BREATH SING TAKE_DOWN
+
+teamstage 8
+  SWAMPERT 43 SURF WATERFALL DIVE EARTHQUAKE
+  LINOONE 40 CUT HEADBUTT ROCK_SMASH SLASH
+  BRELOOM 41
+  HARIYAMA 41 STRENGTH ARM_THRUST FAKE_OUT VITAL_THROW
+  MANECTRIC 41
+  ALTARIA 42 FLY DRAGON_BREATH SING TAKE_DOWN
+
+teamstage 9
+  SWAMPERT 55 SURF WATERFALL DIVE EARTHQUAKE
+  LINOONE 52 CUT HEADBUTT ROCK_SMASH SLASH
+  BRELOOM 53
+  HARIYAMA 53 STRENGTH ARM_THRUST FAKE_OUT VITAL_THROW
+  MANECTRIC 53
+  ALTARIA 54 FLY DRAGON_BREATH SING TAKE_DOWN
+
+# ---- Littleroot Town, Oldale Town ----------------------------------------------------------
+chapter Littleroot, Oldale
+
+scene Littleroot: arrival
+  at MAP_LITTLEROOT_TOWN 5 9
+  before
+    setrespawn HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F
+    setvar VAR_LITTLEROOT_INTRO_STATE, 1
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_MOM
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_TRUCK
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_RIVAL_MOM
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_RIVAL_SIBLING
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F_POKE_BALL
+    setvar VAR_LITTLEROOT_HOUSES_STATE_BRENDAN, 1
+  after
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_MOM_OUTSIDE
+    clearflag FLAG_HIDE_LITTLEROOT_TOWN_FAT_MAN
+    clearflag FLAG_HIDE_MAP_NAME_POPUP
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_TRUCK
+    setvar VAR_LITTLEROOT_INTRO_STATE, 4
+
+scene Home: the clock
+  at MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F 7 2
+  before
+    setvar VAR_LITTLEROOT_INTRO_STATE, 5
+  after
+    setflag FLAG_SET_WALL_CLOCK
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_PLAYERS_HOUSE_VIGOROTH_1
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_PLAYERS_HOUSE_VIGOROTH_2
+    setvar VAR_LITTLEROOT_INTRO_STATE, 6
+
+scene Home: Dad on TV
+  at MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F 8 3
+  after
+    setflag FLAG_SYS_TV_HOME
+    setvar VAR_LITTLEROOT_INTRO_STATE, 7
+
+scene May's house: May
+  at MAP_LITTLEROOT_TOWN_MAYS_HOUSE_2F 2 2
+  before
+    setvar VAR_LITTLEROOT_RIVAL_STATE, 2
+  after
+    setvar VAR_LITTLEROOT_RIVAL_STATE, 3
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_2F_POKE_BALL
+    clearflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_RIVAL_BEDROOM
+    setvar VAR_LITTLEROOT_TOWN_STATE, 1
+
+scene Route 101: save Birch
+  at MAP_LITTLEROOT_TOWN 11 2
+  after
+    setvar VAR_LITTLEROOT_TOWN_STATE, 2
+    setvar VAR_ROUTE101_STATE, 2
+
+scene Route 101: the bag
+  at MAP_ROUTE101 8 14
+  after
+    setflag FLAG_SYS_POKEMON_GET
+    setflag FLAG_RESCUED_BIRCH
+    setflag FLAG_HIDE_ROUTE_101_BIRCH_ZIGZAGOON_BATTLE
+    setflag FLAG_HIDE_ROUTE_101_ZIGZAGOON
+    clearflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH
+    setflag FLAG_HIDE_ROUTE_101_BIRCH_STARTERS_BAG
+    setvar VAR_BIRCH_LAB_STATE, 2
+    setvar VAR_ROUTE101_STATE, 3
+    clearflag FLAG_HIDE_MAP_NAME_POPUP
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_RIVAL_BEDROOM
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_RIVAL_BEDROOM
+    setvar VAR_STARTER_MON, 2
+
+scene Birch's lab: Mudkip
+  at MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB 6 11
+  team 1
+  after
+    clearflag FLAG_HIDE_ROUTE_101_BOY
+    setvar VAR_BIRCH_LAB_STATE, 3
+
+scene Route 103: May
+  at MAP_ROUTE103 10 4
+  team 1
+  after
+    settrainerflag TRAINER_MAY_ROUTE_103_TREECKO
+    setflag FLAG_HIDE_ROUTE_103_RIVAL
+    setvar VAR_BIRCH_LAB_STATE, 4
+    clearflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL
+
+scene Birch's lab: Pokedex
+  at MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB 6 11
+  team 1
+  after
+    setflag FLAG_SYS_POKEDEX_GET
+    setflag FLAG_RECEIVED_POKEDEX_FROM_BIRCH
+    setvar VAR_CABLE_CLUB_TUTORIAL_STATE, 1
+    additem ITEM_POKE_BALL, 5
+    setvar VAR_BIRCH_LAB_STATE, 5
+    setflag FLAG_ADVENTURE_STARTED
+    setvar VAR_OLDALE_TOWN_STATE, 1
+    setvar VAR_LITTLEROOT_RIVAL_STATE, 4
+    setvar VAR_LITTLEROOT_TOWN_STATE, 4
+    setflag FLAG_SYS_B_DASH
+    setflag FLAG_RECEIVED_RUNNING_SHOES
+
+scene Petalburg Gym: Dad
+  at MAP_PETALBURG_CITY_GYM 4 110
+  team 2
+  after
+    setflag FLAG_HIDE_PETALBURG_CITY_WALLYS_MOM
+    clearflag FLAG_HIDE_PETALBURG_GYM_WALLY
+    setflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_RIVAL
+    setvar VAR_PETALBURG_GYM_STATE, 1
+    setvar VAR_PETALBURG_CITY_STATE, 2
+
+scene Petalburg: Wally
+  at MAP_PETALBURG_CITY 15 9
+  team 2
+  after
+    setvar VAR_PETALBURG_CITY_STATE, 3
+    setflag FLAG_HIDE_PETALBURG_CITY_WALLY
+    setflag FLAG_HIDE_PETALBURG_GYM_WALLY
+    setvar VAR_PETALBURG_GYM_STATE, 2
+
+# ---- Rustboro City, Dewford Town -----------------------------------------------------------
+chapter Rustboro, Dewford
+
+scene Petalburg Woods: Aqua
+  at MAP_PETALBURG_WOODS 26 24
+  team 2
+  after
+    settrainerflag TRAINER_GRUNT_PETALBURG_WOODS
+    additem ITEM_GREAT_BALL
+    setvar VAR_PETALBURG_WOODS_STATE, 1
+    setflag FLAG_HIDE_PETALBURG_WOODS_AQUA_GRUNT
+    setflag FLAG_HIDE_PETALBURG_WOODS_DEVON_EMPLOYEE
+
+scene Rustboro Gym: Roxanne
+  at MAP_RUSTBORO_CITY_GYM 5 3
+  team 3
+  before
+    settrainerflag TRAINER_JOSH
+    settrainerflag TRAINER_TOMMY
+    settrainerflag TRAINER_MARC
+  after
+    settrainerflag TRAINER_ROXANNE_1
+    setflag FLAG_DEFEATED_RUSTBORO_GYM
+    setflag FLAG_BADGE01_GET
+    setvar VAR_RUSTBORO_CITY_STATE, 1
+    addvar VAR_PETALBURG_GYM_STATE, 1
+    additem ITEM_TM_ROCK_TOMB
+    setflag FLAG_RECEIVED_TM_ROCK_TOMB
+
+scene Rustboro: the thief
+  at MAP_RUSTBORO_CITY 22 22
+  team 3
+  after
+    clearflag FLAG_HIDE_RUSTBORO_CITY_DEVON_EMPLOYEE_1
+    setflag FLAG_DEVON_GOODS_STOLEN
+    setvar VAR_RUSTBORO_CITY_STATE, 3
+    setflag FLAG_INTERACTED_WITH_DEVON_EMPLOYEE_GOODS_STOLEN
+    setvar VAR_RUSTURF_TUNNEL_STATE, 2
+    setvar VAR_ROUTE116_STATE, 1
+    clearflag FLAG_HIDE_ROUTE_116_MR_BRINEY
+    clearflag FLAG_HIDE_RUSTURF_TUNNEL_PEEKO
+    clearflag FLAG_HIDE_RUSTURF_TUNNEL_AQUA_GRUNT
+    setflag FLAG_HIDE_BRINEYS_HOUSE_MR_BRINEY
+    setflag FLAG_HIDE_BRINEYS_HOUSE_PEEKO
+
+scene Rusturf: the goods
+  at MAP_RUSTURF_TUNNEL 8 4
+  team 3
+  after
+    setvar VAR_RUSTURF_TUNNEL_STATE, 3
+    settrainerflag TRAINER_GRUNT_RUSTURF_TUNNEL
+    additem ITEM_DEVON_PARTS
+    clearflag FLAG_DEVON_GOODS_STOLEN
+    setflag FLAG_RECOVERED_DEVON_GOODS
+    setvar VAR_RUSTBORO_CITY_STATE, 4
+    setvar VAR_BRINEY_HOUSE_STATE, 1
+    setflag FLAG_HIDE_ROUTE_116_MR_BRINEY
+    setflag FLAG_HIDE_RUSTURF_TUNNEL_AQUA_GRUNT
+    setflag FLAG_HIDE_RUSTURF_TUNNEL_PEEKO
+
+scene Rustboro: Devon
+  at MAP_RUSTBORO_CITY 29 11
+  team 3
+  after
+    additem ITEM_GREAT_BALL
+    setflag FLAG_RETURNED_DEVON_GOODS
+    setflag FLAG_HIDE_RUSTBORO_CITY_DEVON_EMPLOYEE_1
+    setvar VAR_RUSTBORO_CITY_STATE, 5
+
+scene Devon: Mr. Stone
+  at MAP_RUSTBORO_CITY_DEVON_CORP_3F 2 2
+  team 3
+  after
+    additem ITEM_LETTER
+    setflag FLAG_SYS_POKENAV_GET
+    setflag FLAG_RECEIVED_POKENAV
+    setflag FLAG_HIDE_RUSTBORO_CITY_POKEMON_SCHOOL_SCOTT
+    setflag FLAG_HIDE_ROUTE_116_WANDAS_BOYFRIEND
+    clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDAS_BOYFRIEND
+    clearflag FLAG_HIDE_RUSTURF_TUNNEL_WANDA
+    clearflag FLAG_HIDE_BRINEYS_HOUSE_MR_BRINEY
+    clearflag FLAG_HIDE_BRINEYS_HOUSE_PEEKO
+    setvar VAR_BRINEY_LOCATION, 1
+    setvar VAR_DEVON_CORP_3F_STATE, 1
+    setvar VAR_RUSTBORO_CITY_STATE, 6
+    settrainerflag TRAINER_MAY_RUSTBORO_TREECKO
+    setflag FLAG_REGISTER_RIVAL_POKENAV
+    setflag FLAG_ENABLE_RIVAL_MATCH_CALL
+
+scene Mr. Briney: to Dewford
+  at MAP_ROUTE104_MR_BRINEYS_HOUSE 5 4
+  team 3
+  after
+    setflag FLAG_HIDE_BRINEYS_HOUSE_MR_BRINEY
+    setflag FLAG_HIDE_BRINEYS_HOUSE_PEEKO
+    setvar VAR_RUSTBORO_CITY_STATE, 8
+    setvar VAR_ROUTE104_STATE, 2
+    setflag FLAG_HIDE_RUSTBORO_CITY_RIVAL
+    setflag FLAG_HIDE_ROUTE_104_RIVAL
+    clearflag FLAG_HIDE_MR_BRINEY_DEWFORD_TOWN
+    clearflag FLAG_HIDE_MR_BRINEY_BOAT_DEWFORD_TOWN
+    setflag FLAG_HIDE_ROUTE_104_MR_BRINEY_BOAT
+    setvar VAR_BOARD_BRINEY_BOAT_STATE, 0
+
+scene Dewford Gym: Brawly
+  at MAP_DEWFORD_TOWN_GYM 4 4
+  team 4
+  before
+    settrainerflag TRAINER_TAKAO
+    settrainerflag TRAINER_JOCELYN
+    settrainerflag TRAINER_LAURA
+    settrainerflag TRAINER_CRISTIAN
+    settrainerflag TRAINER_LILITH
+    settrainerflag TRAINER_BRENDEN
+  after
+    settrainerflag TRAINER_BRAWLY_1
+    setflag FLAG_DEFEATED_DEWFORD_GYM
+    setflag FLAG_BADGE02_GET
+    addvar VAR_PETALBURG_GYM_STATE, 1
+    additem ITEM_TM_BULK_UP
+    setflag FLAG_RECEIVED_TM_BULK_UP
+
+scene Granite Cave: Steven
+  at MAP_GRANITE_CAVE_STEVENS_ROOM 7 7
+  team 4
+  after
+    removeitem ITEM_LETTER
+    setflag FLAG_DELIVERED_STEVEN_LETTER
+    additem ITEM_TM_STEEL_WING
+    setflag FLAG_REGISTERED_STEVEN_POKENAV
+    setflag FLAG_HIDE_GRANITE_CAVE_STEVEN
+
+# ---- Slateport City, Mauville City ---------------------------------------------------------
+chapter Slateport, Mauville
+
+scene Dewford: to Slateport
+  at MAP_DEWFORD_TOWN 13 9
+  team 4
+  after
+    clearflag FLAG_HIDE_ROUTE_109_MR_BRINEY
+    clearflag FLAG_HIDE_ROUTE_109_MR_BRINEY_BOAT
+    setflag FLAG_HIDE_MR_BRINEY_BOAT_DEWFORD_TOWN
+    setflag FLAG_HIDE_MR_BRINEY_DEWFORD_TOWN
+
+scene Museum: Team Aqua
+  at MAP_SLATEPORT_CITY_OCEANIC_MUSEUM_2F 14 6
+  team 4
+  after
+    removeitem ITEM_DEVON_PARTS
+    settrainerflag TRAINER_GRUNT_MUSEUM_1
+    settrainerflag TRAINER_GRUNT_MUSEUM_2
+    setflag FLAG_HIDE_SLATEPORT_CITY_OCEANIC_MUSEUM_AQUA_GRUNTS
+    setflag FLAG_HIDE_ROUTE_110_TEAM_AQUA
+    setvar VAR_REGISTER_BIRCH_STATE, 1
+    setflag FLAG_DELIVERED_DEVON_GOODS
+    clearflag FLAG_HIDE_ROUTE_116_DEVON_EMPLOYEE
+    setflag FLAG_HIDE_RUSTBORO_CITY_DEVON_CORP_3F_EMPLOYEE
+    setvar VAR_SLATEPORT_OUTSIDE_MUSEUM_STATE, 1
+
+scene Route 110: May
+  at MAP_ROUTE110 34 57
+  team 5
+  after
+    settrainerflag TRAINER_MAY_ROUTE_110_TREECKO
+    setvar VAR_ROUTE110_STATE, 1
+    additem ITEM_ITEMFINDER
+
+scene Mauville: Wally
+  at MAP_MAUVILLE_CITY 8 7
+  team 5
+  after
+    settrainerflag TRAINER_WALLY_MAUVILLE
+    setflag FLAG_HIDE_MAUVILLE_CITY_WALLY
+    setflag FLAG_HIDE_MAUVILLE_CITY_WALLYS_UNCLE
+    setvar VAR_MAUVILLE_CITY_STATE, 1
+
+scene Mauville Gym: Wattson
+  at MAP_MAUVILLE_CITY_GYM 5 3
+  team 5
+  before
+    settrainerflag TRAINER_SHAWN
+    settrainerflag TRAINER_VIVIAN
+    settrainerflag TRAINER_BEN
+    settrainerflag TRAINER_KIRK
+    settrainerflag TRAINER_ANGELO
+  after
+    settrainerflag TRAINER_WATTSON_1
+    setvar VAR_SLATEPORT_OUTSIDE_MUSEUM_STATE, 3
+    clearflag FLAG_HIDE_VERDANTURF_TOWN_SCOTT
+    setflag FLAG_DEFEATED_MAUVILLE_GYM
+    setflag FLAG_BADGE03_GET
+    addvar VAR_PETALBURG_GYM_STATE, 1
+    additem ITEM_TM_SHOCK_WAVE
+    setflag FLAG_RECEIVED_TM_SHOCK_WAVE
+    additem ITEM_HM_ROCK_SMASH
+    setflag FLAG_RECEIVED_HM_ROCK_SMASH
+
+# ---- Meteor Falls, Mt. Chimney, Lavaridge, Petalburg ---------------------------------------
+chapter Chimney, Lavaridge
+
+scene Meteor Falls: Magma
+  at MAP_METEOR_FALLS_1F_1R 15 18
+  team 5
+  after
+    setflag FLAG_HIDE_ROUTE_112_TEAM_MAGMA
+    setflag FLAG_MET_ARCHIE_METEOR_FALLS
+    setflag FLAG_HIDE_FALLARBOR_TOWN_BATTLE_TENT_SCOTT
+    setvar VAR_METEOR_FALLS_STATE, 1
+    setflag FLAG_HIDE_METEOR_FALLS_TEAM_AQUA
+    setflag FLAG_HIDE_METEOR_FALLS_TEAM_MAGMA
+
+scene Mt. Chimney: Maxie
+  at MAP_MT_CHIMNEY 13 7
+  team 6
+  after
+    settrainerflag TRAINER_MAXIE_MT_CHIMNEY
+    setflag FLAG_HIDE_MT_CHIMNEY_TEAM_MAGMA
+    setflag FLAG_HIDE_MT_CHIMNEY_TEAM_AQUA
+    setflag FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY
+    clearflag FLAG_HIDE_FALLARBOR_HOUSE_PROF_COZMO
+    setflag FLAG_HIDE_METEOR_FALLS_1F_1R_COZMO
+    clearflag FLAG_HIDE_MT_CHIMNEY_LAVA_COOKIE_LADY
+    additem ITEM_METEORITE
+
+scene Lavaridge: Flannery
+  at MAP_LAVARIDGE_TOWN_GYM_1F 13 10
+  team 6
+  after
+    settrainerflag TRAINER_FLANNERY_1
+    setflag FLAG_WHITEOUT_TO_LAVARIDGE
+    setflag FLAG_DEFEATED_LAVARIDGE_GYM
+    setflag FLAG_BADGE04_GET
+    addvar VAR_PETALBURG_GYM_STATE, 1
+    setflag FLAG_HIDE_VERDANTURF_TOWN_WANDAS_HOUSE_WALLY
+    setvar VAR_LAVARIDGE_TOWN_STATE, 1
+    additem ITEM_TM_OVERHEAT
+    setflag FLAG_RECEIVED_TM_OVERHEAT
+
+scene Lavaridge: Go-Goggles
+  at MAP_LAVARIDGE_TOWN 5 16
+  team 6
+  after
+    additem ITEM_GO_GOGGLES
+    setflag FLAG_RECEIVED_GO_GOGGLES
+    setvar VAR_LAVARIDGE_TOWN_STATE, 2
+
+scene Petalburg Gym: Norman
+  at MAP_PETALBURG_CITY_GYM 4 3
+  team 6
+  before
+    settrainerflag TRAINER_RANDALL
+    settrainerflag TRAINER_PARKER
+    settrainerflag TRAINER_GEORGE
+    settrainerflag TRAINER_BERKE
+    settrainerflag TRAINER_MARY
+    settrainerflag TRAINER_ALEXIA
+    settrainerflag TRAINER_JODY
+  after
+    settrainerflag TRAINER_NORMAN_1
+    setflag FLAG_DEFEATED_PETALBURG_GYM
+    setvar VAR_PETALBURG_GYM_STATE, 7
+    setflag FLAG_BADGE05_GET
+    setflag FLAG_HIDE_MAUVILLE_GYM_WATTSON
+    clearflag FLAG_HIDE_MAUVILLE_CITY_WATTSON
+    additem ITEM_TM_FACADE
+    setflag FLAG_RECEIVED_TM_FACADE
+
+scene Wally's house: Surf
+  at MAP_PETALBURG_CITY_WALLYS_HOUSE 3 5
+  team 6
+  before
+    setvar VAR_PETALBURG_CITY_STATE, 4
+  after
+    additem ITEM_HM_SURF
+    setflag FLAG_RECEIVED_HM_SURF
+    setvar VAR_PETALBURG_CITY_STATE, 5
+
+# ---- Fortree City, Lilycove City, Mt. Pyre -------------------------------------------------
+chapter Fortree, Lilycove
+
+scene Weather Inst.: Shelly
+  at MAP_ROUTE119_WEATHER_INSTITUTE_2F 5 6
+  team 6
+  after
+    settrainerflag TRAINER_SHELLY_WEATHER_INSTITUTE
+    setvar VAR_WEATHER_INSTITUTE_STATE, 1
+    clearflag FLAG_HIDE_WEATHER_INSTITUTE_2F_WORKERS
+    setflag FLAG_HIDE_ROUTE_119_TEAM_AQUA
+    setflag FLAG_HIDE_WEATHER_INSTITUTE_2F_AQUA_GRUNT_M
+    setflag FLAG_RECEIVED_CASTFORM
+
+scene Route 119: May
+  at MAP_ROUTE119 25 32
+  team 6
+  after
+    settrainerflag TRAINER_MAY_ROUTE_119_TREECKO
+    setvar VAR_ROUTE119_STATE, 1
+    additem ITEM_HM_FLY
+    setflag FLAG_RECEIVED_HM_FLY
+
+scene Route 120: Steven
+  at MAP_ROUTE120 14 15
+  team 7
+  after
+    additem ITEM_DEVON_SCOPE
+    setflag FLAG_RECEIVED_DEVON_SCOPE
+    setflag FLAG_HIDE_ROUTE_120_STEVEN
+    setflag FLAG_HIDE_ROUTE_120_KECLEON_BRIDGE
+    setflag FLAG_HIDE_ROUTE_120_KECLEON_BRIDGE_SHADOW
+
+scene Fortree Gym: Winona
+  at MAP_FORTREE_CITY_GYM 15 3
+  team 7
+  before
+    settrainerflag TRAINER_JARED
+    settrainerflag TRAINER_EDWARDO
+    settrainerflag TRAINER_FLINT
+    settrainerflag TRAINER_ASHLEY
+    settrainerflag TRAINER_HUMBERTO
+    settrainerflag TRAINER_DARIUS
+  after
+    settrainerflag TRAINER_WINONA_1
+    setflag FLAG_DEFEATED_FORTREE_GYM
+    setflag FLAG_BADGE06_GET
+    additem ITEM_TM_AERIAL_ACE
+    setflag FLAG_RECEIVED_TM_AERIAL_ACE
+
+scene Lilycove: May
+  at MAP_LILYCOVE_CITY 27 8
+  team 7
+  after
+    settrainerflag TRAINER_MAY_LILYCOVE_TREECKO
+    setflag FLAG_HIDE_LILYCOVE_CITY_RIVAL
+
+scene Mt. Pyre: the orbs
+  at MAP_MT_PYRE_SUMMIT 23 8
+  team 7
+  after
+    setflag FLAG_HIDE_MT_PYRE_SUMMIT_ARCHIE
+    setflag FLAG_HIDE_MT_PYRE_SUMMIT_TEAM_AQUA
+    setvar VAR_MT_PYRE_STATE, 1
+    additem ITEM_MAGMA_EMBLEM
+    setflag FLAG_RECEIVED_RED_OR_BLUE_ORB
+    setflag FLAG_HIDE_JAGGED_PASS_MAGMA_GUARD
+    setvar VAR_JAGGED_PASS_STATE, 2
+
+scene Magma Hideout: Maxie
+  at MAP_MAGMA_HIDEOUT_4F 17 21
+  team 7
+  after
+    settrainerflag TRAINER_MAXIE_MAGMA_HIDEOUT
+    clearflag FLAG_HIDE_SLATEPORT_CITY_CAPTAIN_STERN
+    clearflag FLAG_HIDE_SLATEPORT_CITY_GABBY_AND_TY
+    setvar VAR_SLATEPORT_CITY_STATE, 1
+    setflag FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT
+    setvar VAR_SLATEPORT_HARBOR_STATE, 1
+    setflag FLAG_HIDE_MAGMA_HIDEOUT_GRUNTS
+
+scene Slateport: submarine
+  at MAP_SLATEPORT_CITY_HARBOR 9 12
+  team 7
+  after
+    setvar VAR_SLATEPORT_HARBOR_STATE, 2
+    setflag FLAG_MET_TEAM_AQUA_HARBOR
+    setflag FLAG_HIDE_LILYCOVE_MOTEL_SCOTT
+    setflag FLAG_HIDE_AQUA_HIDEOUT_1F_GRUNT_1_BLOCKING_ENTRANCE
+    setflag FLAG_HIDE_AQUA_HIDEOUT_1F_GRUNT_2_BLOCKING_ENTRANCE
+
+scene Aqua Hideout: Matt
+  at MAP_AQUA_HIDEOUT_B2F 29 16
+  team 7
+  after
+    settrainerflag TRAINER_MATT
+    setflag FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE
+    setflag FLAG_HIDE_LILYCOVE_CITY_AQUA_GRUNTS
+
+# ---- Mossdeep City, the Seafloor Cavern, Sootopolis City -----------------------------------
+chapter Mossdeep, Sootopolis
+
+scene Mossdeep: Tate & Liza
+  at MAP_MOSSDEEP_CITY_GYM 23 8
+  team 7
+  after
+    settrainerflag TRAINER_TATE_AND_LIZA_1
+    setflag FLAG_DEFEATED_MOSSDEEP_GYM
+    setflag FLAG_BADGE07_GET
+    setflag FLAG_HIDE_AQUA_HIDEOUT_GRUNTS
+    clearflag FLAG_HIDE_SLATEPORT_CITY_STERNS_SHIPYARD_MR_BRINEY
+    clearflag FLAG_UNKNOWN_0x393
+    clearflag FLAG_HIDE_SLATEPORT_CITY_HARBOR_PATRONS
+    clearflag FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_1F_TEAM_MAGMA
+    clearflag FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_2F_TEAM_MAGMA
+    clearflag FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_2F_STEVEN
+    setvar VAR_MOSSDEEP_CITY_STATE, 2
+    setflag FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_1F_STEVEN
+    setvar VAR_MOSSDEEP_SPACE_CENTER_STATE, 1
+    additem ITEM_TM_CALM_MIND
+    setflag FLAG_RECEIVED_TM_CALM_MIND
+
+scene Space Center: grunts
+  at MAP_MOSSDEEP_CITY_SPACE_CENTER_2F 13 2
+  team 8
+  after
+    setvar VAR_MOSSDEEP_SPACE_CENTER_STATE, 2
+
+scene Space Center: Maxie
+  at MAP_MOSSDEEP_CITY_SPACE_CENTER_2F 2 8
+  team 8
+  after
+    setvar VAR_MOSSDEEP_CITY_STATE, 3
+    setvar VAR_MOSSDEEP_SPACE_CENTER_STATE, 3
+    setflag FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_1F_TEAM_MAGMA
+    setflag FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_2F_TEAM_MAGMA
+    setflag FLAG_HIDE_MOSSDEEP_CITY_TEAM_MAGMA
+    setflag FLAG_DEFEATED_MAGMA_SPACE_CENTER
+    clearflag FLAG_HIDE_MOSSDEEP_CITY_STEVENS_HOUSE_STEVEN
+    setflag FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_MAGMA_NOTE
+    setflag FLAG_HIDE_MOSSDEEP_CITY_SPACE_CENTER_2F_STEVEN
+    setvar VAR_STEVENS_HOUSE_STATE, 1
+    setflag FLAG_HIDE_MOSSDEEP_CITY_SCOTT
+
+scene Steven's house: Dive
+  at MAP_MOSSDEEP_CITY_STEVENS_HOUSE 4 6
+  team 8
+  after
+    additem ITEM_HM_DIVE
+    setflag FLAG_RECEIVED_HM_DIVE
+    setflag FLAG_OMIT_DIVE_FROM_STEVEN_LETTER
+    setflag FLAG_HIDE_SEAFLOOR_CAVERN_ENTRANCE_AQUA_GRUNT
+    setvar VAR_STEVENS_HOUSE_STATE, 2
+
+scene Seafloor: Archie
+  at MAP_SEAFLOOR_CAVERN_ROOM9 17 43
+  team 8
+  after
+    settrainerflag TRAINER_ARCHIE
+    setvar VAR_ROUTE128_STATE, 2
+    setvar VAR_SOOTOPOLIS_CITY_STATE, 1
+    clearflag FLAG_HIDE_SOOTOPOLIS_CITY_STEVEN
+    clearflag FLAG_HIDE_SOOTOPOLIS_CITY_ARCHIE
+    clearflag FLAG_HIDE_SOOTOPOLIS_CITY_MAXIE
+    clearflag FLAG_HIDE_SOOTOPOLIS_CITY_RESIDENTS
+    clearflag FLAG_HIDE_SOOTOPOLIS_CITY_GROUDON
+    clearflag FLAG_HIDE_SOOTOPOLIS_CITY_KYOGRE
+    setflag FLAG_HIDE_SOOTOPOLIS_CITY_MAN_1
+    setflag FLAG_LEGENDARIES_IN_SOOTOPOLIS
+    setflag FLAG_SYS_WEATHER_CTRL
+    setflag FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN
+    setflag FLAG_HIDE_MOSSDEEP_CITY_STEVENS_HOUSE_STEVEN
+    setvar VAR_SEAFLOOR_CAVERN_STATE, 1
+    setflag FLAG_HIDE_SEAFLOOR_CAVERN_ROOM_9_ARCHIE
+    setflag FLAG_HIDE_SEAFLOOR_CAVERN_ROOM_9_MAXIE
+    setflag FLAG_HIDE_SEAFLOOR_CAVERN_ROOM_9_MAGMA_GRUNTS
+    setflag FLAG_HIDE_SEAFLOOR_CAVERN_ROOM_9_KYOGRE
+    setflag FLAG_HIDE_SEAFLOOR_CAVERN_AQUA_GRUNTS
+
+scene Sootopolis: the storm
+  at MAP_SOOTOPOLIS_CITY 43 32
+  team 8
+  after
+    setvar VAR_SOOTOPOLIS_CITY_STATE, 2
+
+scene Cave of Origin
+  at MAP_CAVE_OF_ORIGIN_B1F 10 12
+  team 8
+  after
+    setflag FLAG_WALLACE_GOES_TO_SKY_PILLAR
+    setvar VAR_SOOTOPOLIS_CITY_STATE, 3
+    clearflag FLAG_HIDE_SKY_PILLAR_WALLACE
+
+scene Sky Pillar: Wallace
+  at MAP_SKY_PILLAR_OUTSIDE 17 14
+  team 8
+  after
+    setvar VAR_SOOTOPOLIS_CITY_STATE, 4
+    clearflag FLAG_HIDE_SOOTOPOLIS_CITY_WALLACE
+
+scene Sky Pillar: Rayquaza
+  at MAP_SKY_PILLAR_TOP 14 10
+  team 8
+  after
+    setvar VAR_SOOTOPOLIS_CITY_STATE, 5
+    setvar VAR_SKY_PILLAR_STATE, 1
+    setvar VAR_SKY_PILLAR_RAYQUAZA_CRY_DONE, 1
+
+scene Sootopolis: the calm
+  at MAP_SOOTOPOLIS_CITY 43 32
+  team 8
+  after
+    clearflag FLAG_SYS_WEATHER_CTRL
+    setvar VAR_SKY_PILLAR_STATE, 3
+    clearflag FLAG_LEGENDARIES_IN_SOOTOPOLIS
+    setflag FLAG_HIDE_SOOTOPOLIS_CITY_GROUDON
+    setflag FLAG_HIDE_SOOTOPOLIS_CITY_KYOGRE
+    setflag FLAG_HIDE_SOOTOPOLIS_CITY_RAYQUAZA
+    setflag FLAG_HIDE_SOOTOPOLIS_CITY_ARCHIE
+    setflag FLAG_HIDE_SOOTOPOLIS_CITY_MAXIE
+    additem ITEM_HM_WATERFALL
+    setflag FLAG_RECEIVED_HM_WATERFALL
+
+scene Sootopolis: Wallace
+  at MAP_SOOTOPOLIS_CITY_GYM_1F 8 3
+  team 8
+  after
+    settrainerflag TRAINER_WALLACE_LEADER
+    setflag FLAG_DEFEATED_SOOTOPOLIS_GYM
+    setflag FLAG_BADGE08_GET
+    setflag FLAG_HIDE_SOOTOPOLIS_CITY_RESIDENTS
+    setflag FLAG_HIDE_SOOTOPOLIS_CITY_STEVEN
+    setflag FLAG_HIDE_SOOTOPOLIS_CITY_WALLACE
+    setvar VAR_SOOTOPOLIS_CITY_STATE, 6
+    clearflag FLAG_HIDE_SOOTOPOLIS_CITY_MAN_1
+    additem ITEM_TM_WATER_PULSE
+    setflag FLAG_RECEIVED_TM_WATER_PULSE
+
+# ---- Victory Road, the League --------------------------------------------------------------
+chapter Victory Road, League
+
+scene Victory Road: Wally
+  at MAP_VICTORY_ROAD_1F 2 24
+  team 9
+  after
+    settrainerflag TRAINER_WALLY_VR_1
+    setflag FLAG_DEFEATED_WALLY_VICTORY_ROAD
+    setvar VAR_VICTORY_ROAD_1F_STATE, 1
+    setflag FLAG_HIDE_VICTORY_ROAD_ENTRANCE_WALLY
+
+scene League: Sidney
+  at MAP_EVER_GRANDE_CITY_SIDNEYS_ROOM 6 11
+  team 9
+  after
+    settrainerflag TRAINER_SIDNEY
+    setflag FLAG_DEFEATED_ELITE_4_SIDNEY
+    setvar VAR_ELITE_4_STATE, 1
+
+scene League: Phoebe
+  at MAP_EVER_GRANDE_CITY_PHOEBES_ROOM 6 11
+  team 9
+  after
+    settrainerflag TRAINER_PHOEBE
+    setflag FLAG_DEFEATED_ELITE_4_PHOEBE
+    setvar VAR_ELITE_4_STATE, 2
+
+scene League: Glacia
+  at MAP_EVER_GRANDE_CITY_GLACIAS_ROOM 6 11
+  team 9
+  after
+    settrainerflag TRAINER_GLACIA
+    setflag FLAG_DEFEATED_ELITE_4_GLACIA
+    setvar VAR_ELITE_4_STATE, 3
+
+scene League: Drake
+  at MAP_EVER_GRANDE_CITY_DRAKES_ROOM 6 11
+  team 9
+  after
+    settrainerflag TRAINER_DRAKE
+    setflag FLAG_DEFEATED_ELITE_4_DRAKE
+    setvar VAR_ELITE_4_STATE, 4
+
+scene League: Steven
+  at MAP_EVER_GRANDE_CITY_CHAMPIONS_ROOM 6 11
+  team 9
+  after
+    settrainerflag TRAINER_STEVEN_CHAMPION
+
+scene Hall of Fame
+  at MAP_EVER_GRANDE_CITY_HALL_OF_FAME warp 0
+  team 9

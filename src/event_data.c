@@ -231,6 +231,13 @@ u16 *GetVarPointer(u16 id)
     else if (id >= TESTING_VARS_START)
         return &sTestVars[id - TESTING_VARS_START];
 #endif // TESTING
+#if PLATFORM_NATIVE
+    // Past the special vars is no var: a warp to a warp id writes its unused x and y as 0xFFFF,
+    // which ScrCmd_warp reads through VarGet; gSpecialVars[0x7FFF] read past the array.
+    else if (id > SPECIAL_VARS_END)
+        return NULL;
+#endif
+#line 173
     else
         return gSpecialVars[id - SPECIAL_VARS_START];
 }

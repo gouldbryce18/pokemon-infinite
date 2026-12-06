@@ -41,6 +41,62 @@ teamstage 7
   WEEPINBELL 21 VINE_WHIP GROWTH WRAP CUT
   MACHOP 20 LOW_KICK LEER FOCUS_ENERGY KARATE_CHOP
 
+teamstage 8
+  QUILAVA 28
+  PIDGEOTTO 26
+  GRAVELER 26 ROCK_SMASH STRENGTH ROCK_THROW MAGNITUDE
+  FLAAFFY 26 THUNDER_SHOCK THUNDER_PUNCH COTTON_SPORE FLASH
+  WEEPINBELL 25 CUT RAZOR_LEAF SLEEP_POWDER ACID
+  POLIWHIRL 25 WATER_GUN BUBBLE_BEAM HYPNOSIS BODY_SLAM
+
+teamstage 9
+  QUILAVA 33
+  PIDGEOT 32 FLY WING_ATTACK QUICK_ATTACK SAND_ATTACK
+  GRAVELER 31 ROCK_SMASH STRENGTH ROCK_THROW MAGNITUDE
+  AMPHAROS 31 THUNDER_SHOCK THUNDER_PUNCH COTTON_SPORE FLASH
+  WEEPINBELL 30 CUT RAZOR_LEAF SLEEP_POWDER ACID
+  POLIWHIRL 31 SURF BUBBLE_BEAM HYPNOSIS BODY_SLAM
+
+teamstage 10
+  TYPHLOSION 37
+  PIDGEOT 35 FLY WING_ATTACK QUICK_ATTACK SAND_ATTACK
+  GRAVELER 35 ROCK_SMASH STRENGTH ROCK_SLIDE MAGNITUDE
+  AMPHAROS 35 THUNDERBOLT THUNDER_PUNCH COTTON_SPORE FLASH
+  VICTREEBEL 34 CUT RAZOR_LEAF SLEEP_POWDER ACID
+  POLIWRATH 35 SURF WHIRLPOOL HYPNOSIS BODY_SLAM
+
+teamstage 11
+  TYPHLOSION 41
+  PIDGEOT 39 FLY WING_ATTACK QUICK_ATTACK SAND_ATTACK
+  GRAVELER 39 ROCK_SMASH STRENGTH ROCK_SLIDE EARTHQUAKE
+  AMPHAROS 39 THUNDERBOLT THUNDER_PUNCH COTTON_SPORE FLASH
+  VICTREEBEL 38 CUT RAZOR_LEAF SLEEP_POWDER ACID
+  POLIWRATH 39 SURF WHIRLPOOL WATERFALL BODY_SLAM
+
+teamstage 13
+  TYPHLOSION 55
+  PIDGEOT 52 FLY WING_ATTACK QUICK_ATTACK STEEL_WING
+  GOLEM 52 ROCK_SMASH STRENGTH ROCK_SLIDE EARTHQUAKE
+  AMPHAROS 52 THUNDERBOLT THUNDER_PUNCH POWER_GEM FLASH
+  VICTREEBEL 51 CUT LEAF_BLADE SLEEP_POWDER ACID
+  POLIWRATH 52 SURF WHIRLPOOL WATERFALL ICE_PUNCH
+
+teamstage 14
+  TYPHLOSION 75
+  PIDGEOT 72 FLY WING_ATTACK QUICK_ATTACK STEEL_WING
+  GOLEM 72 ROCK_SMASH STRENGTH ROCK_SLIDE EARTHQUAKE
+  AMPHAROS 72 THUNDERBOLT THUNDER_PUNCH POWER_GEM FLASH
+  VICTREEBEL 71 CUT LEAF_BLADE SLEEP_POWDER ACID
+  POLIWRATH 72 SURF WHIRLPOOL WATERFALL ICE_PUNCH
+
+teamstage 12
+  TYPHLOSION 48
+  PIDGEOT 46 FLY WING_ATTACK QUICK_ATTACK STEEL_WING
+  GRAVELER 46 ROCK_SMASH STRENGTH ROCK_SLIDE EARTHQUAKE
+  AMPHAROS 46 THUNDERBOLT THUNDER_PUNCH POWER_GEM FLASH
+  VICTREEBEL 45 CUT LEAF_BLADE SLEEP_POWDER ACID
+  POLIWRATH 46 SURF WHIRLPOOL WATERFALL ICE_PUNCH
+
 # ---- New Bark Town --------------------------------------------------------------------------
 chapter New Bark, Cherrygrove
 
@@ -362,7 +418,7 @@ scene Ilex: the Farfetch'd
     setflag FLAG_HIDE_AZALEA_TOWN_CUT_MASTER
 
 scene Ilex: HM Cut
-  at MAP_GS_ILEX_FOREST 26 45
+  at MAP_GS_ILEX_FOREST 27 44
   team 5
   after
     additem ITEM_HM_CUT
@@ -413,7 +469,7 @@ scene Bike Shop: a bike
     setflag FLAG_RECEIVED_BIKE
 
 scene Radio Tower: the quiz
-  at MAP_GS_GOLDENROD_CITY_RADIO_TOWER_1F 14 9
+  at MAP_GS_GOLDENROD_CITY_RADIO_TOWER_1F 14 8
   team 6
   after
     additem ITEM_RADIO
@@ -455,3 +511,1002 @@ scene Flower Shop: bottle
   after
     additem ITEM_WAILMER_PAIL
     setflag FLAG_RECEIVED_SQUIRTBOTTLE
+
+# ---- Ecruteak City --------------------------------------------------------------------------
+chapter Ecruteak City
+
+scene Route 36: Sudowoodo
+  at MAP_GS_ROUTE36 39 20
+  team 7
+  after
+    setflag FLAG_HIDE_SUDOWOODO
+
+scene Ecruteak: arriving
+  at MAP_GS_ROUTE37 17 12
+  team 7
+  after
+    clearflag FLAG_HIDE_ECRUTEAK_ROCKET
+    clearflag FLAG_HIDE_BURNED_TOWER_NPCS
+    clearflag FLAG_HIDE_BURNED_TOWER_BEASTS
+    clearflag FLAG_HIDE_BURNED_TOWER_B1F_EUSINE
+    clearflag FLAG_HIDE_ECRUTEAK_CITY_SAGE
+    clearflag FLAG_HIDE_ROUTE42_SUICUNE
+    clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_NPCS
+    clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_ZUKI
+    clearflag FLAG_HIDE_TINTOWER_GUARD
+    clearflag FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL
+    clearflag FLAG_HIDE_LUGIA
+    clearflag FLAG_HIDE_HO_OH
+    setflag FLAG_VISITED_ECRUTEAK_CITY
+    setflag FLAG_HIDE_ROUTE42_EUSINE
+    setflag FLAG_HIDE_TIN_TOWER_KIMONO_GIRLS
+    setflag FLAG_HIDE_WHIRL_ISLANDS_KIMONO_GIRLS
+    setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_KIMONOS
+    setflag FLAG_HIDE_ROUTE39_SHADOW
+    setflag FLAG_HIDE_ECRUTEAK_SILVER
+    setvar VAR_COMPLETED_HO_OH, 0
+    setvar VAR_COMPLETED_LUGIA, 0
+    setvar VAR_ECRUTEAK_CITY_THEATER, 0
+    setvar VAR_ECRUTEAK_CITY_STATE, 1
+
+scene Burned Tower: Eusine
+  at MAP_GS_BURNED_TOWER_1F 15 21
+  team 8
+  after
+    setvar VAR_ECRUTEAK_CITY_STATE, 2
+
+scene Burned Tower: rival
+  at MAP_GS_BURNED_TOWER_1F 15 13
+  team 8
+  before
+    settrainerflag TRAINER_NARD
+    settrainerflag TRAINER_RICHARDO
+  after
+    settrainerflag TRAINER_RIVAL_TOTODILE_3
+    setvar VAR_ECRUTEAK_CITY_STATE, 3
+
+scene Burned Tower: beasts
+  at MAP_GS_BURNED_TOWER_B1F 16 13
+  team 8
+  after
+    setflag FLAG_HIDE_BURNED_TOWER_BEASTS
+    setflag FLAG_HIDE_BURNED_TOWER_B1F_EUSINE
+    setflag FLAG_HIDE_BURNED_TOWER_NPCS
+    setflag FLAG_HIDE_ECRUTEAK_CITY_SAGE
+    setflag FLAG_RELEASED_BEASTS
+    setvar VAR_ECRUTEAK_CITY_STATE, 4
+
+scene Ecruteak Gym: Morty
+  at MAP_GS_ECRUTEAK_CITY_GYM 4 5
+  team 8
+  before
+    settrainerflag TRAINER_GS_GRACE
+    settrainerflag TRAINER_GS_MARTHA
+    settrainerflag TRAINER_JEFFREY
+    settrainerflag TRAINER_PING
+  after
+    settrainerflag TRAINER_MORTY_1
+    setflag FLAG_BADGE04_GET
+    setflag FLAG_DEFEATED_ECRUTEAK_CITY_GYM
+    addvar VAR_NUM_BADGES, 1
+    additem ITEM_TM_SHADOW_BALL
+    setvar VAR_ECRUTEAK_CITY_STATE, 4
+
+scene Theater: a Rocket
+  at MAP_GS_ECRUTEAK_CITY_THEATER 10 17
+  team 8
+  after
+    setvar VAR_ECRUTEAK_CITY_THEATER, 1
+
+scene Theater: the Rocket
+  at MAP_GS_ECRUTEAK_CITY_THEATER 10 6
+  team 8
+  after
+    settrainerflag TRAINER_GRUNT_33
+    setflag FLAG_HIDE_ECRUTEAK_ROCKET
+    setvar VAR_ECRUTEAK_CITY_THEATER, 2
+
+scene Theater: HM Surf
+  at MAP_GS_ECRUTEAK_CITY_THEATER 10 16
+  team 8
+  after
+    additem ITEM_HM_SURF
+    setflag FLAG_RECEIVED_HM_SURF
+    setvar VAR_ECRUTEAK_CITY_THEATER, 3
+
+# ---- Olivine City, Cianwood City ------------------------------------------------------------
+chapter Olivine, Cianwood
+
+scene Olivine: arriving
+  at MAP_GS_ROUTE39 25 52
+  team 9
+  after
+    setflag FLAG_HIDE_OLIVINE_CITY_GYM_JASMINE
+    setflag FLAG_HIDE_OLIVINE_SILVER
+    setflag FLAG_VISITED_OLIVINE_CITY
+    clearflag FLAG_HIDE_BATTLEFRONTIER_ENGINEER
+    clearflag FLAG_HIDE_LIGHTHOUSE_JASMINE
+    clearflag FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL
+    setvar VAR_GETFLY, 0
+    setvar VAR_OLIVINE_CITY_STATE, 1
+    setvar VAR_SUICUNE_ENCOUNTERS, 1
+    clearflag FLAG_HIDE_CIANWOOD_SUICUNE
+    setflag FLAG_HIDE_CIANWOOD_EUSINE
+    setvar VAR_CIANWOOD_CITY_STATE, 1
+
+scene Olivine: the rival
+  at MAP_GS_OLIVINE_CITY 16 29
+  team 9
+  after
+    setflag FLAG_HIDE_OLIVINE_SILVER
+    setvar VAR_OLIVINE_CITY_STATE, 2
+
+scene Lighthouse: Jasmine
+  at MAP_GS_OLIVINE_CITY_LIGHTHOUSE warp 14
+  team 9
+  before
+    settrainerflag TRAINER_ALFRED
+    settrainerflag TRAINER_DENIS
+    settrainerflag TRAINER_ERNEST
+    settrainerflag TRAINER_GS_CONNIE
+    settrainerflag TRAINER_GS_HUEY
+    settrainerflag TRAINER_GS_KENT
+    settrainerflag TRAINER_GS_PRESTON
+    settrainerflag TRAINER_TERRELL
+    settrainerflag TRAINER_THEO
+  after
+    setvar VAR_OLIVINE_CITY_STATE, 3
+
+scene Cianwood: Suicune
+  at MAP_GS_CIANWOOD_CITY 18 23
+  team 9
+  after
+    setflag FLAG_HIDE_CIANWOOD_EUSINE
+    settrainerflag TRAINER_EUSINE
+    setflag FLAG_HIDE_CIANWOOD_SUICUNE
+    setvar VAR_SUICUNE_ENCOUNTERS, 3
+    setvar VAR_CIANWOOD_CITY_STATE, 2
+
+scene Cianwood Gym: Chuck
+  at MAP_GS_CIANWOOD_GYM 10 3
+  team 9
+  before
+    settrainerflag TRAINER_GS_LUNG
+    settrainerflag TRAINER_LAO
+    settrainerflag TRAINER_NOB
+    settrainerflag TRAINER_YOSHI
+  after
+    settrainerflag TRAINER_CHUCK_1
+    setflag FLAG_RECEIVED_BADGE_5
+    setflag FLAG_BADGE05_GET
+    setflag FLAG_DEFEATED_CIANWOOD_GYM
+    addvar VAR_NUM_BADGES, 1
+    additem ITEM_TM_FOCUS_PUNCH
+    setvar VAR_GETFLY, 1
+    setrespawn HEAL_LOCATION_GS_CIANWOOD_CITY
+
+scene Cianwood: HM Fly
+  at MAP_GS_CIANWOOD_CITY 15 45
+  team 9
+  after
+    additem ITEM_HM_FLY
+    setvar VAR_GETFLY, 2
+
+scene Pharmacy: the potion
+  at MAP_GS_CIANWOOD_SHOP 8 9
+  team 9
+  after
+    additem ITEM_SECRET_POTION
+    setvar VAR_OLIVINE_CITY_STATE, 4
+
+scene Lighthouse: medicine
+  at MAP_GS_OLIVINE_CITY_LIGHTHOUSE warp 14
+  team 9
+  after
+    removeitem ITEM_SECRET_POTION
+    setflag FLAG_HIDE_LIGHTHOUSE_JASMINE
+    setvar VAR_SAFARI_ZONE_GATE_STATE, 1
+    setvar VAR_OLIVINE_CITY_STATE, 5
+    clearflag FLAG_HIDE_OLIVINE_CITY_GYM_JASMINE
+
+scene Olivine Gym: way in
+  at MAP_GS_OLIVINE_CITY_GYM 8 15
+  team 9
+  after
+    setvar VAR_OLIVINE_CITY_STATE, 6
+
+scene Olivine Gym: further
+  at MAP_GS_OLIVINE_CITY_GYM 8 11
+  team 9
+  after
+    setvar VAR_OLIVINE_CITY_STATE, 7
+
+scene Olivine Gym: Jasmine
+  at MAP_GS_OLIVINE_CITY_GYM 8 5
+  team 9
+  after
+    settrainerflag TRAINER_JASMINE_1_2
+    setflag FLAG_RECEIVED_BADGE_6
+    setflag FLAG_BADGE06_GET
+    setflag FLAG_DEFEATED_OLIVINE_CITY_GYM
+    addvar VAR_NUM_BADGES, 1
+    additem ITEM_TM_IRON_TAIL
+    setvar VAR_OLIVINE_CITY_STATE, 8
+
+# ---- Mahogany Town, Lake of Rage, the Rocket Hideout ----------------------------------------
+chapter Mahogany, Lake of Rage
+
+scene Mahogany: arriving
+  at MAP_GS_ROUTE42 74 7
+  team 10
+  after
+    clearflag FLAG_HIDE_LAKE_OF_RAGE_GYARADOS
+    clearflag FLAG_HIDE_MAHOGANY_TOWN_FATMAN
+    clearflag FLAG_HIDE_MAHOGANY_ROCKETS
+    clearflag FLAG_HIDE_ROCKETHIDEOUT2_LANCE_DRAGONITE
+    clearflag FLAG_HIDE_ROCKETHIDEOUT2_GATE
+    clearflag FLAG_HIDE_ROCKETHIDEOUT3_GATE
+    clearflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROW
+    clearflag FLAG_HIDE_ROCKETHIDEOUT3_GIOVANNI
+    clearflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE1
+    clearflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE2
+    clearflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE3
+    clearflag FLAG_HIDE_ICE_PATH_KIMONO
+    setflag FLAG_VISITED_MAHOGANY_TOWN
+    setflag FLAG_HIDE_LAKE_OF_RAGE_LANCE
+    setflag FLAG_HIDE_MAHOGANY_TOWN_SHOP_NPCS
+    setflag FLAG_HIDE_MAHOGANY_COP
+    setflag FLAG_HIDE_ROCKETHIDEOUT_ROCKETS
+    setflag FLAG_HIDE_ROCKETHIDEOUT3_SILVER
+    setflag FLAG_HIDE_ROCKETHIDEOUT3_PETREL
+    setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWSTAIRS
+    setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWGATE
+    setflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROWSTAIRS
+    setflag FLAG_HIDE_ROCKETHIDEOUT2_ARIANA_AND_GRUNT
+    setvar VAR_ICE_PATH_STATE, 0
+    setvar VAR_MAHOGANY_TOWN_STATE, 1
+    setvar VAR_BLACKTHORN_CITY_STATE, 1
+    setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_SILVER
+    setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR
+    setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_LANCE
+    setflag FLAG_HIDE_DRAGONS_DEN_SHRINE_CLAIR
+    setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR_MULTI
+    setvar VAR_BLACKTHORN_GYM_STATE, 0
+    setvar VAR_DRAGONS_DEN_QUIZ, 0
+
+scene Lake: red Gyarados
+  at MAP_GS_LAKE_OF_RAGE 31 35
+  team 10
+  after
+    setflag FLAG_HIDE_LAKE_OF_RAGE_GYARADOS
+    clearflag FLAG_HIDE_LAKE_OF_RAGE_LANCE
+    additem ITEM_RED_SCALE
+    setvar VAR_MAHOGANY_TOWN_STATE, 2
+
+scene Lake: Lance
+  at MAP_GS_LAKE_OF_RAGE 30 38
+  team 10
+  after
+    setflag FLAG_HIDE_LAKE_OF_RAGE_LANCE
+    clearflag FLAG_HIDE_MAHOGANY_TOWN_SHOP_NPCS
+    setvar VAR_MAHOGANY_TOWN_STATE, 4
+
+scene Mahogany shop: raid
+  at MAP_GS_MAHOGANY_TOWN_SHOP 5 9
+  team 10
+  after
+    setflag FLAG_HIDE_MAHOGANY_TOWN_SHOP_NPCS
+    setvar VAR_MAHOGANY_TOWN_STATE, 5
+
+scene Hideout: Lance
+  at MAP_GS_ROCKET_HIDEOUT_B2F 9 25
+  team 10
+  before
+    settrainerflag TRAINER_GRUNT_13
+    settrainerflag TRAINER_GRUNT_17
+    settrainerflag TRAINER_GRUNT_18
+    settrainerflag TRAINER_JED
+  after
+    setflag FLAG_HIDE_ROCKETHIDEOUT2_LANCE_DRAGONITE
+    setvar VAR_MAHOGANY_TOWN_STATE, 6
+
+scene Hideout: password
+  at MAP_GS_ROCKET_HIDEOUT_B3F 3 3
+  team 10
+  after
+    setflag FLAG_HIDE_ROCKETHIDEOUT3_LANCE_DRAGONITE
+    setvar VAR_MAHOGANY_TOWN_STATE, 7
+
+scene Hideout: the rival
+  at MAP_GS_ROCKET_HIDEOUT_B3F 7 13
+  team 10
+  after
+    setflag FLAG_HIDE_ROCKETHIDEOUT3_SILVER
+    setvar VAR_MAHOGANY_TOWN_STATE, 8
+
+scene Hideout: Giovanni
+  at MAP_GS_ROCKET_HIDEOUT_B3F 10 4
+  team 10
+  before
+    settrainerflag TRAINER_ETO_2
+    settrainerflag TRAINER_GRUNT_29
+    settrainerflag TRAINER_MITCH
+    settrainerflag TRAINER_ROSS
+  after
+    setflag FLAG_HIDE_ROCKETHIDEOUT3_GIOVANNI
+    setflag FLAG_HIDE_ROCKETHIDEOUT3_PETREL
+    settrainerflag TRAINER_PETREL_1
+    setflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROW
+    clearflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWSTAIRS
+    setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWGATE
+    setflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROWSTAIRS
+    setvar VAR_ROCKET_PASSWORD, 3
+    setvar VAR_MAHOGANY_TOWN_STATE, 9
+
+scene Hideout: Murkrow 1
+  at MAP_GS_ROCKET_HIDEOUT_B2F 6 3
+  team 10
+  before
+    settrainerflag TRAINER_GRUNT_14
+    settrainerflag TRAINER_GRUNT_15
+    settrainerflag TRAINER_GRUNT_16
+  after
+    setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWSTAIRS
+    clearflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROWSTAIRS
+    setvar VAR_MAHOGANY_TOWN_STATE, 10
+
+scene Hideout: Murkrow 2
+  at MAP_GS_ROCKET_HIDEOUT_B3F 26 3
+  team 10
+  after
+    setflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROWSTAIRS
+    clearflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWGATE
+    setvar VAR_MAHOGANY_TOWN_STATE, 11
+
+scene Hideout: Murkrow 3
+  at MAP_GS_ROCKET_HIDEOUT_B2F 14 25
+  team 10
+  after
+    setflag FLAG_HIDE_ROCKETHIDEOUT2_GATE
+    setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWGATE
+    setvar VAR_MAHOGANY_TOWN_STATE, 12
+
+scene Hideout: Ariana
+  at MAP_GS_ROCKET_HIDEOUT_B2F 15 17
+  team 10
+  after
+    settrainerflag TRAINER_ARIANA_1
+    settrainerflag TRAINER_GRUNT_23
+    setflag FLAG_HIDE_MAHOGANY_ROCKETS
+    setflag FLAG_HIDE_ROCKETHIDEOUT2_ARIANA_AND_GRUNT
+    setvar VAR_MAHOGANY_TOWN_STATE, 13
+
+scene Hideout: Electrode
+  at MAP_GS_ROCKET_HIDEOUT_B2F 13 17
+  team 10
+  after
+    additem ITEM_HM_WHIRLPOOL
+    setflag FLAG_HIDE_ROCKETHIDEOUT2_LANCE_DRAGONITE
+    setflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE1
+    setflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE2
+    setflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE3
+    setvar VAR_ELECTRODES_FAINTED, 4
+    setvar VAR_MAHOGANY_TOWN_STATE, 14
+    clearflag FLAG_HIDE_MAHOGANY_COP
+    setflag FLAG_HIDE_MAHOGANY_TOWN_FATMAN
+
+scene Mahogany Gym: Pryce
+  at MAP_GS_MAHOGANY_TOWN_GYM 12 5
+  team 10
+  before
+    settrainerflag TRAINER_BRAD
+    settrainerflag TRAINER_GS_CLARISSA
+    settrainerflag TRAINER_GS_DOUGLAS
+    settrainerflag TRAINER_GS_RONALD
+  after
+    settrainerflag TRAINER_PRYCE_1_3
+    setflag FLAG_RECEIVED_BADGE_7
+    setflag FLAG_BADGE07_GET
+    setflag FLAG_DEFEATED_MAHOGANY_TOWN_GYM
+    addvar VAR_NUM_BADGES, 1
+    additem ITEM_TM_HAIL
+    setvar VAR_MAHOGANY_TOWN_STATE, 15
+    setrespawn HEAL_LOCATION_GS_MAHOGANYTOWN
+
+scene Mahogany: the radio
+  at MAP_GS_MAHOGANYTOWN 10 20
+  team 10
+  after
+    setvar VAR_GOLDENROD_CITY_STATE, 6
+    clearflag FLAG_HIDE_GOLDENROD_ROCKETS
+    setflag FLAG_HIDE_GOLDENROD_ROCKET_SCOUT
+    setflag FLAG_HIDE_GOLDENROD_NPCS
+    clearflag FLAG_HIDE_ROCKET_GOLDENROD_RADIOTOWER_1
+    setvar VAR_MAHOGANY_TOWN_STATE, 16
+
+# ---- The Radio Tower, Blackthorn City -------------------------------------------------------
+chapter Radio Tower, Clair
+
+scene Radio Tower: director
+  at MAP_GS_GOLDENROD_CITY_RADIO_TOWER_5F 11 10
+  team 11
+  before
+    settrainerflag TRAINER_GRUNT_2
+    settrainerflag TRAINER_GRUNT_26
+    settrainerflag TRAINER_GRUNT_3
+    settrainerflag TRAINER_GRUNT_4
+    settrainerflag TRAINER_GRUNT_5
+    settrainerflag TRAINER_GRUNT_6
+    settrainerflag TRAINER_GRUNT_7
+    settrainerflag TRAINER_GRUNT_8
+    settrainerflag TRAINER_GS_MARC
+  after
+    setflag FLAG_HIDE_GOLDENROD_RADIOTOWER_DIRECTOR
+    clearflag FLAG_HIDE_GOLDENROD_RADIOTOWER_PETREL
+    settrainerflag TRAINER_PETREL_2
+    additem ITEM_BASEMENT_KEY
+    setvar VAR_GOLDENROD_CITY_STATE, 7
+    clearflag FLAG_HIDE_GOLDENROD_UNDERGROUND_KIMONO
+
+scene Underground: Kimono
+  at MAP_GS_GOLDENROD_CITY_UNDERGROUND_TUNNEL 9 11
+  team 11
+  after
+    setflag FLAG_HIDE_GOLDENROD_UNDERGROUND_KIMONO
+    setvar VAR_GOLDENROD_CITY_STATE, 8
+
+scene Underground: rival
+  at MAP_GS_GOLDENROD_CITY_UNDERGROUND_SWITCHES 27 5
+  team 11
+  after
+    settrainerflag TRAINER_RIVAL_TOTODILE_4
+    setflag FLAG_HIDE_GOLDENROD_UNDERGROUND_SILVER
+    setvar VAR_GOLDENROD_CITY_STATE, 9
+
+scene Underground: director
+  at MAP_GS_GOLDENROD_CITY_UNDERGROUND_STORAGE 13 9
+  team 11
+  before
+    settrainerflag TRAINER_GRUNT_10
+    settrainerflag TRAINER_GRUNT_11
+    settrainerflag TRAINER_GRUNT_20
+    settrainerflag TRAINER_GRUNT_27
+    settrainerflag TRAINER_GS_DUNCAN
+    settrainerflag TRAINER_GS_EDDIE
+    settrainerflag TRAINER_ETO_3
+    settrainerflag TRAINER_GRUNT_12
+    settrainerflag TRAINER_GRUNT_19
+  after
+    additem ITEM_CARD_KEY
+
+scene Radio Tower: Proton
+  at MAP_GS_GOLDENROD_CITY_RADIO_TOWER_4F 28 8
+  team 11
+  before
+    settrainerflag TRAINER_GRUNT_28
+    settrainerflag TRAINER_GRUNT_9
+    settrainerflag TRAINER_RICH
+  after
+    settrainerflag TRAINER_PROTON_2
+
+scene Radio Tower: Ariana
+  at MAP_GS_GOLDENROD_CITY_RADIO_TOWER_5F 28 11
+  team 11
+  after
+    settrainerflag TRAINER_ARIANA_2
+
+scene Radio Tower: Archer
+  at MAP_GS_GOLDENROD_CITY_RADIO_TOWER_5F 25 13
+  team 11
+  after
+    settrainerflag TRAINER_ARCHER
+    setflag FLAG_HIDE_GOLDENROD_ROCKETS
+    setflag FLAG_HIDE_GOLDENROD_RADIOTOWER_PETREL
+    clearflag FLAG_HIDE_GOLDENROD_RADIOTOWER_DIRECTOR
+    additem ITEM_RAINBOW_WING
+    setflag FLAG_HIDE_GOLDENROD_RADIOTOWER_DIRECTOR_2
+    setvar VAR_MAHOGANY_TOWN_STATE, 17
+    setvar VAR_GOLDENROD_CITY_STATE, 10
+
+scene Radio Tower: freed
+  at MAP_GS_GOLDENROD_CITY_RADIO_TOWER_4F 28 6
+  team 11
+  after
+    clearflag FLAG_HIDE_GOLDENROD_NPCS
+    setvar VAR_GOLDENROD_CITY_STATE, 11
+
+scene Ice Path: Kimono Girl
+  at MAP_GS_ICE_PATH_1F 49 26
+  team 11
+  after
+    setflag FLAG_HIDE_ICE_PATH_KIMONO
+    setvar VAR_ICE_PATH_STATE, 1
+
+scene Blackthorn Gym: Clair
+  at MAP_GS_BLACKTHORN_CITY_GYM 20 6
+  team 12
+  before
+    settrainerflag TRAINER_CODY
+    settrainerflag TRAINER_FRAN
+    settrainerflag TRAINER_GS_PAUL
+    settrainerflag TRAINER_LOLA
+    settrainerflag TRAINER_MIKE
+    setvar VAR_BLACKTHORN_GYM_STATE, 4
+  after
+    settrainerflag TRAINER_CLAIR_1
+    setvar VAR_BLACKTHORN_CITY_STATE, 2
+
+scene Dragon's Den: the quiz
+  at MAP_GS_DRAGONS_DEN_SHRINE 6 16
+  team 12
+  after
+    setflag FLAG_HIDE_DRAGONS_DEN_SHRINE_CLAIR
+    setflag FLAG_BADGE08_GET
+    setflag FLAG_DEFEATED_BLACKTHORN_GYM
+    addvar VAR_NUM_BADGES, 1
+    clearflag FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR
+    setvar VAR_BLACKTHORN_CITY_STATE, 3
+
+scene Dragon's Den: Clair
+  at MAP_GS_DRAGONS_DEN_CAVERN 31 15
+  team 12
+  after
+    additem ITEM_TM_DRAGON_CLAW
+    setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR
+    setvar VAR_BLACKTHORN_CITY_STATE, 4
+
+scene Blackthorn: Elm calls
+  at MAP_GS_BLACKTHORN_CITY 26 13
+  team 12
+  after
+    setvar VAR_BLACKTHORN_CITY_STATE, 5
+    setvar VAR_NEWBARKTOWN_LABSTATE, 7
+
+# ---- Ho-Oh, the Pokémon League --------------------------------------------------------------
+chapter Ho-Oh, the League
+
+scene Elm: the Master Ball
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 4
+  team 12
+  after
+    additem ITEM_MASTER_BALL
+    setvar VAR_NEWBARKTOWN_LABSTATE, 8
+    setvar VAR_ECRUTEAK_CITY_THEATER, 4
+    setflag FLAG_HIDE_ECRUTEAK_SILVER
+    setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_NPCS
+    clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_KIMONOS
+
+scene Ecruteak: the rival
+  at MAP_GS_ECRUTEAK_CITY 39 42
+  team 12
+  after
+    setflag FLAG_HIDE_ECRUTEAK_SILVER
+    setvar VAR_ECRUTEAK_CITY_THEATER, 5
+
+scene Route 39: a shadow
+  at MAP_GS_ROUTE39 34 21
+  team 12
+  after
+    setflag FLAG_HIDE_ROUTE39_SHADOW
+    setvar VAR_LUGIA_OR_HOOH, 2
+
+scene Theater: Kimono Girls
+  at MAP_GS_ECRUTEAK_CITY_THEATER 10 17
+  team 12
+  after
+    settrainerflag TRAINER_ZUKI
+    settrainerflag TRAINER_NAOKO
+    settrainerflag TRAINER_MIKI
+    settrainerflag TRAINER_SAYO
+    settrainerflag TRAINER_KUNI
+    additem ITEM_CLEAR_BELL
+    clearflag FLAG_HIDE_TINTOWER_GUARD
+    clearflag FLAG_HIDE_TIN_TOWER_KIMONO_GIRLS
+    setvar VAR_COMPLETED_HO_OH, 2
+    setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_ZUKI
+    setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_KIMONOS
+    setvar VAR_NEWBARKTOWN_LABSTATE, 9
+    setvar VAR_ECRUTEAK_CITY_THEATER, 7
+
+scene Tin Tower: Ho-Oh
+  at MAP_GS_TIN_TOWER_ROOF_DAY 10 14
+  team 12
+  after
+    setflag FLAG_HIDE_HO_OH
+    setflag FLAG_CAUGHT_HO_OH
+    setvar VAR_COMPLETED_HO_OH, 3
+    setflag FLAG_HIDE_TIN_TOWER_KIMONO_GIRLS
+    clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_KIMONOS
+    clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_ZUKI
+    clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_NPCS
+
+scene Route 27: Kanto ahead
+  at MAP_GS_ROUTE27 26 24
+  team 12
+  after
+    setflag FLAG_VISITED_KANTO
+    setflag FLAG_HIDE_VICTORY_ROAD_SILVER
+    setflag FLAG_HIDE_INDIGO_PLATEAU_SILVER
+    setflag FLAG_HIDE_INDIGO_PLATEAU_MARY_OAK
+    clearflag FLAG_INDIGOJUNCTION_HIDE_SILVER_GUARD
+    clearflag FLAG_INDIGOJUNCTION_HIDE_KANTO_GUARD
+    setvar VAR_ROUTE27_STATE, 1
+
+scene League gate: the guard
+  at MAP_GS_RECEPTION_GATE 11 15
+  team 12
+  after
+    setvar VAR_ROUTE27_STATE, 2
+
+scene Victory Road: rival
+  at MAP_GS_VICTORY_ROAD_KANTO_1F 28 8
+  team 12
+  after
+    settrainerflag TRAINER_RIVAL_TOTODILE_5
+    setvar VAR_ROUTE27_STATE, 3
+
+scene League: Will
+  at MAP_GS_POKEMON_LEAGUE_WILLS_ROOM warp 0
+  team 12
+  after
+    setflag FLAG_VISITED_INDIGO_PLATEAU
+    settrainerflag TRAINER_WILL_1
+    setvar VAR_LEAGUE_STATE, 2
+
+scene League: Koga
+  at MAP_GS_POKEMON_LEAGUE_KOGAS_ROOM warp 1
+  team 12
+  after
+    settrainerflag TRAINER_KOGA_1
+    setvar VAR_LEAGUE_STATE, 3
+
+scene League: Bruno
+  at MAP_GS_POKEMON_LEAGUE_BRUNOS_ROOM warp 0
+  team 12
+  after
+    settrainerflag TRAINER_BRUNO_1
+    setvar VAR_LEAGUE_STATE, 4
+
+scene League: Karen
+  at MAP_GS_POKEMON_LEAGUE_KARENS_ROOM warp 0
+  team 12
+  after
+    settrainerflag TRAINER_GS_KAREN_1
+    setvar VAR_LEAGUE_STATE, 5
+
+scene League: Lance
+  at MAP_GS_POKEMON_LEAGUE_CHAMPIONS_ROOM warp 0
+  team 12
+  after
+    settrainerflag TRAINER_LANCE_1
+    setvar VAR_LEAGUE_STATE, 6
+
+scene Hall of Fame
+  at MAP_GS_POKEMON_LEAGUE_HALL_OF_FAME warp 0
+  team 12
+  after
+    setvar VAR_LEAGUE_STATE, 1
+
+# ---- Gen 2 Kanto: the S.S. Aqua, the Power Plant --------------------------------------------
+chapter S.S. Aqua, Power Plant
+
+scene New Bark: Elm calls
+  at MAP_GS_NEW_BARK_TOWN 11 10
+  team 13
+  after
+    setflag FLAG_IS_CHAMPION
+    setflag FLAG_IS_KANTO_CHAMPION
+    setflag FLAG_REGION_CLEARED_JOHTO
+    setrespawn HEAL_LOCATION_GS_NEW_BARK_TOWN
+    setvar VAR_NEWBARK_TOWN_STATE, 7
+    setvar VAR_NEWBARKTOWN_LABSTATE, 10
+    setvar VAR_SSAQUA_STATE, 0
+
+scene Elm: the S.S. Ticket
+  at MAP_GS_NEW_BARK_TOWN_LAB 6 4
+  team 13
+  after
+    additem ITEM_SS_TICKET
+    clearflag FLAG_HIDE_SSAQUA_1F_GRANDPA
+    setvar VAR_NEWBARKTOWN_LABSTATE, 11
+    clearflag FLAG_HIDE_OLIVINE_PORT_OAK
+
+scene Olivine port: Oak
+  at MAP_GS_OLIVINE_CITY_PORT_INSIDE 8 15
+  team 13
+  after
+    setflag FLAG_SYS_NATIONAL_DEX
+    setflag FLAG_HIDE_OLIVINE_PORT_OAK
+
+scene Olivine port: sailing
+  at MAP_GS_OLIVINE_CITY_PORT_INSIDE 8 16
+  team 13
+  after
+    setrespawn HEAL_LOCATION_GS_OLIVINE_CITY
+    setvar VAR_SSAQUA_STATE, 1
+    clearflag FLAG_HIDE_SSAQUA_1F_GRANDPA
+    setflag FLAG_HIDE_SSAQUA_ROOM_SSE_GRANDDAUGHTER
+    clearflag FLAG_HIDE_SSAQUA_SAILOR
+    clearflag FLAG_HIDE_SSAQUA_CAPTAINS_ROOM_GRANDDAUGHTER
+
+scene S.S. Aqua: grandpa
+  at MAP_GS_SSAQUA_1F 29 7
+  team 13
+  after
+    setflag FLAG_HIDE_SSAQUA_1F_GRANDPA
+    setvar VAR_SSAQUA_STATE, 2
+
+scene S.S. Aqua: Stanly
+  at MAP_GS_SSAQUA_ROOM_NW 2 7
+  team 13
+  after
+    settrainerflag TRAINER_STANLY
+    setvar VAR_SSAQUA_STATE, 3
+
+scene S.S. Aqua: the girl
+  at MAP_GS_SSAQUA_CAPTAINS_ROOM 3 2
+  team 13
+  after
+    setflag FLAG_HIDE_SSAQUA_CAPTAINS_ROOM_GRANDDAUGHTER
+    setvar VAR_SSAQUA_STATE, 4
+    clearflag FLAG_HIDE_SSAQUA_ROOM_SSE_GRANDDAUGHTER
+
+scene S.S. Aqua: reunion
+  at MAP_GS_SSAQUA_ROOM_SSE 3 7
+  team 13
+  after
+    additem ITEM_METAL_COAT
+    setvar VAR_SSAQUA_STATE, 5
+
+scene S.S. Aqua: Vermilion
+  at MAP_GS_SSAQUA_1F 29 3
+  team 13
+  after
+    setvar VAR_SSAQUA_STATE, 6
+    setflag FLAG_HIDE_COPYCAT_CLEFAIRY_DOLL
+    setflag FLAG_HIDE_CERULEAN_GYM_TRAINERS
+    setflag FLAG_HIDE_CERULEAN_CAPE_ROCKET
+    setflag FLAG_HIDE_CERULEAN_GYM_ROCKET
+    setflag FLAG_HIDDEN_ITEM_MACHINE_PART
+    setflag FLAG_HIDE_ROUTE25_MISTY
+    setflag FLAG_HIDE_ROUTE25_EUSINE
+    setflag FLAG_HIDE_ROUTE25_SUICUNE
+    setflag FLAG_HIDE_CELADON_EUSINE
+    setflag FLAG_HIDE_SEAFOAM_GYMGUY
+    setflag FLAG_HIDE_VIRIDIAN_BLUE
+    setflag FLAG_HIDE_ROUTE14_EUSINE
+    setflag FLAG_HIDE_ROUTE14_SUICUNE
+    clearflag FLAG_HIDE_VERMILION_SNORLAX
+    clearflag FLAG_HIDE_POWER_PLANT_ENGINEER
+    clearflag FLAG_GS_HIDE_ZAPDOS
+    clearflag FLAG_GS_HIDE_ARTICUNO
+    clearflag FLAG_GS_HIDE_MOLTRES
+    clearflag FLAG_HIDE_CINNABAR_BLUE
+    clearflag FLAG_HIDE_MTMOON_SILVER
+    clearflag FLAG_HIDE_CERULEANCAVE_GUARD
+    clearflag FLAG_HIDE_MTSILVER_RED
+    clearflag FLAG_HIDE_SEAFOAM_BLAINE
+    setvar VAR_KANTO_ROCKET_STORY_STATE, 0
+    setvar VAR_NUM_BADGES, 8
+    setvar VAR_VERMILION_CITY_STATE, 1
+    setvar VAR_CINNABAR_ISLAND_STATE, 0
+    setvar VAR_MT_SILVER_STATE, 0
+    setvar VAR_PALLETTOWN_LABSTATE, 0
+    setflag FLAG_HIDE_DOJO_FALKNER
+    setflag FLAG_HIDE_DOJO_BUGSY
+    setflag FLAG_HIDE_DOJO_WHITNEY
+    setflag FLAG_HIDE_DOJO_MORTY
+    setflag FLAG_HIDE_DOJO_CHUCK
+    setflag FLAG_HIDE_DOJO_JASMINE
+    setflag FLAG_HIDE_DOJO_PRYCE
+    setflag FLAG_HIDE_DOJO_CLAIR
+    setflag FLAG_HIDE_DOJO_BROCK
+    setflag FLAG_HIDE_DOJO_MISTY
+    setflag FLAG_HIDE_DOJO_SURGE
+    setflag FLAG_HIDE_DOJO_ERIKA
+    setflag FLAG_HIDE_DOJO_JANINE
+    setflag FLAG_HIDE_DOJO_SABRINA
+    setflag FLAG_HIDE_DOJO_BLAINE
+    setflag FLAG_HIDE_DOJO_BLUE
+    setvar VAR_SSAQUA_STATE, 7
+
+scene Vermilion Gym: Surge
+  at MAP_GS_VERMILION_CITY_GYM 5 3
+  team 13
+  before
+    settrainerflag TRAINER_GREGORY
+    settrainerflag TRAINER_GS_VINCENT
+    settrainerflag TRAINER_HORTON
+  after
+    settrainerflag TRAINER_LTSURGE
+    setflag FLAG_BADGE11_GET
+    setflag FLAG_DEFEATED_VERMILION_GYM
+    addvar VAR_NUM_BADGES, 1
+    additem ITEM_TM_THUNDERBOLT
+    clearflag FLAG_HIDE_PLANT_SURGE
+
+scene Power Plant: manager
+  at MAP_GS_ROUTE10_POWER_PLANT_BACK_ROOM 11 6
+  team 13
+  after
+    setvar VAR_KANTO_ROCKET_STORY_STATE, 1
+
+scene Power Plant: the cop
+  at MAP_GS_ROUTE10_POWER_PLANT_ENTRANCE 6 16
+  team 13
+  after
+    setvar VAR_KANTO_ROCKET_STORY_STATE, 2
+    clearflag FLAG_HIDE_CERULEAN_GYM_ROCKET
+
+scene Cerulean Gym: a Rocket
+  at MAP_GS_CERULEAN_CITY_GYM 7 18
+  team 13
+  after
+    setflag FLAG_HIDE_CERULEAN_GYM_ROCKET
+    clearflag FLAG_HIDE_CERULEAN_CAPE_ROCKET
+    setvar VAR_KANTO_ROCKET_STORY_STATE, 3
+
+scene Route 24: the Rocket
+  at MAP_GS_ROUTE24 11 32
+  team 13
+  after
+    setvar VAR_KANTO_ROCKET_STORY_STATE, 4
+
+scene Route 24: the battle
+  at MAP_GS_ROUTE24 12 29
+  team 13
+  after
+    settrainerflag TRAINER_GRUNT_31
+    setflag FLAG_HIDE_CERULEAN_CAPE_ROCKET
+    setvar VAR_KANTO_ROCKET_STORY_STATE, 5
+    clearflag FLAG_HIDDEN_ITEM_MACHINE_PART
+
+scene Cerulean Gym: the part
+  at MAP_GS_CERULEAN_CITY_GYM 6 13
+  team 13
+  after
+    additem ITEM_MACHINE_PART
+    setvar VAR_KANTO_ROCKET_STORY_STATE, 6
+    setflag FLAG_HIDDEN_ITEM_MACHINE_PART
+
+scene Power Plant: the part
+  at MAP_GS_ROUTE10_POWER_PLANT_BACK_ROOM 11 6
+  team 13
+  after
+    removeitem ITEM_MACHINE_PART
+    additem ITEM_TM_THUNDER
+    setvar VAR_KANTO_ROCKET_STORY_STATE, 7
+    clearflag FLAG_HIDE_ROUTE25_MISTY
+    setvar VAR_CERULEAN_CITY_STATE, 2
+    setflag FLAG_HIDE_POWER_PLANT_ENGINEER
+    setflag FLAG_RETURNED_MACHINE_PART
+
+scene Route 25: Misty
+  at MAP_GS_ROUTE25 65 14
+  team 13
+  after
+    setflag FLAG_HIDE_ROUTE25_MISTY
+    clearflag FLAG_HIDE_CERULEAN_GYM_TRAINERS
+    setflag FLAG_HIDE_CERULEAN_GYM_POKEMON
+    setvar VAR_CERULEAN_CITY_STATE, 3
+
+# ---- Gen 2 Kanto: the Gyms, Mt. Silver ------------------------------------------------------
+chapter Kanto Gyms, Mt. Silver
+
+scene Cerulean Gym: Misty
+  at MAP_GS_CERULEAN_CITY_GYM 7 7
+  team 13
+  before
+    settrainerflag TRAINER_BRIANA
+    settrainerflag TRAINER_DIANA
+    settrainerflag TRAINER_GS_PARKER
+  after
+    settrainerflag TRAINER_MISTY
+    setflag FLAG_BADGE10_GET
+    setflag FLAG_DEFEATED_CERULEAN_GYM
+    addvar VAR_NUM_BADGES, 1
+    additem ITEM_TM_WATER_PULSE
+    clearflag FLAG_HIDE_CAPE_MISTY
+    setvar VAR_SUICUNE_ENCOUNTERS, 6
+    clearflag FLAG_HIDE_ROUTE25_SUICUNE
+
+scene Celadon Gym: Erika
+  at MAP_GS_CELADON_CITY_GYM 6 5
+  team 13
+  before
+    settrainerflag TRAINER_GS_MICHELLE
+    settrainerflag TRAINER_GS_TANYA
+    settrainerflag TRAINER_JULIA
+  after
+    settrainerflag TRAINER_ERIKA
+    additem ITEM_TM_GIGA_DRAIN
+    setflag FLAG_BADGE12_GET
+    setflag FLAG_DEFEATED_CELADON_GYM
+    addvar VAR_NUM_BADGES, 1
+    clearflag FLAG_HIDE_FOUNTAIN_ERIKA
+
+scene Saffron Gym: Sabrina
+  at MAP_GS_SAFFRON_CITY_GYM 14 12
+  team 13
+  before
+    settrainerflag TRAINER_DORIS
+    settrainerflag TRAINER_GS_FRANKLIN
+    settrainerflag TRAINER_GS_JARED
+    settrainerflag TRAINER_REBECCA
+  after
+    settrainerflag TRAINER_SABRINA
+    setflag FLAG_BADGE13_GET
+    setflag FLAG_DEFEATED_SAFFRON_GYM
+    addvar VAR_NUM_BADGES, 1
+    clearflag FLAG_HIDE_OLIVINE_SABRINA
+
+scene Fuchsia Gym: Janine
+  at MAP_GS_FUCHSIA_CITY_GYM 2 12
+  team 13
+  before
+    settrainerflag TRAINER_CINDY
+    settrainerflag TRAINER_GS_ALICE
+    settrainerflag TRAINER_GS_BARRY
+    settrainerflag TRAINER_GS_LINDA
+  after
+    settrainerflag TRAINER_JANINE
+    additem ITEM_TM_TOXIC
+    setflag FLAG_BADGE14_GET
+    setflag FLAG_DEFEATED_FUCHSIA_GYM
+    addvar VAR_NUM_BADGES, 1
+    clearflag FLAG_HIDE_ROUTE22_JANINE
+
+scene Pewter Gym: Brock
+  at MAP_GS_PEWTER_CITY_GYM 6 6
+  team 13
+  before
+    settrainerflag TRAINER_JERRY
+  after
+    settrainerflag TRAINER_BROCK
+    additem ITEM_TM_EARTHQUAKE
+    setflag FLAG_BADGE09_GET
+    setflag FLAG_DEFEATED_PEWTER_GYM
+    addvar VAR_NUM_BADGES, 1
+    clearflag FLAG_HIDE_DIGLETT_BROCK
+
+scene Seafoam Gym: Blaine
+  at MAP_GS_SEAFOAM_ISLANDS_GYM 18 11
+  team 13
+  after
+    settrainerflag TRAINER_BLAINE
+    additem ITEM_TM_OVERHEAT
+    setflag FLAG_BADGE15_GET
+    setflag FLAG_DEFEATED_CINNABAR_ISLAND_GYM
+    addvar VAR_NUM_BADGES, 1
+    clearflag FLAG_HIDE_SEAFOAM_GYMGUY
+
+scene Viridian Gym: Blue
+  at MAP_GS_VIRIDIAN_CITY_GYM 5 3
+  team 13
+  before
+    clearflag FLAG_HIDE_VIRIDIAN_BLUE
+  after
+    settrainerflag TRAINER_BLUE
+    additem ITEM_TM_BULK_UP
+    setflag FLAG_BADGE16_GET
+    setflag FLAG_DEFEATED_VIRIDIAN_GYM
+    addvar VAR_NUM_BADGES, 1
+    setflag FLAG_HIDE_LEAGUE_BLACKBELT
+    setflag FLAG_HIDE_CERULEANCAVE_GUARD
+    setflag FLAG_HIDE_SEAFOAM_BLAINE
+    clearflag FLAG_HIDE_CINNABAR_BLAINE
+
+scene Oak: sixteen badges
+  at MAP_GS_PALLET_TOWN_LAB 13 12
+  team 14
+  after
+    setflag FLAG_SYS_NATIONAL_DEX
+    setflag FLAG_INDIGOJUNCTION_HIDE_SILVER_GUARD
+    setvar VAR_PALLETTOWN_LABSTATE, 2
+
+scene Mt. Silver: Red
+  at MAP_GS_MT_SILVER_SUMMIT_DAY 10 8
+  team 14
+  after
+    settrainerflag TRAINER_RED_2
+    setflag FLAG_DEFEATED_RED
