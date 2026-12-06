@@ -4,6 +4,7 @@
 // team, StoryJump_End, the warp to the scene.
 #include "global.h"
 #include "event_data.h"
+#include "fieldmap.h"
 #include "new_game.h"
 #include "region_info.h"
 #include "constants/regions.h"
@@ -15,12 +16,23 @@ static const u8 sJourney[] = { REGION_KANTO, REGION_JOHTO, REGION_HOENN };
 // VAR_0x8004: the region. A fresh game (New Game's reset; the player's name and gender stay), as
 // a journey begun in Kanto, with the regions before this one started and cleared; then the
 // flags, vars and badges the scene's script sets are this region's, wherever the player is.
+// New Game's reset also "warps" to the new game's first room, which loads that room's map header
+// while the map on screen stays loaded until the scene's warp: the field would read this map's
+// tiles through that room's tilesets (past their end). So the map the player is on is kept.
 void StoryJump_Start(void)
 {
     u32 region = gSpecialVar_0x8004;
     u32 i;
+    struct MapHeader header = gMapHeader;
+    struct WarpData location = gSaveBlock1Ptr->location;
+    struct Coords16 pos = gSaveBlock1Ptr->pos;
+    u16 layoutId = gSaveBlock1Ptr->mapLayoutId;
 
     NewGameInitData();
+    gMapHeader = header;
+    gSaveBlock1Ptr->location = location;
+    gSaveBlock1Ptr->pos = pos;
+    gSaveBlock1Ptr->mapLayoutId = layoutId;
     for (i = 0; i < ARRAY_COUNT(sJourney) && sJourney[i] != region; i++)
     {
         FlagSet(FLAG_REGION_STARTED_START + sJourney[i]);
