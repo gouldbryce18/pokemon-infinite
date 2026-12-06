@@ -48,6 +48,69 @@ StoryJump_Johto_Team07:
 	givemon SPECIES_MACHOP, 20, ITEM_NONE, move1 = MOVE_LOW_KICK, move2 = MOVE_LEER, move3 = MOVE_FOCUS_ENERGY, move4 = MOVE_KARATE_CHOP
 	return
 
+StoryJump_Johto_Team08:
+	givemon SPECIES_QUILAVA, 28, ITEM_NONE
+	givemon SPECIES_PIDGEOTTO, 26, ITEM_NONE
+	givemon SPECIES_GRAVELER, 26, ITEM_NONE, move1 = MOVE_ROCK_SMASH, move2 = MOVE_STRENGTH, move3 = MOVE_ROCK_THROW, move4 = MOVE_MAGNITUDE
+	givemon SPECIES_FLAAFFY, 26, ITEM_NONE, move1 = MOVE_THUNDER_SHOCK, move2 = MOVE_THUNDER_PUNCH, move3 = MOVE_COTTON_SPORE, move4 = MOVE_FLASH
+	givemon SPECIES_WEEPINBELL, 25, ITEM_NONE, move1 = MOVE_CUT, move2 = MOVE_RAZOR_LEAF, move3 = MOVE_SLEEP_POWDER, move4 = MOVE_ACID
+	givemon SPECIES_POLIWHIRL, 25, ITEM_NONE, move1 = MOVE_WATER_GUN, move2 = MOVE_BUBBLE_BEAM, move3 = MOVE_HYPNOSIS, move4 = MOVE_BODY_SLAM
+	return
+
+StoryJump_Johto_Team09:
+	givemon SPECIES_QUILAVA, 33, ITEM_NONE
+	givemon SPECIES_PIDGEOT, 32, ITEM_NONE, move1 = MOVE_FLY, move2 = MOVE_WING_ATTACK, move3 = MOVE_QUICK_ATTACK, move4 = MOVE_SAND_ATTACK
+	givemon SPECIES_GRAVELER, 31, ITEM_NONE, move1 = MOVE_ROCK_SMASH, move2 = MOVE_STRENGTH, move3 = MOVE_ROCK_THROW, move4 = MOVE_MAGNITUDE
+	givemon SPECIES_AMPHAROS, 31, ITEM_NONE, move1 = MOVE_THUNDER_SHOCK, move2 = MOVE_THUNDER_PUNCH, move3 = MOVE_COTTON_SPORE, move4 = MOVE_FLASH
+	givemon SPECIES_WEEPINBELL, 30, ITEM_NONE, move1 = MOVE_CUT, move2 = MOVE_RAZOR_LEAF, move3 = MOVE_SLEEP_POWDER, move4 = MOVE_ACID
+	givemon SPECIES_POLIWHIRL, 31, ITEM_NONE, move1 = MOVE_SURF, move2 = MOVE_BUBBLE_BEAM, move3 = MOVE_HYPNOSIS, move4 = MOVE_BODY_SLAM
+	return
+
+StoryJump_Johto_Team10:
+	givemon SPECIES_TYPHLOSION, 37, ITEM_NONE
+	givemon SPECIES_PIDGEOT, 35, ITEM_NONE, move1 = MOVE_FLY, move2 = MOVE_WING_ATTACK, move3 = MOVE_QUICK_ATTACK, move4 = MOVE_SAND_ATTACK
+	givemon SPECIES_GRAVELER, 35, ITEM_NONE, move1 = MOVE_ROCK_SMASH, move2 = MOVE_STRENGTH, move3 = MOVE_ROCK_SLIDE, move4 = MOVE_MAGNITUDE
+	givemon SPECIES_AMPHAROS, 35, ITEM_NONE, move1 = MOVE_THUNDERBOLT, move2 = MOVE_THUNDER_PUNCH, move3 = MOVE_COTTON_SPORE, move4 = MOVE_FLASH
+	givemon SPECIES_VICTREEBEL, 34, ITEM_NONE, move1 = MOVE_CUT, move2 = MOVE_RAZOR_LEAF, move3 = MOVE_SLEEP_POWDER, move4 = MOVE_ACID
+	givemon SPECIES_POLIWRATH, 35, ITEM_NONE, move1 = MOVE_SURF, move2 = MOVE_WHIRLPOOL, move3 = MOVE_HYPNOSIS, move4 = MOVE_BODY_SLAM
+	return
+
+StoryJump_Johto_Team11:
+	givemon SPECIES_TYPHLOSION, 41, ITEM_NONE
+	givemon SPECIES_PIDGEOT, 39, ITEM_NONE, move1 = MOVE_FLY, move2 = MOVE_WING_ATTACK, move3 = MOVE_QUICK_ATTACK, move4 = MOVE_SAND_ATTACK
+	givemon SPECIES_GRAVELER, 39, ITEM_NONE, move1 = MOVE_ROCK_SMASH, move2 = MOVE_STRENGTH, move3 = MOVE_ROCK_SLIDE, move4 = MOVE_EARTHQUAKE
+	givemon SPECIES_AMPHAROS, 39, ITEM_NONE, move1 = MOVE_THUNDERBOLT, move2 = MOVE_THUNDER_PUNCH, move3 = MOVE_COTTON_SPORE, move4 = MOVE_FLASH
+	givemon SPECIES_VICTREEBEL, 38, ITEM_NONE, move1 = MOVE_CUT, move2 = MOVE_RAZOR_LEAF, move3 = MOVE_SLEEP_POWDER, move4 = MOVE_ACID
+	givemon SPECIES_POLIWRATH, 39, ITEM_NONE, move1 = MOVE_SURF, move2 = MOVE_WHIRLPOOL, move3 = MOVE_WATERFALL, move4 = MOVE_BODY_SLAM
+	return
+
+StoryJump_Johto_Team12:
+	givemon SPECIES_TYPHLOSION, 48, ITEM_NONE
+	givemon SPECIES_PIDGEOT, 46, ITEM_NONE, move1 = MOVE_FLY, move2 = MOVE_WING_ATTACK, move3 = MOVE_QUICK_ATTACK, move4 = MOVE_STEEL_WING
+	givemon SPECIES_GRAVELER, 46, ITEM_NONE, move1 = MOVE_ROCK_SMASH, move2 = MOVE_STRENGTH, move3 = MOVE_ROCK_SLIDE, move4 = MOVE_EARTHQUAKE
+	givemon SPECIES_AMPHAROS, 46, ITEM_NONE, move1 = MOVE_THUNDERBOLT, move2 = MOVE_THUNDER_PUNCH, move3 = MOVE_POWER_GEM, move4 = MOVE_FLASH
+	givemon SPECIES_VICTREEBEL, 45, ITEM_NONE, move1 = MOVE_CUT, move2 = MOVE_LEAF_BLADE, move3 = MOVE_SLEEP_POWDER, move4 = MOVE_ACID
+	givemon SPECIES_POLIWRATH, 46, ITEM_NONE, move1 = MOVE_SURF, move2 = MOVE_WHIRLPOOL, move3 = MOVE_WATERFALL, move4 = MOVE_ICE_PUNCH
+	return
+
+StoryJump_Johto_Team13:
+	givemon SPECIES_TYPHLOSION, 55, ITEM_NONE
+	givemon SPECIES_PIDGEOT, 52, ITEM_NONE, move1 = MOVE_FLY, move2 = MOVE_WING_ATTACK, move3 = MOVE_QUICK_ATTACK, move4 = MOVE_STEEL_WING
+	givemon SPECIES_GOLEM, 52, ITEM_NONE, move1 = MOVE_ROCK_SMASH, move2 = MOVE_STRENGTH, move3 = MOVE_ROCK_SLIDE, move4 = MOVE_EARTHQUAKE
+	givemon SPECIES_AMPHAROS, 52, ITEM_NONE, move1 = MOVE_THUNDERBOLT, move2 = MOVE_THUNDER_PUNCH, move3 = MOVE_POWER_GEM, move4 = MOVE_FLASH
+	givemon SPECIES_VICTREEBEL, 51, ITEM_NONE, move1 = MOVE_CUT, move2 = MOVE_LEAF_BLADE, move3 = MOVE_SLEEP_POWDER, move4 = MOVE_ACID
+	givemon SPECIES_POLIWRATH, 52, ITEM_NONE, move1 = MOVE_SURF, move2 = MOVE_WHIRLPOOL, move3 = MOVE_WATERFALL, move4 = MOVE_ICE_PUNCH
+	return
+
+StoryJump_Johto_Team14:
+	givemon SPECIES_TYPHLOSION, 75, ITEM_NONE
+	givemon SPECIES_PIDGEOT, 72, ITEM_NONE, move1 = MOVE_FLY, move2 = MOVE_WING_ATTACK, move3 = MOVE_QUICK_ATTACK, move4 = MOVE_STEEL_WING
+	givemon SPECIES_GOLEM, 72, ITEM_NONE, move1 = MOVE_ROCK_SMASH, move2 = MOVE_STRENGTH, move3 = MOVE_ROCK_SLIDE, move4 = MOVE_EARTHQUAKE
+	givemon SPECIES_AMPHAROS, 72, ITEM_NONE, move1 = MOVE_THUNDERBOLT, move2 = MOVE_THUNDER_PUNCH, move3 = MOVE_POWER_GEM, move4 = MOVE_FLASH
+	givemon SPECIES_VICTREEBEL, 71, ITEM_NONE, move1 = MOVE_CUT, move2 = MOVE_LEAF_BLADE, move3 = MOVE_SLEEP_POWDER, move4 = MOVE_ACID
+	givemon SPECIES_POLIWRATH, 72, ITEM_NONE, move1 = MOVE_SURF, move2 = MOVE_WHIRLPOOL, move3 = MOVE_WATERFALL, move4 = MOVE_ICE_PUNCH
+	return
+
 StoryJump_Johto_After01: @ after "Bedroom: the clock"
 	setvar VAR_NEWBARK_TOWN_STATE, 1
 	setflag FLAG_SET_WALL_CLOCK
@@ -385,6 +448,844 @@ StoryJump_Johto_After36: @ after "Whitney: the badge"
 StoryJump_Johto_After37: @ after "Flower Shop: bottle"
 	additem ITEM_WAILMER_PAIL
 	setflag FLAG_RECEIVED_SQUIRTBOTTLE
+	return
+
+StoryJump_Johto_After38: @ after "Route 36: Sudowoodo"
+	setflag FLAG_HIDE_SUDOWOODO
+	return
+
+StoryJump_Johto_After39: @ after "Ecruteak: arriving"
+	clearflag FLAG_HIDE_ECRUTEAK_ROCKET
+	clearflag FLAG_HIDE_BURNED_TOWER_NPCS
+	clearflag FLAG_HIDE_BURNED_TOWER_BEASTS
+	clearflag FLAG_HIDE_BURNED_TOWER_B1F_EUSINE
+	clearflag FLAG_HIDE_ECRUTEAK_CITY_SAGE
+	clearflag FLAG_HIDE_ROUTE42_SUICUNE
+	clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_NPCS
+	clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_ZUKI
+	clearflag FLAG_HIDE_TINTOWER_GUARD
+	clearflag FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL
+	clearflag FLAG_HIDE_LUGIA
+	clearflag FLAG_HIDE_HO_OH
+	setflag FLAG_VISITED_ECRUTEAK_CITY
+	setflag FLAG_HIDE_ROUTE42_EUSINE
+	setflag FLAG_HIDE_TIN_TOWER_KIMONO_GIRLS
+	setflag FLAG_HIDE_WHIRL_ISLANDS_KIMONO_GIRLS
+	setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_KIMONOS
+	setflag FLAG_HIDE_ROUTE39_SHADOW
+	setflag FLAG_HIDE_ECRUTEAK_SILVER
+	setvar VAR_COMPLETED_HO_OH, 0
+	setvar VAR_COMPLETED_LUGIA, 0
+	setvar VAR_ECRUTEAK_CITY_THEATER, 0
+	setvar VAR_ECRUTEAK_CITY_STATE, 1
+	return
+
+StoryJump_Johto_After40: @ after "Burned Tower: Eusine"
+	setvar VAR_ECRUTEAK_CITY_STATE, 2
+	return
+
+StoryJump_Johto_Before41: @ before "Burned Tower: rival"
+	settrainerflag TRAINER_NARD
+	settrainerflag TRAINER_RICHARDO
+	return
+
+StoryJump_Johto_After41: @ after "Burned Tower: rival"
+	settrainerflag TRAINER_RIVAL_TOTODILE_3
+	setvar VAR_ECRUTEAK_CITY_STATE, 3
+	return
+
+StoryJump_Johto_After42: @ after "Burned Tower: beasts"
+	setflag FLAG_HIDE_BURNED_TOWER_BEASTS
+	setflag FLAG_HIDE_BURNED_TOWER_B1F_EUSINE
+	setflag FLAG_HIDE_BURNED_TOWER_NPCS
+	setflag FLAG_HIDE_ECRUTEAK_CITY_SAGE
+	setflag FLAG_RELEASED_BEASTS
+	setvar VAR_ECRUTEAK_CITY_STATE, 4
+	return
+
+StoryJump_Johto_Before43: @ before "Ecruteak Gym: Morty"
+	settrainerflag TRAINER_GS_GRACE
+	settrainerflag TRAINER_GS_MARTHA
+	settrainerflag TRAINER_JEFFREY
+	settrainerflag TRAINER_PING
+	return
+
+StoryJump_Johto_After43: @ after "Ecruteak Gym: Morty"
+	settrainerflag TRAINER_MORTY_1
+	setflag FLAG_BADGE04_GET
+	setflag FLAG_DEFEATED_ECRUTEAK_CITY_GYM
+	addvar VAR_NUM_BADGES, 1
+	additem ITEM_TM_SHADOW_BALL
+	setvar VAR_ECRUTEAK_CITY_STATE, 4
+	return
+
+StoryJump_Johto_After44: @ after "Theater: a Rocket"
+	setvar VAR_ECRUTEAK_CITY_THEATER, 1
+	return
+
+StoryJump_Johto_After45: @ after "Theater: the Rocket"
+	settrainerflag TRAINER_GRUNT_33
+	setflag FLAG_HIDE_ECRUTEAK_ROCKET
+	setvar VAR_ECRUTEAK_CITY_THEATER, 2
+	return
+
+StoryJump_Johto_After46: @ after "Theater: HM Surf"
+	additem ITEM_HM_SURF
+	setflag FLAG_RECEIVED_HM_SURF
+	setvar VAR_ECRUTEAK_CITY_THEATER, 3
+	return
+
+StoryJump_Johto_After47: @ after "Olivine: arriving"
+	setflag FLAG_HIDE_OLIVINE_CITY_GYM_JASMINE
+	setflag FLAG_HIDE_OLIVINE_SILVER
+	setflag FLAG_VISITED_OLIVINE_CITY
+	clearflag FLAG_HIDE_BATTLEFRONTIER_ENGINEER
+	clearflag FLAG_HIDE_LIGHTHOUSE_JASMINE
+	clearflag FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL
+	setvar VAR_GETFLY, 0
+	setvar VAR_OLIVINE_CITY_STATE, 1
+	setvar VAR_SUICUNE_ENCOUNTERS, 1
+	clearflag FLAG_HIDE_CIANWOOD_SUICUNE
+	setflag FLAG_HIDE_CIANWOOD_EUSINE
+	setvar VAR_CIANWOOD_CITY_STATE, 1
+	return
+
+StoryJump_Johto_After48: @ after "Olivine: the rival"
+	setflag FLAG_HIDE_OLIVINE_SILVER
+	setvar VAR_OLIVINE_CITY_STATE, 2
+	return
+
+StoryJump_Johto_Before49: @ before "Lighthouse: Jasmine"
+	settrainerflag TRAINER_ALFRED
+	settrainerflag TRAINER_DENIS
+	settrainerflag TRAINER_ERNEST
+	settrainerflag TRAINER_GS_CONNIE
+	settrainerflag TRAINER_GS_HUEY
+	settrainerflag TRAINER_GS_KENT
+	settrainerflag TRAINER_GS_PRESTON
+	settrainerflag TRAINER_TERRELL
+	settrainerflag TRAINER_THEO
+	return
+
+StoryJump_Johto_After49: @ after "Lighthouse: Jasmine"
+	setvar VAR_OLIVINE_CITY_STATE, 3
+	return
+
+StoryJump_Johto_After50: @ after "Cianwood: Suicune"
+	setflag FLAG_HIDE_CIANWOOD_EUSINE
+	settrainerflag TRAINER_EUSINE
+	setflag FLAG_HIDE_CIANWOOD_SUICUNE
+	setvar VAR_SUICUNE_ENCOUNTERS, 3
+	setvar VAR_CIANWOOD_CITY_STATE, 2
+	return
+
+StoryJump_Johto_Before51: @ before "Cianwood Gym: Chuck"
+	settrainerflag TRAINER_GS_LUNG
+	settrainerflag TRAINER_LAO
+	settrainerflag TRAINER_NOB
+	settrainerflag TRAINER_YOSHI
+	return
+
+StoryJump_Johto_After51: @ after "Cianwood Gym: Chuck"
+	settrainerflag TRAINER_CHUCK_1
+	setflag FLAG_RECEIVED_BADGE_5
+	setflag FLAG_BADGE05_GET
+	setflag FLAG_DEFEATED_CIANWOOD_GYM
+	addvar VAR_NUM_BADGES, 1
+	additem ITEM_TM_FOCUS_PUNCH
+	setvar VAR_GETFLY, 1
+	setrespawn HEAL_LOCATION_GS_CIANWOOD_CITY
+	return
+
+StoryJump_Johto_After52: @ after "Cianwood: HM Fly"
+	additem ITEM_HM_FLY
+	setvar VAR_GETFLY, 2
+	return
+
+StoryJump_Johto_After53: @ after "Pharmacy: the potion"
+	additem ITEM_SECRET_POTION
+	setvar VAR_OLIVINE_CITY_STATE, 4
+	return
+
+StoryJump_Johto_After54: @ after "Lighthouse: medicine"
+	removeitem ITEM_SECRET_POTION
+	setflag FLAG_HIDE_LIGHTHOUSE_JASMINE
+	setvar VAR_SAFARI_ZONE_GATE_STATE, 1
+	setvar VAR_OLIVINE_CITY_STATE, 5
+	clearflag FLAG_HIDE_OLIVINE_CITY_GYM_JASMINE
+	return
+
+StoryJump_Johto_After55: @ after "Olivine Gym: way in"
+	setvar VAR_OLIVINE_CITY_STATE, 6
+	return
+
+StoryJump_Johto_After56: @ after "Olivine Gym: further"
+	setvar VAR_OLIVINE_CITY_STATE, 7
+	return
+
+StoryJump_Johto_After57: @ after "Olivine Gym: Jasmine"
+	settrainerflag TRAINER_JASMINE_1_2
+	setflag FLAG_RECEIVED_BADGE_6
+	setflag FLAG_BADGE06_GET
+	setflag FLAG_DEFEATED_OLIVINE_CITY_GYM
+	addvar VAR_NUM_BADGES, 1
+	additem ITEM_TM_IRON_TAIL
+	setvar VAR_OLIVINE_CITY_STATE, 8
+	return
+
+StoryJump_Johto_After58: @ after "Mahogany: arriving"
+	clearflag FLAG_HIDE_LAKE_OF_RAGE_GYARADOS
+	clearflag FLAG_HIDE_MAHOGANY_TOWN_FATMAN
+	clearflag FLAG_HIDE_MAHOGANY_ROCKETS
+	clearflag FLAG_HIDE_ROCKETHIDEOUT2_LANCE_DRAGONITE
+	clearflag FLAG_HIDE_ROCKETHIDEOUT2_GATE
+	clearflag FLAG_HIDE_ROCKETHIDEOUT3_GATE
+	clearflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROW
+	clearflag FLAG_HIDE_ROCKETHIDEOUT3_GIOVANNI
+	clearflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE1
+	clearflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE2
+	clearflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE3
+	clearflag FLAG_HIDE_ICE_PATH_KIMONO
+	setflag FLAG_VISITED_MAHOGANY_TOWN
+	setflag FLAG_HIDE_LAKE_OF_RAGE_LANCE
+	setflag FLAG_HIDE_MAHOGANY_TOWN_SHOP_NPCS
+	setflag FLAG_HIDE_MAHOGANY_COP
+	setflag FLAG_HIDE_ROCKETHIDEOUT_ROCKETS
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_SILVER
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_PETREL
+	setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWSTAIRS
+	setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWGATE
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROWSTAIRS
+	setflag FLAG_HIDE_ROCKETHIDEOUT2_ARIANA_AND_GRUNT
+	setvar VAR_ICE_PATH_STATE, 0
+	setvar VAR_MAHOGANY_TOWN_STATE, 1
+	setvar VAR_BLACKTHORN_CITY_STATE, 1
+	setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_SILVER
+	setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR
+	setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_LANCE
+	setflag FLAG_HIDE_DRAGONS_DEN_SHRINE_CLAIR
+	setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR_MULTI
+	setvar VAR_BLACKTHORN_GYM_STATE, 0
+	setvar VAR_DRAGONS_DEN_QUIZ, 0
+	return
+
+StoryJump_Johto_After59: @ after "Lake: red Gyarados"
+	setflag FLAG_HIDE_LAKE_OF_RAGE_GYARADOS
+	clearflag FLAG_HIDE_LAKE_OF_RAGE_LANCE
+	additem ITEM_RED_SCALE
+	setvar VAR_MAHOGANY_TOWN_STATE, 2
+	return
+
+StoryJump_Johto_After60: @ after "Lake: Lance"
+	setflag FLAG_HIDE_LAKE_OF_RAGE_LANCE
+	clearflag FLAG_HIDE_MAHOGANY_TOWN_SHOP_NPCS
+	setvar VAR_MAHOGANY_TOWN_STATE, 4
+	return
+
+StoryJump_Johto_After61: @ after "Mahogany shop: raid"
+	setflag FLAG_HIDE_MAHOGANY_TOWN_SHOP_NPCS
+	setvar VAR_MAHOGANY_TOWN_STATE, 5
+	return
+
+StoryJump_Johto_Before62: @ before "Hideout: Lance"
+	settrainerflag TRAINER_GRUNT_13
+	settrainerflag TRAINER_GRUNT_17
+	settrainerflag TRAINER_GRUNT_18
+	settrainerflag TRAINER_JED
+	return
+
+StoryJump_Johto_After62: @ after "Hideout: Lance"
+	setflag FLAG_HIDE_ROCKETHIDEOUT2_LANCE_DRAGONITE
+	setvar VAR_MAHOGANY_TOWN_STATE, 6
+	return
+
+StoryJump_Johto_After63: @ after "Hideout: password"
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_LANCE_DRAGONITE
+	setvar VAR_MAHOGANY_TOWN_STATE, 7
+	return
+
+StoryJump_Johto_After64: @ after "Hideout: the rival"
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_SILVER
+	setvar VAR_MAHOGANY_TOWN_STATE, 8
+	return
+
+StoryJump_Johto_Before65: @ before "Hideout: Giovanni"
+	settrainerflag TRAINER_ETO_2
+	settrainerflag TRAINER_GRUNT_29
+	settrainerflag TRAINER_MITCH
+	settrainerflag TRAINER_ROSS
+	return
+
+StoryJump_Johto_After65: @ after "Hideout: Giovanni"
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_GIOVANNI
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_PETREL
+	settrainerflag TRAINER_PETREL_1
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROW
+	clearflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWSTAIRS
+	setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWGATE
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROWSTAIRS
+	setvar VAR_ROCKET_PASSWORD, 3
+	setvar VAR_MAHOGANY_TOWN_STATE, 9
+	return
+
+StoryJump_Johto_Before66: @ before "Hideout: Murkrow 1"
+	settrainerflag TRAINER_GRUNT_14
+	settrainerflag TRAINER_GRUNT_15
+	settrainerflag TRAINER_GRUNT_16
+	return
+
+StoryJump_Johto_After66: @ after "Hideout: Murkrow 1"
+	setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWSTAIRS
+	clearflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROWSTAIRS
+	setvar VAR_MAHOGANY_TOWN_STATE, 10
+	return
+
+StoryJump_Johto_After67: @ after "Hideout: Murkrow 2"
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_MURKROWSTAIRS
+	clearflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWGATE
+	setvar VAR_MAHOGANY_TOWN_STATE, 11
+	return
+
+StoryJump_Johto_After68: @ after "Hideout: Murkrow 3"
+	setflag FLAG_HIDE_ROCKETHIDEOUT2_GATE
+	setflag FLAG_HIDE_ROCKETHIDEOUT2_MURKROWGATE
+	setvar VAR_MAHOGANY_TOWN_STATE, 12
+	return
+
+StoryJump_Johto_After69: @ after "Hideout: Ariana"
+	settrainerflag TRAINER_ARIANA_1
+	settrainerflag TRAINER_GRUNT_23
+	setflag FLAG_HIDE_MAHOGANY_ROCKETS
+	setflag FLAG_HIDE_ROCKETHIDEOUT2_ARIANA_AND_GRUNT
+	setvar VAR_MAHOGANY_TOWN_STATE, 13
+	return
+
+StoryJump_Johto_After70: @ after "Hideout: Electrode"
+	additem ITEM_HM_WHIRLPOOL
+	setflag FLAG_HIDE_ROCKETHIDEOUT2_LANCE_DRAGONITE
+	setflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE1
+	setflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE2
+	setflag FLAG_HIDE_ROCKETHIDEOUT_ELECTRODE3
+	setvar VAR_ELECTRODES_FAINTED, 4
+	setvar VAR_MAHOGANY_TOWN_STATE, 14
+	clearflag FLAG_HIDE_MAHOGANY_COP
+	setflag FLAG_HIDE_MAHOGANY_TOWN_FATMAN
+	return
+
+StoryJump_Johto_Before71: @ before "Mahogany Gym: Pryce"
+	settrainerflag TRAINER_BRAD
+	settrainerflag TRAINER_GS_CLARISSA
+	settrainerflag TRAINER_GS_DOUGLAS
+	settrainerflag TRAINER_GS_RONALD
+	return
+
+StoryJump_Johto_After71: @ after "Mahogany Gym: Pryce"
+	settrainerflag TRAINER_PRYCE_1_3
+	setflag FLAG_RECEIVED_BADGE_7
+	setflag FLAG_BADGE07_GET
+	setflag FLAG_DEFEATED_MAHOGANY_TOWN_GYM
+	addvar VAR_NUM_BADGES, 1
+	additem ITEM_TM_HAIL
+	setvar VAR_MAHOGANY_TOWN_STATE, 15
+	setrespawn HEAL_LOCATION_GS_MAHOGANYTOWN
+	return
+
+StoryJump_Johto_After72: @ after "Mahogany: the radio"
+	setvar VAR_GOLDENROD_CITY_STATE, 6
+	clearflag FLAG_HIDE_GOLDENROD_ROCKETS
+	setflag FLAG_HIDE_GOLDENROD_ROCKET_SCOUT
+	setflag FLAG_HIDE_GOLDENROD_NPCS
+	clearflag FLAG_HIDE_ROCKET_GOLDENROD_RADIOTOWER_1
+	setvar VAR_MAHOGANY_TOWN_STATE, 16
+	return
+
+StoryJump_Johto_Before73: @ before "Radio Tower: director"
+	settrainerflag TRAINER_GRUNT_2
+	settrainerflag TRAINER_GRUNT_26
+	settrainerflag TRAINER_GRUNT_3
+	settrainerflag TRAINER_GRUNT_4
+	settrainerflag TRAINER_GRUNT_5
+	settrainerflag TRAINER_GRUNT_6
+	settrainerflag TRAINER_GRUNT_7
+	settrainerflag TRAINER_GRUNT_8
+	settrainerflag TRAINER_GS_MARC
+	return
+
+StoryJump_Johto_After73: @ after "Radio Tower: director"
+	setflag FLAG_HIDE_GOLDENROD_RADIOTOWER_DIRECTOR
+	clearflag FLAG_HIDE_GOLDENROD_RADIOTOWER_PETREL
+	settrainerflag TRAINER_PETREL_2
+	additem ITEM_BASEMENT_KEY
+	setvar VAR_GOLDENROD_CITY_STATE, 7
+	clearflag FLAG_HIDE_GOLDENROD_UNDERGROUND_KIMONO
+	return
+
+StoryJump_Johto_After74: @ after "Underground: Kimono"
+	setflag FLAG_HIDE_GOLDENROD_UNDERGROUND_KIMONO
+	setvar VAR_GOLDENROD_CITY_STATE, 8
+	return
+
+StoryJump_Johto_After75: @ after "Underground: rival"
+	settrainerflag TRAINER_RIVAL_TOTODILE_4
+	setflag FLAG_HIDE_GOLDENROD_UNDERGROUND_SILVER
+	setvar VAR_GOLDENROD_CITY_STATE, 9
+	return
+
+StoryJump_Johto_Before76: @ before "Underground: director"
+	settrainerflag TRAINER_GRUNT_10
+	settrainerflag TRAINER_GRUNT_11
+	settrainerflag TRAINER_GRUNT_20
+	settrainerflag TRAINER_GRUNT_27
+	settrainerflag TRAINER_GS_DUNCAN
+	settrainerflag TRAINER_GS_EDDIE
+	settrainerflag TRAINER_ETO_3
+	settrainerflag TRAINER_GRUNT_12
+	settrainerflag TRAINER_GRUNT_19
+	return
+
+StoryJump_Johto_After76: @ after "Underground: director"
+	additem ITEM_CARD_KEY
+	return
+
+StoryJump_Johto_Before77: @ before "Radio Tower: Proton"
+	settrainerflag TRAINER_GRUNT_28
+	settrainerflag TRAINER_GRUNT_9
+	settrainerflag TRAINER_RICH
+	return
+
+StoryJump_Johto_After77: @ after "Radio Tower: Proton"
+	settrainerflag TRAINER_PROTON_2
+	return
+
+StoryJump_Johto_After78: @ after "Radio Tower: Ariana"
+	settrainerflag TRAINER_ARIANA_2
+	return
+
+StoryJump_Johto_After79: @ after "Radio Tower: Archer"
+	settrainerflag TRAINER_ARCHER
+	setflag FLAG_HIDE_GOLDENROD_ROCKETS
+	setflag FLAG_HIDE_GOLDENROD_RADIOTOWER_PETREL
+	clearflag FLAG_HIDE_GOLDENROD_RADIOTOWER_DIRECTOR
+	additem ITEM_RAINBOW_WING
+	setflag FLAG_HIDE_GOLDENROD_RADIOTOWER_DIRECTOR_2
+	setvar VAR_MAHOGANY_TOWN_STATE, 17
+	setvar VAR_GOLDENROD_CITY_STATE, 10
+	return
+
+StoryJump_Johto_After80: @ after "Radio Tower: freed"
+	clearflag FLAG_HIDE_GOLDENROD_NPCS
+	setvar VAR_GOLDENROD_CITY_STATE, 11
+	return
+
+StoryJump_Johto_After81: @ after "Ice Path: Kimono Girl"
+	setflag FLAG_HIDE_ICE_PATH_KIMONO
+	setvar VAR_ICE_PATH_STATE, 1
+	return
+
+StoryJump_Johto_Before82: @ before "Blackthorn Gym: Clair"
+	settrainerflag TRAINER_CODY
+	settrainerflag TRAINER_FRAN
+	settrainerflag TRAINER_GS_PAUL
+	settrainerflag TRAINER_LOLA
+	settrainerflag TRAINER_MIKE
+	setvar VAR_BLACKTHORN_GYM_STATE, 4
+	return
+
+StoryJump_Johto_After82: @ after "Blackthorn Gym: Clair"
+	settrainerflag TRAINER_CLAIR_1
+	setvar VAR_BLACKTHORN_CITY_STATE, 2
+	return
+
+StoryJump_Johto_After83: @ after "Dragon's Den: the quiz"
+	setflag FLAG_HIDE_DRAGONS_DEN_SHRINE_CLAIR
+	setflag FLAG_BADGE08_GET
+	setflag FLAG_DEFEATED_BLACKTHORN_GYM
+	addvar VAR_NUM_BADGES, 1
+	clearflag FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR
+	setvar VAR_BLACKTHORN_CITY_STATE, 3
+	return
+
+StoryJump_Johto_After84: @ after "Dragon's Den: Clair"
+	additem ITEM_TM_DRAGON_CLAW
+	setflag FLAG_HIDE_DRAGONS_DEN_CAVERN_CLAIR
+	setvar VAR_BLACKTHORN_CITY_STATE, 4
+	return
+
+StoryJump_Johto_After85: @ after "Blackthorn: Elm calls"
+	setvar VAR_BLACKTHORN_CITY_STATE, 5
+	setvar VAR_NEWBARKTOWN_LABSTATE, 7
+	return
+
+StoryJump_Johto_After86: @ after "Elm: the Master Ball"
+	additem ITEM_MASTER_BALL
+	setvar VAR_NEWBARKTOWN_LABSTATE, 8
+	setvar VAR_ECRUTEAK_CITY_THEATER, 4
+	setflag FLAG_HIDE_ECRUTEAK_SILVER
+	setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_NPCS
+	clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_KIMONOS
+	return
+
+StoryJump_Johto_After87: @ after "Ecruteak: the rival"
+	setflag FLAG_HIDE_ECRUTEAK_SILVER
+	setvar VAR_ECRUTEAK_CITY_THEATER, 5
+	return
+
+StoryJump_Johto_After88: @ after "Route 39: a shadow"
+	setflag FLAG_HIDE_ROUTE39_SHADOW
+	setvar VAR_LUGIA_OR_HOOH, 2
+	return
+
+StoryJump_Johto_After89: @ after "Theater: Kimono Girls"
+	settrainerflag TRAINER_ZUKI
+	settrainerflag TRAINER_NAOKO
+	settrainerflag TRAINER_MIKI
+	settrainerflag TRAINER_SAYO
+	settrainerflag TRAINER_KUNI
+	additem ITEM_CLEAR_BELL
+	clearflag FLAG_HIDE_TINTOWER_GUARD
+	clearflag FLAG_HIDE_TIN_TOWER_KIMONO_GIRLS
+	setvar VAR_COMPLETED_HO_OH, 2
+	setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_ZUKI
+	setflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_KIMONOS
+	setvar VAR_NEWBARKTOWN_LABSTATE, 9
+	setvar VAR_ECRUTEAK_CITY_THEATER, 7
+	return
+
+StoryJump_Johto_After90: @ after "Tin Tower: Ho-Oh"
+	setflag FLAG_HIDE_HO_OH
+	setflag FLAG_CAUGHT_HO_OH
+	setvar VAR_COMPLETED_HO_OH, 3
+	setflag FLAG_HIDE_TIN_TOWER_KIMONO_GIRLS
+	clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_KIMONOS
+	clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_ZUKI
+	clearflag FLAG_HIDE_ECRUTEAK_CITY_THEATER_NPCS
+	return
+
+StoryJump_Johto_After91: @ after "Route 27: Kanto ahead"
+	setflag FLAG_VISITED_KANTO
+	setflag FLAG_HIDE_VICTORY_ROAD_SILVER
+	setflag FLAG_HIDE_INDIGO_PLATEAU_SILVER
+	setflag FLAG_HIDE_INDIGO_PLATEAU_MARY_OAK
+	clearflag FLAG_INDIGOJUNCTION_HIDE_SILVER_GUARD
+	clearflag FLAG_INDIGOJUNCTION_HIDE_KANTO_GUARD
+	setvar VAR_ROUTE27_STATE, 1
+	return
+
+StoryJump_Johto_After92: @ after "League gate: the guard"
+	setvar VAR_ROUTE27_STATE, 2
+	return
+
+StoryJump_Johto_After93: @ after "Victory Road: rival"
+	settrainerflag TRAINER_RIVAL_TOTODILE_5
+	setvar VAR_ROUTE27_STATE, 3
+	return
+
+StoryJump_Johto_After94: @ after "League: Will"
+	setflag FLAG_VISITED_INDIGO_PLATEAU
+	settrainerflag TRAINER_WILL_1
+	setvar VAR_LEAGUE_STATE, 2
+	return
+
+StoryJump_Johto_After95: @ after "League: Koga"
+	settrainerflag TRAINER_KOGA_1
+	setvar VAR_LEAGUE_STATE, 3
+	return
+
+StoryJump_Johto_After96: @ after "League: Bruno"
+	settrainerflag TRAINER_BRUNO_1
+	setvar VAR_LEAGUE_STATE, 4
+	return
+
+StoryJump_Johto_After97: @ after "League: Karen"
+	settrainerflag TRAINER_GS_KAREN_1
+	setvar VAR_LEAGUE_STATE, 5
+	return
+
+StoryJump_Johto_After98: @ after "League: Lance"
+	settrainerflag TRAINER_LANCE_1
+	setvar VAR_LEAGUE_STATE, 6
+	return
+
+StoryJump_Johto_After99: @ after "Hall of Fame"
+	setvar VAR_LEAGUE_STATE, 1
+	return
+
+StoryJump_Johto_After100: @ after "New Bark: Elm calls"
+	setflag FLAG_IS_CHAMPION
+	setflag FLAG_IS_KANTO_CHAMPION
+	setflag FLAG_REGION_CLEARED_JOHTO
+	setrespawn HEAL_LOCATION_GS_NEW_BARK_TOWN
+	setvar VAR_NEWBARK_TOWN_STATE, 7
+	setvar VAR_NEWBARKTOWN_LABSTATE, 10
+	setvar VAR_SSAQUA_STATE, 0
+	return
+
+StoryJump_Johto_After101: @ after "Elm: the S.S. Ticket"
+	additem ITEM_SS_TICKET
+	clearflag FLAG_HIDE_SSAQUA_1F_GRANDPA
+	setvar VAR_NEWBARKTOWN_LABSTATE, 11
+	clearflag FLAG_HIDE_OLIVINE_PORT_OAK
+	return
+
+StoryJump_Johto_After102: @ after "Olivine port: Oak"
+	setflag FLAG_SYS_NATIONAL_DEX
+	setflag FLAG_HIDE_OLIVINE_PORT_OAK
+	return
+
+StoryJump_Johto_After103: @ after "Olivine port: sailing"
+	setrespawn HEAL_LOCATION_GS_OLIVINE_CITY
+	setvar VAR_SSAQUA_STATE, 1
+	clearflag FLAG_HIDE_SSAQUA_1F_GRANDPA
+	setflag FLAG_HIDE_SSAQUA_ROOM_SSE_GRANDDAUGHTER
+	clearflag FLAG_HIDE_SSAQUA_SAILOR
+	clearflag FLAG_HIDE_SSAQUA_CAPTAINS_ROOM_GRANDDAUGHTER
+	return
+
+StoryJump_Johto_After104: @ after "S.S. Aqua: grandpa"
+	setflag FLAG_HIDE_SSAQUA_1F_GRANDPA
+	setvar VAR_SSAQUA_STATE, 2
+	return
+
+StoryJump_Johto_After105: @ after "S.S. Aqua: Stanly"
+	settrainerflag TRAINER_STANLY
+	setvar VAR_SSAQUA_STATE, 3
+	return
+
+StoryJump_Johto_After106: @ after "S.S. Aqua: the girl"
+	setflag FLAG_HIDE_SSAQUA_CAPTAINS_ROOM_GRANDDAUGHTER
+	setvar VAR_SSAQUA_STATE, 4
+	clearflag FLAG_HIDE_SSAQUA_ROOM_SSE_GRANDDAUGHTER
+	return
+
+StoryJump_Johto_After107: @ after "S.S. Aqua: reunion"
+	additem ITEM_METAL_COAT
+	setvar VAR_SSAQUA_STATE, 5
+	return
+
+StoryJump_Johto_After108: @ after "S.S. Aqua: Vermilion"
+	setvar VAR_SSAQUA_STATE, 6
+	setflag FLAG_HIDE_COPYCAT_CLEFAIRY_DOLL
+	setflag FLAG_HIDE_CERULEAN_GYM_TRAINERS
+	setflag FLAG_HIDE_CERULEAN_CAPE_ROCKET
+	setflag FLAG_HIDE_CERULEAN_GYM_ROCKET
+	setflag FLAG_HIDDEN_ITEM_MACHINE_PART
+	setflag FLAG_HIDE_ROUTE25_MISTY
+	setflag FLAG_HIDE_ROUTE25_EUSINE
+	setflag FLAG_HIDE_ROUTE25_SUICUNE
+	setflag FLAG_HIDE_CELADON_EUSINE
+	setflag FLAG_HIDE_SEAFOAM_GYMGUY
+	setflag FLAG_HIDE_VIRIDIAN_BLUE
+	setflag FLAG_HIDE_ROUTE14_EUSINE
+	setflag FLAG_HIDE_ROUTE14_SUICUNE
+	clearflag FLAG_HIDE_VERMILION_SNORLAX
+	clearflag FLAG_HIDE_POWER_PLANT_ENGINEER
+	clearflag FLAG_GS_HIDE_ZAPDOS
+	clearflag FLAG_GS_HIDE_ARTICUNO
+	clearflag FLAG_GS_HIDE_MOLTRES
+	clearflag FLAG_HIDE_CINNABAR_BLUE
+	clearflag FLAG_HIDE_MTMOON_SILVER
+	clearflag FLAG_HIDE_CERULEANCAVE_GUARD
+	clearflag FLAG_HIDE_MTSILVER_RED
+	clearflag FLAG_HIDE_SEAFOAM_BLAINE
+	setvar VAR_KANTO_ROCKET_STORY_STATE, 0
+	setvar VAR_NUM_BADGES, 8
+	setvar VAR_VERMILION_CITY_STATE, 1
+	setvar VAR_CINNABAR_ISLAND_STATE, 0
+	setvar VAR_MT_SILVER_STATE, 0
+	setvar VAR_PALLETTOWN_LABSTATE, 0
+	setflag FLAG_HIDE_DOJO_FALKNER
+	setflag FLAG_HIDE_DOJO_BUGSY
+	setflag FLAG_HIDE_DOJO_WHITNEY
+	setflag FLAG_HIDE_DOJO_MORTY
+	setflag FLAG_HIDE_DOJO_CHUCK
+	setflag FLAG_HIDE_DOJO_JASMINE
+	setflag FLAG_HIDE_DOJO_PRYCE
+	setflag FLAG_HIDE_DOJO_CLAIR
+	setflag FLAG_HIDE_DOJO_BROCK
+	setflag FLAG_HIDE_DOJO_MISTY
+	setflag FLAG_HIDE_DOJO_SURGE
+	setflag FLAG_HIDE_DOJO_ERIKA
+	setflag FLAG_HIDE_DOJO_JANINE
+	setflag FLAG_HIDE_DOJO_SABRINA
+	setflag FLAG_HIDE_DOJO_BLAINE
+	setflag FLAG_HIDE_DOJO_BLUE
+	setvar VAR_SSAQUA_STATE, 7
+	return
+
+StoryJump_Johto_Before109: @ before "Vermilion Gym: Surge"
+	settrainerflag TRAINER_GREGORY
+	settrainerflag TRAINER_GS_VINCENT
+	settrainerflag TRAINER_HORTON
+	return
+
+StoryJump_Johto_After109: @ after "Vermilion Gym: Surge"
+	settrainerflag TRAINER_LTSURGE
+	setflag FLAG_BADGE11_GET
+	setflag FLAG_DEFEATED_VERMILION_GYM
+	addvar VAR_NUM_BADGES, 1
+	additem ITEM_TM_THUNDERBOLT
+	clearflag FLAG_HIDE_PLANT_SURGE
+	return
+
+StoryJump_Johto_After110: @ after "Power Plant: manager"
+	setvar VAR_KANTO_ROCKET_STORY_STATE, 1
+	return
+
+StoryJump_Johto_After111: @ after "Power Plant: the cop"
+	setvar VAR_KANTO_ROCKET_STORY_STATE, 2
+	clearflag FLAG_HIDE_CERULEAN_GYM_ROCKET
+	return
+
+StoryJump_Johto_After112: @ after "Cerulean Gym: a Rocket"
+	setflag FLAG_HIDE_CERULEAN_GYM_ROCKET
+	clearflag FLAG_HIDE_CERULEAN_CAPE_ROCKET
+	setvar VAR_KANTO_ROCKET_STORY_STATE, 3
+	return
+
+StoryJump_Johto_After113: @ after "Route 24: the Rocket"
+	setvar VAR_KANTO_ROCKET_STORY_STATE, 4
+	return
+
+StoryJump_Johto_After114: @ after "Route 24: the battle"
+	settrainerflag TRAINER_GRUNT_31
+	setflag FLAG_HIDE_CERULEAN_CAPE_ROCKET
+	setvar VAR_KANTO_ROCKET_STORY_STATE, 5
+	clearflag FLAG_HIDDEN_ITEM_MACHINE_PART
+	return
+
+StoryJump_Johto_After115: @ after "Cerulean Gym: the part"
+	additem ITEM_MACHINE_PART
+	setvar VAR_KANTO_ROCKET_STORY_STATE, 6
+	setflag FLAG_HIDDEN_ITEM_MACHINE_PART
+	return
+
+StoryJump_Johto_After116: @ after "Power Plant: the part"
+	removeitem ITEM_MACHINE_PART
+	additem ITEM_TM_THUNDER
+	setvar VAR_KANTO_ROCKET_STORY_STATE, 7
+	clearflag FLAG_HIDE_ROUTE25_MISTY
+	setvar VAR_CERULEAN_CITY_STATE, 2
+	setflag FLAG_HIDE_POWER_PLANT_ENGINEER
+	setflag FLAG_RETURNED_MACHINE_PART
+	return
+
+StoryJump_Johto_After117: @ after "Route 25: Misty"
+	setflag FLAG_HIDE_ROUTE25_MISTY
+	clearflag FLAG_HIDE_CERULEAN_GYM_TRAINERS
+	setflag FLAG_HIDE_CERULEAN_GYM_POKEMON
+	setvar VAR_CERULEAN_CITY_STATE, 3
+	return
+
+StoryJump_Johto_Before118: @ before "Cerulean Gym: Misty"
+	settrainerflag TRAINER_BRIANA
+	settrainerflag TRAINER_DIANA
+	settrainerflag TRAINER_GS_PARKER
+	return
+
+StoryJump_Johto_After118: @ after "Cerulean Gym: Misty"
+	settrainerflag TRAINER_MISTY
+	setflag FLAG_BADGE10_GET
+	setflag FLAG_DEFEATED_CERULEAN_GYM
+	addvar VAR_NUM_BADGES, 1
+	additem ITEM_TM_WATER_PULSE
+	clearflag FLAG_HIDE_CAPE_MISTY
+	setvar VAR_SUICUNE_ENCOUNTERS, 6
+	clearflag FLAG_HIDE_ROUTE25_SUICUNE
+	return
+
+StoryJump_Johto_Before119: @ before "Celadon Gym: Erika"
+	settrainerflag TRAINER_GS_MICHELLE
+	settrainerflag TRAINER_GS_TANYA
+	settrainerflag TRAINER_JULIA
+	return
+
+StoryJump_Johto_After119: @ after "Celadon Gym: Erika"
+	settrainerflag TRAINER_ERIKA
+	additem ITEM_TM_GIGA_DRAIN
+	setflag FLAG_BADGE12_GET
+	setflag FLAG_DEFEATED_CELADON_GYM
+	addvar VAR_NUM_BADGES, 1
+	clearflag FLAG_HIDE_FOUNTAIN_ERIKA
+	return
+
+StoryJump_Johto_Before120: @ before "Saffron Gym: Sabrina"
+	settrainerflag TRAINER_DORIS
+	settrainerflag TRAINER_GS_FRANKLIN
+	settrainerflag TRAINER_GS_JARED
+	settrainerflag TRAINER_REBECCA
+	return
+
+StoryJump_Johto_After120: @ after "Saffron Gym: Sabrina"
+	settrainerflag TRAINER_SABRINA
+	setflag FLAG_BADGE13_GET
+	setflag FLAG_DEFEATED_SAFFRON_GYM
+	addvar VAR_NUM_BADGES, 1
+	clearflag FLAG_HIDE_OLIVINE_SABRINA
+	return
+
+StoryJump_Johto_Before121: @ before "Fuchsia Gym: Janine"
+	settrainerflag TRAINER_CINDY
+	settrainerflag TRAINER_GS_ALICE
+	settrainerflag TRAINER_GS_BARRY
+	settrainerflag TRAINER_GS_LINDA
+	return
+
+StoryJump_Johto_After121: @ after "Fuchsia Gym: Janine"
+	settrainerflag TRAINER_JANINE
+	additem ITEM_TM_TOXIC
+	setflag FLAG_BADGE14_GET
+	setflag FLAG_DEFEATED_FUCHSIA_GYM
+	addvar VAR_NUM_BADGES, 1
+	clearflag FLAG_HIDE_ROUTE22_JANINE
+	return
+
+StoryJump_Johto_Before122: @ before "Pewter Gym: Brock"
+	settrainerflag TRAINER_JERRY
+	return
+
+StoryJump_Johto_After122: @ after "Pewter Gym: Brock"
+	settrainerflag TRAINER_BROCK
+	additem ITEM_TM_EARTHQUAKE
+	setflag FLAG_BADGE09_GET
+	setflag FLAG_DEFEATED_PEWTER_GYM
+	addvar VAR_NUM_BADGES, 1
+	clearflag FLAG_HIDE_DIGLETT_BROCK
+	return
+
+StoryJump_Johto_After123: @ after "Seafoam Gym: Blaine"
+	settrainerflag TRAINER_BLAINE
+	additem ITEM_TM_OVERHEAT
+	setflag FLAG_BADGE15_GET
+	setflag FLAG_DEFEATED_CINNABAR_ISLAND_GYM
+	addvar VAR_NUM_BADGES, 1
+	clearflag FLAG_HIDE_SEAFOAM_GYMGUY
+	return
+
+StoryJump_Johto_Before124: @ before "Viridian Gym: Blue"
+	clearflag FLAG_HIDE_VIRIDIAN_BLUE
+	return
+
+StoryJump_Johto_After124: @ after "Viridian Gym: Blue"
+	settrainerflag TRAINER_BLUE
+	additem ITEM_TM_BULK_UP
+	setflag FLAG_BADGE16_GET
+	setflag FLAG_DEFEATED_VIRIDIAN_GYM
+	addvar VAR_NUM_BADGES, 1
+	setflag FLAG_HIDE_LEAGUE_BLACKBELT
+	setflag FLAG_HIDE_CERULEANCAVE_GUARD
+	setflag FLAG_HIDE_SEAFOAM_BLAINE
+	clearflag FLAG_HIDE_CINNABAR_BLAINE
+	return
+
+StoryJump_Johto_After125: @ after "Oak: sixteen badges"
+	setflag FLAG_SYS_NATIONAL_DEX
+	setflag FLAG_INDIGOJUNCTION_HIDE_SILVER_GUARD
+	setvar VAR_PALLETTOWN_LABSTATE, 2
+	return
+
+StoryJump_Johto_After126: @ after "Mt. Silver: Red"
+	settrainerflag TRAINER_RED_2
+	setflag FLAG_DEFEATED_RED
 	return
 
 StoryJump_Johto_Scene01:: @ Bedroom: the clock
@@ -1101,7 +2002,7 @@ StoryJump_Johto_Scene29:: @ Ilex: HM Cut
 	call StoryJump_Johto_After28
 	call StoryJump_Johto_Team05
 	special StoryJump_End
-	warp MAP_GS_ILEX_FOREST, 26, 45
+	warp MAP_GS_ILEX_FOREST, 27, 44
 	waitstate
 	end
 
@@ -1279,7 +2180,7 @@ StoryJump_Johto_Scene33:: @ Radio Tower: the quiz
 	call StoryJump_Johto_After32
 	call StoryJump_Johto_Team06
 	special StoryJump_End
-	warp MAP_GS_GOLDENROD_CITY_RADIO_TOWER_1F, 14, 9
+	warp MAP_GS_GOLDENROD_CITY_RADIO_TOWER_1F, 14, 8
 	waitstate
 	end
 
@@ -1478,5 +2379,9373 @@ StoryJump_Johto_Scene37:: @ Flower Shop: bottle
 	call StoryJump_Johto_Team07
 	special StoryJump_End
 	warp MAP_GS_GOLDENROD_CITY_FLOWER_SHOP, 2, 5
+	waitstate
+	end
+
+StoryJump_Johto_Scene38:: @ Route 36: Sudowoodo
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_Team07
+	special StoryJump_End
+	warp MAP_GS_ROUTE36, 39, 20
+	waitstate
+	end
+
+StoryJump_Johto_Scene39:: @ Ecruteak: arriving
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_Team07
+	special StoryJump_End
+	warp MAP_GS_ROUTE37, 17, 12
+	waitstate
+	end
+
+StoryJump_Johto_Scene40:: @ Burned Tower: Eusine
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_Team08
+	special StoryJump_End
+	warp MAP_GS_BURNED_TOWER_1F, 15, 21
+	waitstate
+	end
+
+StoryJump_Johto_Scene41:: @ Burned Tower: rival
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_Team08
+	special StoryJump_End
+	warp MAP_GS_BURNED_TOWER_1F, 15, 13
+	waitstate
+	end
+
+StoryJump_Johto_Scene42:: @ Burned Tower: beasts
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_Team08
+	special StoryJump_End
+	warp MAP_GS_BURNED_TOWER_B1F, 16, 13
+	waitstate
+	end
+
+StoryJump_Johto_Scene43:: @ Ecruteak Gym: Morty
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_Team08
+	special StoryJump_End
+	warp MAP_GS_ECRUTEAK_CITY_GYM, 4, 5
+	waitstate
+	end
+
+StoryJump_Johto_Scene44:: @ Theater: a Rocket
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_Team08
+	special StoryJump_End
+	warp MAP_GS_ECRUTEAK_CITY_THEATER, 10, 17
+	waitstate
+	end
+
+StoryJump_Johto_Scene45:: @ Theater: the Rocket
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_Team08
+	special StoryJump_End
+	warp MAP_GS_ECRUTEAK_CITY_THEATER, 10, 6
+	waitstate
+	end
+
+StoryJump_Johto_Scene46:: @ Theater: HM Surf
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_Team08
+	special StoryJump_End
+	warp MAP_GS_ECRUTEAK_CITY_THEATER, 10, 16
+	waitstate
+	end
+
+StoryJump_Johto_Scene47:: @ Olivine: arriving
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_ROUTE39, 25, 52
+	waitstate
+	end
+
+StoryJump_Johto_Scene48:: @ Olivine: the rival
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_OLIVINE_CITY, 16, 29
+	waitstate
+	end
+
+StoryJump_Johto_Scene49:: @ Lighthouse: Jasmine
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_OLIVINE_CITY_LIGHTHOUSE, 14, 0, 0
+	waitstate
+	end
+
+StoryJump_Johto_Scene50:: @ Cianwood: Suicune
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_CIANWOOD_CITY, 18, 23
+	waitstate
+	end
+
+StoryJump_Johto_Scene51:: @ Cianwood Gym: Chuck
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_CIANWOOD_GYM, 10, 3
+	waitstate
+	end
+
+StoryJump_Johto_Scene52:: @ Cianwood: HM Fly
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_CIANWOOD_CITY, 15, 45
+	waitstate
+	end
+
+StoryJump_Johto_Scene53:: @ Pharmacy: the potion
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_CIANWOOD_SHOP, 8, 9
+	waitstate
+	end
+
+StoryJump_Johto_Scene54:: @ Lighthouse: medicine
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_OLIVINE_CITY_LIGHTHOUSE, 14, 0, 0
+	waitstate
+	end
+
+StoryJump_Johto_Scene55:: @ Olivine Gym: way in
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_OLIVINE_CITY_GYM, 8, 15
+	waitstate
+	end
+
+StoryJump_Johto_Scene56:: @ Olivine Gym: further
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_OLIVINE_CITY_GYM, 8, 11
+	waitstate
+	end
+
+StoryJump_Johto_Scene57:: @ Olivine Gym: Jasmine
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_Team09
+	special StoryJump_End
+	warp MAP_GS_OLIVINE_CITY_GYM, 8, 5
+	waitstate
+	end
+
+StoryJump_Johto_Scene58:: @ Mahogany: arriving
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_ROUTE42, 74, 7
+	waitstate
+	end
+
+StoryJump_Johto_Scene59:: @ Lake: red Gyarados
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_LAKE_OF_RAGE, 31, 35
+	waitstate
+	end
+
+StoryJump_Johto_Scene60:: @ Lake: Lance
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_LAKE_OF_RAGE, 30, 38
+	waitstate
+	end
+
+StoryJump_Johto_Scene61:: @ Mahogany shop: raid
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_MAHOGANY_TOWN_SHOP, 5, 9
+	waitstate
+	end
+
+StoryJump_Johto_Scene62:: @ Hideout: Lance
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_ROCKET_HIDEOUT_B2F, 9, 25
+	waitstate
+	end
+
+StoryJump_Johto_Scene63:: @ Hideout: password
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_ROCKET_HIDEOUT_B3F, 3, 3
+	waitstate
+	end
+
+StoryJump_Johto_Scene64:: @ Hideout: the rival
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_ROCKET_HIDEOUT_B3F, 7, 13
+	waitstate
+	end
+
+StoryJump_Johto_Scene65:: @ Hideout: Giovanni
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_ROCKET_HIDEOUT_B3F, 10, 4
+	waitstate
+	end
+
+StoryJump_Johto_Scene66:: @ Hideout: Murkrow 1
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_ROCKET_HIDEOUT_B2F, 6, 3
+	waitstate
+	end
+
+StoryJump_Johto_Scene67:: @ Hideout: Murkrow 2
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_ROCKET_HIDEOUT_B3F, 26, 3
+	waitstate
+	end
+
+StoryJump_Johto_Scene68:: @ Hideout: Murkrow 3
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_ROCKET_HIDEOUT_B2F, 14, 25
+	waitstate
+	end
+
+StoryJump_Johto_Scene69:: @ Hideout: Ariana
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_ROCKET_HIDEOUT_B2F, 15, 17
+	waitstate
+	end
+
+StoryJump_Johto_Scene70:: @ Hideout: Electrode
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_ROCKET_HIDEOUT_B2F, 13, 17
+	waitstate
+	end
+
+StoryJump_Johto_Scene71:: @ Mahogany Gym: Pryce
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_MAHOGANY_TOWN_GYM, 12, 5
+	waitstate
+	end
+
+StoryJump_Johto_Scene72:: @ Mahogany: the radio
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_Team10
+	special StoryJump_End
+	warp MAP_GS_MAHOGANYTOWN, 10, 20
+	waitstate
+	end
+
+StoryJump_Johto_Scene73:: @ Radio Tower: director
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_Team11
+	special StoryJump_End
+	warp MAP_GS_GOLDENROD_CITY_RADIO_TOWER_5F, 11, 10
+	waitstate
+	end
+
+StoryJump_Johto_Scene74:: @ Underground: Kimono
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_Team11
+	special StoryJump_End
+	warp MAP_GS_GOLDENROD_CITY_UNDERGROUND_TUNNEL, 9, 11
+	waitstate
+	end
+
+StoryJump_Johto_Scene75:: @ Underground: rival
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_Team11
+	special StoryJump_End
+	warp MAP_GS_GOLDENROD_CITY_UNDERGROUND_SWITCHES, 27, 5
+	waitstate
+	end
+
+StoryJump_Johto_Scene76:: @ Underground: director
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_Team11
+	special StoryJump_End
+	warp MAP_GS_GOLDENROD_CITY_UNDERGROUND_STORAGE, 13, 9
+	waitstate
+	end
+
+StoryJump_Johto_Scene77:: @ Radio Tower: Proton
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_Team11
+	special StoryJump_End
+	warp MAP_GS_GOLDENROD_CITY_RADIO_TOWER_4F, 28, 8
+	waitstate
+	end
+
+StoryJump_Johto_Scene78:: @ Radio Tower: Ariana
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_Team11
+	special StoryJump_End
+	warp MAP_GS_GOLDENROD_CITY_RADIO_TOWER_5F, 28, 11
+	waitstate
+	end
+
+StoryJump_Johto_Scene79:: @ Radio Tower: Archer
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_Team11
+	special StoryJump_End
+	warp MAP_GS_GOLDENROD_CITY_RADIO_TOWER_5F, 25, 13
+	waitstate
+	end
+
+StoryJump_Johto_Scene80:: @ Radio Tower: freed
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_Team11
+	special StoryJump_End
+	warp MAP_GS_GOLDENROD_CITY_RADIO_TOWER_4F, 28, 6
+	waitstate
+	end
+
+StoryJump_Johto_Scene81:: @ Ice Path: Kimono Girl
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_Team11
+	special StoryJump_End
+	warp MAP_GS_ICE_PATH_1F, 49, 26
+	waitstate
+	end
+
+StoryJump_Johto_Scene82:: @ Blackthorn Gym: Clair
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_BLACKTHORN_CITY_GYM, 20, 6
+	waitstate
+	end
+
+StoryJump_Johto_Scene83:: @ Dragon's Den: the quiz
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_DRAGONS_DEN_SHRINE, 6, 16
+	waitstate
+	end
+
+StoryJump_Johto_Scene84:: @ Dragon's Den: Clair
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_DRAGONS_DEN_CAVERN, 31, 15
+	waitstate
+	end
+
+StoryJump_Johto_Scene85:: @ Blackthorn: Elm calls
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_BLACKTHORN_CITY, 26, 13
+	waitstate
+	end
+
+StoryJump_Johto_Scene86:: @ Elm: the Master Ball
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_NEW_BARK_TOWN_LAB, 6, 4
+	waitstate
+	end
+
+StoryJump_Johto_Scene87:: @ Ecruteak: the rival
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_ECRUTEAK_CITY, 39, 42
+	waitstate
+	end
+
+StoryJump_Johto_Scene88:: @ Route 39: a shadow
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_ROUTE39, 34, 21
+	waitstate
+	end
+
+StoryJump_Johto_Scene89:: @ Theater: Kimono Girls
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_ECRUTEAK_CITY_THEATER, 10, 17
+	waitstate
+	end
+
+StoryJump_Johto_Scene90:: @ Tin Tower: Ho-Oh
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_TIN_TOWER_ROOF_DAY, 10, 14
+	waitstate
+	end
+
+StoryJump_Johto_Scene91:: @ Route 27: Kanto ahead
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_ROUTE27, 26, 24
+	waitstate
+	end
+
+StoryJump_Johto_Scene92:: @ League gate: the guard
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_RECEPTION_GATE, 11, 15
+	waitstate
+	end
+
+StoryJump_Johto_Scene93:: @ Victory Road: rival
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_VICTORY_ROAD_KANTO_1F, 28, 8
+	waitstate
+	end
+
+StoryJump_Johto_Scene94:: @ League: Will
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_POKEMON_LEAGUE_WILLS_ROOM, 0, 0, 0
+	waitstate
+	end
+
+StoryJump_Johto_Scene95:: @ League: Koga
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_POKEMON_LEAGUE_KOGAS_ROOM, 1, 0, 0
+	waitstate
+	end
+
+StoryJump_Johto_Scene96:: @ League: Bruno
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_POKEMON_LEAGUE_BRUNOS_ROOM, 0, 0, 0
+	waitstate
+	end
+
+StoryJump_Johto_Scene97:: @ League: Karen
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_POKEMON_LEAGUE_KARENS_ROOM, 0, 0, 0
+	waitstate
+	end
+
+StoryJump_Johto_Scene98:: @ League: Lance
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_POKEMON_LEAGUE_CHAMPIONS_ROOM, 0, 0, 0
+	waitstate
+	end
+
+StoryJump_Johto_Scene99:: @ Hall of Fame
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_Team12
+	special StoryJump_End
+	warp MAP_GS_POKEMON_LEAGUE_HALL_OF_FAME, 0, 0, 0
+	waitstate
+	end
+
+StoryJump_Johto_Scene100:: @ New Bark: Elm calls
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_NEW_BARK_TOWN, 11, 10
+	waitstate
+	end
+
+StoryJump_Johto_Scene101:: @ Elm: the S.S. Ticket
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_NEW_BARK_TOWN_LAB, 6, 4
+	waitstate
+	end
+
+StoryJump_Johto_Scene102:: @ Olivine port: Oak
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_OLIVINE_CITY_PORT_INSIDE, 8, 15
+	waitstate
+	end
+
+StoryJump_Johto_Scene103:: @ Olivine port: sailing
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_OLIVINE_CITY_PORT_INSIDE, 8, 16
+	waitstate
+	end
+
+StoryJump_Johto_Scene104:: @ S.S. Aqua: grandpa
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_SSAQUA_1F, 29, 7
+	waitstate
+	end
+
+StoryJump_Johto_Scene105:: @ S.S. Aqua: Stanly
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_SSAQUA_ROOM_NW, 2, 7
+	waitstate
+	end
+
+StoryJump_Johto_Scene106:: @ S.S. Aqua: the girl
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_SSAQUA_CAPTAINS_ROOM, 3, 2
+	waitstate
+	end
+
+StoryJump_Johto_Scene107:: @ S.S. Aqua: reunion
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_SSAQUA_ROOM_SSE, 3, 7
+	waitstate
+	end
+
+StoryJump_Johto_Scene108:: @ S.S. Aqua: Vermilion
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_SSAQUA_1F, 29, 3
+	waitstate
+	end
+
+StoryJump_Johto_Scene109:: @ Vermilion Gym: Surge
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_VERMILION_CITY_GYM, 5, 3
+	waitstate
+	end
+
+StoryJump_Johto_Scene110:: @ Power Plant: manager
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_ROUTE10_POWER_PLANT_BACK_ROOM, 11, 6
+	waitstate
+	end
+
+StoryJump_Johto_Scene111:: @ Power Plant: the cop
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_ROUTE10_POWER_PLANT_ENTRANCE, 6, 16
+	waitstate
+	end
+
+StoryJump_Johto_Scene112:: @ Cerulean Gym: a Rocket
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_CERULEAN_CITY_GYM, 7, 18
+	waitstate
+	end
+
+StoryJump_Johto_Scene113:: @ Route 24: the Rocket
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_ROUTE24, 11, 32
+	waitstate
+	end
+
+StoryJump_Johto_Scene114:: @ Route 24: the battle
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_ROUTE24, 12, 29
+	waitstate
+	end
+
+StoryJump_Johto_Scene115:: @ Cerulean Gym: the part
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_CERULEAN_CITY_GYM, 6, 13
+	waitstate
+	end
+
+StoryJump_Johto_Scene116:: @ Power Plant: the part
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_ROUTE10_POWER_PLANT_BACK_ROOM, 11, 6
+	waitstate
+	end
+
+StoryJump_Johto_Scene117:: @ Route 25: Misty
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_After116
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_ROUTE25, 65, 14
+	waitstate
+	end
+
+StoryJump_Johto_Scene118:: @ Cerulean Gym: Misty
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_After116
+	call StoryJump_Johto_After117
+	call StoryJump_Johto_Before118
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_CERULEAN_CITY_GYM, 7, 7
+	waitstate
+	end
+
+StoryJump_Johto_Scene119:: @ Celadon Gym: Erika
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_After116
+	call StoryJump_Johto_After117
+	call StoryJump_Johto_Before118
+	call StoryJump_Johto_After118
+	call StoryJump_Johto_Before119
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_CELADON_CITY_GYM, 6, 5
+	waitstate
+	end
+
+StoryJump_Johto_Scene120:: @ Saffron Gym: Sabrina
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_After116
+	call StoryJump_Johto_After117
+	call StoryJump_Johto_Before118
+	call StoryJump_Johto_After118
+	call StoryJump_Johto_Before119
+	call StoryJump_Johto_After119
+	call StoryJump_Johto_Before120
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_SAFFRON_CITY_GYM, 14, 12
+	waitstate
+	end
+
+StoryJump_Johto_Scene121:: @ Fuchsia Gym: Janine
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_After116
+	call StoryJump_Johto_After117
+	call StoryJump_Johto_Before118
+	call StoryJump_Johto_After118
+	call StoryJump_Johto_Before119
+	call StoryJump_Johto_After119
+	call StoryJump_Johto_Before120
+	call StoryJump_Johto_After120
+	call StoryJump_Johto_Before121
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_FUCHSIA_CITY_GYM, 2, 12
+	waitstate
+	end
+
+StoryJump_Johto_Scene122:: @ Pewter Gym: Brock
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_After116
+	call StoryJump_Johto_After117
+	call StoryJump_Johto_Before118
+	call StoryJump_Johto_After118
+	call StoryJump_Johto_Before119
+	call StoryJump_Johto_After119
+	call StoryJump_Johto_Before120
+	call StoryJump_Johto_After120
+	call StoryJump_Johto_Before121
+	call StoryJump_Johto_After121
+	call StoryJump_Johto_Before122
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_PEWTER_CITY_GYM, 6, 6
+	waitstate
+	end
+
+StoryJump_Johto_Scene123:: @ Seafoam Gym: Blaine
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_After116
+	call StoryJump_Johto_After117
+	call StoryJump_Johto_Before118
+	call StoryJump_Johto_After118
+	call StoryJump_Johto_Before119
+	call StoryJump_Johto_After119
+	call StoryJump_Johto_Before120
+	call StoryJump_Johto_After120
+	call StoryJump_Johto_Before121
+	call StoryJump_Johto_After121
+	call StoryJump_Johto_Before122
+	call StoryJump_Johto_After122
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_SEAFOAM_ISLANDS_GYM, 18, 11
+	waitstate
+	end
+
+StoryJump_Johto_Scene124:: @ Viridian Gym: Blue
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_After116
+	call StoryJump_Johto_After117
+	call StoryJump_Johto_Before118
+	call StoryJump_Johto_After118
+	call StoryJump_Johto_Before119
+	call StoryJump_Johto_After119
+	call StoryJump_Johto_Before120
+	call StoryJump_Johto_After120
+	call StoryJump_Johto_Before121
+	call StoryJump_Johto_After121
+	call StoryJump_Johto_Before122
+	call StoryJump_Johto_After122
+	call StoryJump_Johto_After123
+	call StoryJump_Johto_Before124
+	call StoryJump_Johto_Team13
+	special StoryJump_End
+	warp MAP_GS_VIRIDIAN_CITY_GYM, 5, 3
+	waitstate
+	end
+
+StoryJump_Johto_Scene125:: @ Oak: sixteen badges
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_After116
+	call StoryJump_Johto_After117
+	call StoryJump_Johto_Before118
+	call StoryJump_Johto_After118
+	call StoryJump_Johto_Before119
+	call StoryJump_Johto_After119
+	call StoryJump_Johto_Before120
+	call StoryJump_Johto_After120
+	call StoryJump_Johto_Before121
+	call StoryJump_Johto_After121
+	call StoryJump_Johto_Before122
+	call StoryJump_Johto_After122
+	call StoryJump_Johto_After123
+	call StoryJump_Johto_Before124
+	call StoryJump_Johto_After124
+	call StoryJump_Johto_Team14
+	special StoryJump_End
+	warp MAP_GS_PALLET_TOWN_LAB, 13, 12
+	waitstate
+	end
+
+StoryJump_Johto_Scene126:: @ Mt. Silver: Red
+	setvar VAR_0x8004, REGION_JOHTO
+	special StoryJump_Start
+	call StoryJump_Johto_After01
+	call StoryJump_Johto_After02
+	call StoryJump_Johto_After03
+	call StoryJump_Johto_After04
+	call StoryJump_Johto_After05
+	call StoryJump_Johto_After06
+	call StoryJump_Johto_After07
+	call StoryJump_Johto_After08
+	call StoryJump_Johto_After09
+	call StoryJump_Johto_After10
+	call StoryJump_Johto_After11
+	call StoryJump_Johto_After12
+	call StoryJump_Johto_After13
+	call StoryJump_Johto_Before14
+	call StoryJump_Johto_After14
+	call StoryJump_Johto_Before15
+	call StoryJump_Johto_After15
+	call StoryJump_Johto_Before16
+	call StoryJump_Johto_After16
+	call StoryJump_Johto_After17
+	call StoryJump_Johto_After18
+	call StoryJump_Johto_After19
+	call StoryJump_Johto_After20
+	call StoryJump_Johto_After21
+	call StoryJump_Johto_After22
+	call StoryJump_Johto_After23
+	call StoryJump_Johto_Before24
+	call StoryJump_Johto_After24
+	call StoryJump_Johto_After25
+	call StoryJump_Johto_Before26
+	call StoryJump_Johto_After26
+	call StoryJump_Johto_After27
+	call StoryJump_Johto_After28
+	call StoryJump_Johto_After29
+	call StoryJump_Johto_After30
+	call StoryJump_Johto_After31
+	call StoryJump_Johto_After32
+	call StoryJump_Johto_After33
+	call StoryJump_Johto_Before34
+	call StoryJump_Johto_After34
+	call StoryJump_Johto_After35
+	call StoryJump_Johto_After36
+	call StoryJump_Johto_After37
+	call StoryJump_Johto_After38
+	call StoryJump_Johto_After39
+	call StoryJump_Johto_After40
+	call StoryJump_Johto_Before41
+	call StoryJump_Johto_After41
+	call StoryJump_Johto_After42
+	call StoryJump_Johto_Before43
+	call StoryJump_Johto_After43
+	call StoryJump_Johto_After44
+	call StoryJump_Johto_After45
+	call StoryJump_Johto_After46
+	call StoryJump_Johto_After47
+	call StoryJump_Johto_After48
+	call StoryJump_Johto_Before49
+	call StoryJump_Johto_After49
+	call StoryJump_Johto_After50
+	call StoryJump_Johto_Before51
+	call StoryJump_Johto_After51
+	call StoryJump_Johto_After52
+	call StoryJump_Johto_After53
+	call StoryJump_Johto_After54
+	call StoryJump_Johto_After55
+	call StoryJump_Johto_After56
+	call StoryJump_Johto_After57
+	call StoryJump_Johto_After58
+	call StoryJump_Johto_After59
+	call StoryJump_Johto_After60
+	call StoryJump_Johto_After61
+	call StoryJump_Johto_Before62
+	call StoryJump_Johto_After62
+	call StoryJump_Johto_After63
+	call StoryJump_Johto_After64
+	call StoryJump_Johto_Before65
+	call StoryJump_Johto_After65
+	call StoryJump_Johto_Before66
+	call StoryJump_Johto_After66
+	call StoryJump_Johto_After67
+	call StoryJump_Johto_After68
+	call StoryJump_Johto_After69
+	call StoryJump_Johto_After70
+	call StoryJump_Johto_Before71
+	call StoryJump_Johto_After71
+	call StoryJump_Johto_After72
+	call StoryJump_Johto_Before73
+	call StoryJump_Johto_After73
+	call StoryJump_Johto_After74
+	call StoryJump_Johto_After75
+	call StoryJump_Johto_Before76
+	call StoryJump_Johto_After76
+	call StoryJump_Johto_Before77
+	call StoryJump_Johto_After77
+	call StoryJump_Johto_After78
+	call StoryJump_Johto_After79
+	call StoryJump_Johto_After80
+	call StoryJump_Johto_After81
+	call StoryJump_Johto_Before82
+	call StoryJump_Johto_After82
+	call StoryJump_Johto_After83
+	call StoryJump_Johto_After84
+	call StoryJump_Johto_After85
+	call StoryJump_Johto_After86
+	call StoryJump_Johto_After87
+	call StoryJump_Johto_After88
+	call StoryJump_Johto_After89
+	call StoryJump_Johto_After90
+	call StoryJump_Johto_After91
+	call StoryJump_Johto_After92
+	call StoryJump_Johto_After93
+	call StoryJump_Johto_After94
+	call StoryJump_Johto_After95
+	call StoryJump_Johto_After96
+	call StoryJump_Johto_After97
+	call StoryJump_Johto_After98
+	call StoryJump_Johto_After99
+	call StoryJump_Johto_After100
+	call StoryJump_Johto_After101
+	call StoryJump_Johto_After102
+	call StoryJump_Johto_After103
+	call StoryJump_Johto_After104
+	call StoryJump_Johto_After105
+	call StoryJump_Johto_After106
+	call StoryJump_Johto_After107
+	call StoryJump_Johto_After108
+	call StoryJump_Johto_Before109
+	call StoryJump_Johto_After109
+	call StoryJump_Johto_After110
+	call StoryJump_Johto_After111
+	call StoryJump_Johto_After112
+	call StoryJump_Johto_After113
+	call StoryJump_Johto_After114
+	call StoryJump_Johto_After115
+	call StoryJump_Johto_After116
+	call StoryJump_Johto_After117
+	call StoryJump_Johto_Before118
+	call StoryJump_Johto_After118
+	call StoryJump_Johto_Before119
+	call StoryJump_Johto_After119
+	call StoryJump_Johto_Before120
+	call StoryJump_Johto_After120
+	call StoryJump_Johto_Before121
+	call StoryJump_Johto_After121
+	call StoryJump_Johto_Before122
+	call StoryJump_Johto_After122
+	call StoryJump_Johto_After123
+	call StoryJump_Johto_Before124
+	call StoryJump_Johto_After124
+	call StoryJump_Johto_After125
+	call StoryJump_Johto_Team14
+	special StoryJump_End
+	warp MAP_GS_MT_SILVER_SUMMIT_DAY, 10, 8
 	waitstate
 	end

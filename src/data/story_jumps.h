@@ -38,6 +38,95 @@ extern const u8 StoryJump_Johto_Scene34[];
 extern const u8 StoryJump_Johto_Scene35[];
 extern const u8 StoryJump_Johto_Scene36[];
 extern const u8 StoryJump_Johto_Scene37[];
+extern const u8 StoryJump_Johto_Scene38[];
+extern const u8 StoryJump_Johto_Scene39[];
+extern const u8 StoryJump_Johto_Scene40[];
+extern const u8 StoryJump_Johto_Scene41[];
+extern const u8 StoryJump_Johto_Scene42[];
+extern const u8 StoryJump_Johto_Scene43[];
+extern const u8 StoryJump_Johto_Scene44[];
+extern const u8 StoryJump_Johto_Scene45[];
+extern const u8 StoryJump_Johto_Scene46[];
+extern const u8 StoryJump_Johto_Scene47[];
+extern const u8 StoryJump_Johto_Scene48[];
+extern const u8 StoryJump_Johto_Scene49[];
+extern const u8 StoryJump_Johto_Scene50[];
+extern const u8 StoryJump_Johto_Scene51[];
+extern const u8 StoryJump_Johto_Scene52[];
+extern const u8 StoryJump_Johto_Scene53[];
+extern const u8 StoryJump_Johto_Scene54[];
+extern const u8 StoryJump_Johto_Scene55[];
+extern const u8 StoryJump_Johto_Scene56[];
+extern const u8 StoryJump_Johto_Scene57[];
+extern const u8 StoryJump_Johto_Scene58[];
+extern const u8 StoryJump_Johto_Scene59[];
+extern const u8 StoryJump_Johto_Scene60[];
+extern const u8 StoryJump_Johto_Scene61[];
+extern const u8 StoryJump_Johto_Scene62[];
+extern const u8 StoryJump_Johto_Scene63[];
+extern const u8 StoryJump_Johto_Scene64[];
+extern const u8 StoryJump_Johto_Scene65[];
+extern const u8 StoryJump_Johto_Scene66[];
+extern const u8 StoryJump_Johto_Scene67[];
+extern const u8 StoryJump_Johto_Scene68[];
+extern const u8 StoryJump_Johto_Scene69[];
+extern const u8 StoryJump_Johto_Scene70[];
+extern const u8 StoryJump_Johto_Scene71[];
+extern const u8 StoryJump_Johto_Scene72[];
+extern const u8 StoryJump_Johto_Scene73[];
+extern const u8 StoryJump_Johto_Scene74[];
+extern const u8 StoryJump_Johto_Scene75[];
+extern const u8 StoryJump_Johto_Scene76[];
+extern const u8 StoryJump_Johto_Scene77[];
+extern const u8 StoryJump_Johto_Scene78[];
+extern const u8 StoryJump_Johto_Scene79[];
+extern const u8 StoryJump_Johto_Scene80[];
+extern const u8 StoryJump_Johto_Scene81[];
+extern const u8 StoryJump_Johto_Scene82[];
+extern const u8 StoryJump_Johto_Scene83[];
+extern const u8 StoryJump_Johto_Scene84[];
+extern const u8 StoryJump_Johto_Scene85[];
+extern const u8 StoryJump_Johto_Scene86[];
+extern const u8 StoryJump_Johto_Scene87[];
+extern const u8 StoryJump_Johto_Scene88[];
+extern const u8 StoryJump_Johto_Scene89[];
+extern const u8 StoryJump_Johto_Scene90[];
+extern const u8 StoryJump_Johto_Scene91[];
+extern const u8 StoryJump_Johto_Scene92[];
+extern const u8 StoryJump_Johto_Scene93[];
+extern const u8 StoryJump_Johto_Scene94[];
+extern const u8 StoryJump_Johto_Scene95[];
+extern const u8 StoryJump_Johto_Scene96[];
+extern const u8 StoryJump_Johto_Scene97[];
+extern const u8 StoryJump_Johto_Scene98[];
+extern const u8 StoryJump_Johto_Scene99[];
+extern const u8 StoryJump_Johto_Scene100[];
+extern const u8 StoryJump_Johto_Scene101[];
+extern const u8 StoryJump_Johto_Scene102[];
+extern const u8 StoryJump_Johto_Scene103[];
+extern const u8 StoryJump_Johto_Scene104[];
+extern const u8 StoryJump_Johto_Scene105[];
+extern const u8 StoryJump_Johto_Scene106[];
+extern const u8 StoryJump_Johto_Scene107[];
+extern const u8 StoryJump_Johto_Scene108[];
+extern const u8 StoryJump_Johto_Scene109[];
+extern const u8 StoryJump_Johto_Scene110[];
+extern const u8 StoryJump_Johto_Scene111[];
+extern const u8 StoryJump_Johto_Scene112[];
+extern const u8 StoryJump_Johto_Scene113[];
+extern const u8 StoryJump_Johto_Scene114[];
+extern const u8 StoryJump_Johto_Scene115[];
+extern const u8 StoryJump_Johto_Scene116[];
+extern const u8 StoryJump_Johto_Scene117[];
+extern const u8 StoryJump_Johto_Scene118[];
+extern const u8 StoryJump_Johto_Scene119[];
+extern const u8 StoryJump_Johto_Scene120[];
+extern const u8 StoryJump_Johto_Scene121[];
+extern const u8 StoryJump_Johto_Scene122[];
+extern const u8 StoryJump_Johto_Scene123[];
+extern const u8 StoryJump_Johto_Scene124[];
+extern const u8 StoryJump_Johto_Scene125[];
+extern const u8 StoryJump_Johto_Scene126[];
 
 static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter01[] =
 {
@@ -96,12 +185,143 @@ static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter04[] =
     { NULL }
 };
 
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter05[] =
+{
+    { COMPOUND_STRING("38 Route 36: Sudowoodo"), DebugAction_ExecuteScript, StoryJump_Johto_Scene38 },
+    { COMPOUND_STRING("39 Ecruteak: arriving"), DebugAction_ExecuteScript, StoryJump_Johto_Scene39 },
+    { COMPOUND_STRING("40 Burned Tower: Eusine"), DebugAction_ExecuteScript, StoryJump_Johto_Scene40 },
+    { COMPOUND_STRING("41 Burned Tower: rival"), DebugAction_ExecuteScript, StoryJump_Johto_Scene41 },
+    { COMPOUND_STRING("42 Burned Tower: beasts"), DebugAction_ExecuteScript, StoryJump_Johto_Scene42 },
+    { COMPOUND_STRING("43 Ecruteak Gym: Morty"), DebugAction_ExecuteScript, StoryJump_Johto_Scene43 },
+    { COMPOUND_STRING("44 Theater: a Rocket"), DebugAction_ExecuteScript, StoryJump_Johto_Scene44 },
+    { COMPOUND_STRING("45 Theater: the Rocket"), DebugAction_ExecuteScript, StoryJump_Johto_Scene45 },
+    { COMPOUND_STRING("46 Theater: HM Surf"), DebugAction_ExecuteScript, StoryJump_Johto_Scene46 },
+    { NULL }
+};
+
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter06[] =
+{
+    { COMPOUND_STRING("47 Olivine: arriving"), DebugAction_ExecuteScript, StoryJump_Johto_Scene47 },
+    { COMPOUND_STRING("48 Olivine: the rival"), DebugAction_ExecuteScript, StoryJump_Johto_Scene48 },
+    { COMPOUND_STRING("49 Lighthouse: Jasmine"), DebugAction_ExecuteScript, StoryJump_Johto_Scene49 },
+    { COMPOUND_STRING("50 Cianwood: Suicune"), DebugAction_ExecuteScript, StoryJump_Johto_Scene50 },
+    { COMPOUND_STRING("51 Cianwood Gym: Chuck"), DebugAction_ExecuteScript, StoryJump_Johto_Scene51 },
+    { COMPOUND_STRING("52 Cianwood: HM Fly"), DebugAction_ExecuteScript, StoryJump_Johto_Scene52 },
+    { COMPOUND_STRING("53 Pharmacy: the potion"), DebugAction_ExecuteScript, StoryJump_Johto_Scene53 },
+    { COMPOUND_STRING("54 Lighthouse: medicine"), DebugAction_ExecuteScript, StoryJump_Johto_Scene54 },
+    { COMPOUND_STRING("55 Olivine Gym: way in"), DebugAction_ExecuteScript, StoryJump_Johto_Scene55 },
+    { COMPOUND_STRING("56 Olivine Gym: further"), DebugAction_ExecuteScript, StoryJump_Johto_Scene56 },
+    { COMPOUND_STRING("57 Olivine Gym: Jasmine"), DebugAction_ExecuteScript, StoryJump_Johto_Scene57 },
+    { NULL }
+};
+
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter07[] =
+{
+    { COMPOUND_STRING("58 Mahogany: arriving"), DebugAction_ExecuteScript, StoryJump_Johto_Scene58 },
+    { COMPOUND_STRING("59 Lake: red Gyarados"), DebugAction_ExecuteScript, StoryJump_Johto_Scene59 },
+    { COMPOUND_STRING("60 Lake: Lance"), DebugAction_ExecuteScript, StoryJump_Johto_Scene60 },
+    { COMPOUND_STRING("61 Mahogany shop: raid"), DebugAction_ExecuteScript, StoryJump_Johto_Scene61 },
+    { COMPOUND_STRING("62 Hideout: Lance"), DebugAction_ExecuteScript, StoryJump_Johto_Scene62 },
+    { COMPOUND_STRING("63 Hideout: password"), DebugAction_ExecuteScript, StoryJump_Johto_Scene63 },
+    { COMPOUND_STRING("64 Hideout: the rival"), DebugAction_ExecuteScript, StoryJump_Johto_Scene64 },
+    { COMPOUND_STRING("65 Hideout: Giovanni"), DebugAction_ExecuteScript, StoryJump_Johto_Scene65 },
+    { COMPOUND_STRING("66 Hideout: Murkrow 1"), DebugAction_ExecuteScript, StoryJump_Johto_Scene66 },
+    { COMPOUND_STRING("67 Hideout: Murkrow 2"), DebugAction_ExecuteScript, StoryJump_Johto_Scene67 },
+    { COMPOUND_STRING("68 Hideout: Murkrow 3"), DebugAction_ExecuteScript, StoryJump_Johto_Scene68 },
+    { COMPOUND_STRING("69 Hideout: Ariana"), DebugAction_ExecuteScript, StoryJump_Johto_Scene69 },
+    { COMPOUND_STRING("70 Hideout: Electrode"), DebugAction_ExecuteScript, StoryJump_Johto_Scene70 },
+    { COMPOUND_STRING("71 Mahogany Gym: Pryce"), DebugAction_ExecuteScript, StoryJump_Johto_Scene71 },
+    { COMPOUND_STRING("72 Mahogany: the radio"), DebugAction_ExecuteScript, StoryJump_Johto_Scene72 },
+    { NULL }
+};
+
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter08[] =
+{
+    { COMPOUND_STRING("73 Radio Tower: director"), DebugAction_ExecuteScript, StoryJump_Johto_Scene73 },
+    { COMPOUND_STRING("74 Underground: Kimono"), DebugAction_ExecuteScript, StoryJump_Johto_Scene74 },
+    { COMPOUND_STRING("75 Underground: rival"), DebugAction_ExecuteScript, StoryJump_Johto_Scene75 },
+    { COMPOUND_STRING("76 Underground: director"), DebugAction_ExecuteScript, StoryJump_Johto_Scene76 },
+    { COMPOUND_STRING("77 Radio Tower: Proton"), DebugAction_ExecuteScript, StoryJump_Johto_Scene77 },
+    { COMPOUND_STRING("78 Radio Tower: Ariana"), DebugAction_ExecuteScript, StoryJump_Johto_Scene78 },
+    { COMPOUND_STRING("79 Radio Tower: Archer"), DebugAction_ExecuteScript, StoryJump_Johto_Scene79 },
+    { COMPOUND_STRING("80 Radio Tower: freed"), DebugAction_ExecuteScript, StoryJump_Johto_Scene80 },
+    { COMPOUND_STRING("81 Ice Path: Kimono Girl"), DebugAction_ExecuteScript, StoryJump_Johto_Scene81 },
+    { COMPOUND_STRING("82 Blackthorn Gym: Clair"), DebugAction_ExecuteScript, StoryJump_Johto_Scene82 },
+    { COMPOUND_STRING("83 Dragon's Den: the quiz"), DebugAction_ExecuteScript, StoryJump_Johto_Scene83 },
+    { COMPOUND_STRING("84 Dragon's Den: Clair"), DebugAction_ExecuteScript, StoryJump_Johto_Scene84 },
+    { COMPOUND_STRING("85 Blackthorn: Elm calls"), DebugAction_ExecuteScript, StoryJump_Johto_Scene85 },
+    { NULL }
+};
+
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter09[] =
+{
+    { COMPOUND_STRING("86 Elm: the Master Ball"), DebugAction_ExecuteScript, StoryJump_Johto_Scene86 },
+    { COMPOUND_STRING("87 Ecruteak: the rival"), DebugAction_ExecuteScript, StoryJump_Johto_Scene87 },
+    { COMPOUND_STRING("88 Route 39: a shadow"), DebugAction_ExecuteScript, StoryJump_Johto_Scene88 },
+    { COMPOUND_STRING("89 Theater: Kimono Girls"), DebugAction_ExecuteScript, StoryJump_Johto_Scene89 },
+    { COMPOUND_STRING("90 Tin Tower: Ho-Oh"), DebugAction_ExecuteScript, StoryJump_Johto_Scene90 },
+    { COMPOUND_STRING("91 Route 27: Kanto ahead"), DebugAction_ExecuteScript, StoryJump_Johto_Scene91 },
+    { COMPOUND_STRING("92 League gate: the guard"), DebugAction_ExecuteScript, StoryJump_Johto_Scene92 },
+    { COMPOUND_STRING("93 Victory Road: rival"), DebugAction_ExecuteScript, StoryJump_Johto_Scene93 },
+    { COMPOUND_STRING("94 League: Will"), DebugAction_ExecuteScript, StoryJump_Johto_Scene94 },
+    { COMPOUND_STRING("95 League: Koga"), DebugAction_ExecuteScript, StoryJump_Johto_Scene95 },
+    { COMPOUND_STRING("96 League: Bruno"), DebugAction_ExecuteScript, StoryJump_Johto_Scene96 },
+    { COMPOUND_STRING("97 League: Karen"), DebugAction_ExecuteScript, StoryJump_Johto_Scene97 },
+    { COMPOUND_STRING("98 League: Lance"), DebugAction_ExecuteScript, StoryJump_Johto_Scene98 },
+    { COMPOUND_STRING("99 Hall of Fame"), DebugAction_ExecuteScript, StoryJump_Johto_Scene99 },
+    { NULL }
+};
+
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter10[] =
+{
+    { COMPOUND_STRING("100 New Bark: Elm calls"), DebugAction_ExecuteScript, StoryJump_Johto_Scene100 },
+    { COMPOUND_STRING("101 Elm: the S.S. Ticket"), DebugAction_ExecuteScript, StoryJump_Johto_Scene101 },
+    { COMPOUND_STRING("102 Olivine port: Oak"), DebugAction_ExecuteScript, StoryJump_Johto_Scene102 },
+    { COMPOUND_STRING("103 Olivine port: sailing"), DebugAction_ExecuteScript, StoryJump_Johto_Scene103 },
+    { COMPOUND_STRING("104 S.S. Aqua: grandpa"), DebugAction_ExecuteScript, StoryJump_Johto_Scene104 },
+    { COMPOUND_STRING("105 S.S. Aqua: Stanly"), DebugAction_ExecuteScript, StoryJump_Johto_Scene105 },
+    { COMPOUND_STRING("106 S.S. Aqua: the girl"), DebugAction_ExecuteScript, StoryJump_Johto_Scene106 },
+    { COMPOUND_STRING("107 S.S. Aqua: reunion"), DebugAction_ExecuteScript, StoryJump_Johto_Scene107 },
+    { COMPOUND_STRING("108 S.S. Aqua: Vermilion"), DebugAction_ExecuteScript, StoryJump_Johto_Scene108 },
+    { COMPOUND_STRING("109 Vermilion Gym: Surge"), DebugAction_ExecuteScript, StoryJump_Johto_Scene109 },
+    { COMPOUND_STRING("110 Power Plant: manager"), DebugAction_ExecuteScript, StoryJump_Johto_Scene110 },
+    { COMPOUND_STRING("111 Power Plant: the cop"), DebugAction_ExecuteScript, StoryJump_Johto_Scene111 },
+    { COMPOUND_STRING("112 Cerulean Gym: a Rocket"), DebugAction_ExecuteScript, StoryJump_Johto_Scene112 },
+    { COMPOUND_STRING("113 Route 24: the Rocket"), DebugAction_ExecuteScript, StoryJump_Johto_Scene113 },
+    { COMPOUND_STRING("114 Route 24: the battle"), DebugAction_ExecuteScript, StoryJump_Johto_Scene114 },
+    { COMPOUND_STRING("115 Cerulean Gym: the part"), DebugAction_ExecuteScript, StoryJump_Johto_Scene115 },
+    { COMPOUND_STRING("116 Power Plant: the part"), DebugAction_ExecuteScript, StoryJump_Johto_Scene116 },
+    { COMPOUND_STRING("117 Route 25: Misty"), DebugAction_ExecuteScript, StoryJump_Johto_Scene117 },
+    { NULL }
+};
+
+static const struct DebugMenuOption sDebugMenu_StoryJump_Johto_Chapter11[] =
+{
+    { COMPOUND_STRING("118 Cerulean Gym: Misty"), DebugAction_ExecuteScript, StoryJump_Johto_Scene118 },
+    { COMPOUND_STRING("119 Celadon Gym: Erika"), DebugAction_ExecuteScript, StoryJump_Johto_Scene119 },
+    { COMPOUND_STRING("120 Saffron Gym: Sabrina"), DebugAction_ExecuteScript, StoryJump_Johto_Scene120 },
+    { COMPOUND_STRING("121 Fuchsia Gym: Janine"), DebugAction_ExecuteScript, StoryJump_Johto_Scene121 },
+    { COMPOUND_STRING("122 Pewter Gym: Brock"), DebugAction_ExecuteScript, StoryJump_Johto_Scene122 },
+    { COMPOUND_STRING("123 Seafoam Gym: Blaine"), DebugAction_ExecuteScript, StoryJump_Johto_Scene123 },
+    { COMPOUND_STRING("124 Viridian Gym: Blue"), DebugAction_ExecuteScript, StoryJump_Johto_Scene124 },
+    { COMPOUND_STRING("125 Oak: sixteen badges"), DebugAction_ExecuteScript, StoryJump_Johto_Scene125 },
+    { COMPOUND_STRING("126 Mt. Silver: Red"), DebugAction_ExecuteScript, StoryJump_Johto_Scene126 },
+    { NULL }
+};
+
 static const struct DebugMenuOption sDebugMenu_StoryJump_Johto[] =
 {
     { COMPOUND_STRING("New Bark, Cherrygrove"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter01 },
     { COMPOUND_STRING("Violet City"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter02 },
     { COMPOUND_STRING("Azalea, Ilex Forest"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter03 },
     { COMPOUND_STRING("Goldenrod City"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter04 },
+    { COMPOUND_STRING("Ecruteak City"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter05 },
+    { COMPOUND_STRING("Olivine, Cianwood"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter06 },
+    { COMPOUND_STRING("Mahogany, Lake of Rage"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter07 },
+    { COMPOUND_STRING("Radio Tower, Clair"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter08 },
+    { COMPOUND_STRING("Ho-Oh, the League"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter09 },
+    { COMPOUND_STRING("S.S. Aqua, Power Plant"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter10 },
+    { COMPOUND_STRING("Kanto Gyms, Mt. Silver"), DebugAction_OpenSubMenu, sDebugMenu_StoryJump_Johto_Chapter11 },
     { NULL }
 };
 
